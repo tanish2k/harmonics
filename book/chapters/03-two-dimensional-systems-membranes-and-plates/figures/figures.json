@@ -1,0 +1,324 @@
+[
+  {
+    "id": "fig-3-01",
+    "label": "3.1",
+    "pdf_page": 81,
+    "caption_ocr": "Fig. 3.1. Forces on a rectangular membrane element.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      221.4
+    ],
+    "method": "below",
+    "file": "fig-3-01.png"
+  },
+  {
+    "id": "fig-3-02",
+    "label": "3.2",
+    "pdf_page": 82,
+    "caption_ocr": "Fig. 3.2. Some normal modes of a rectangular membrane.",
+    "box_pt": [
+      28.0,
+      536.7,
+      414.0,
+      600.2
+    ],
+    "method": "below",
+    "file": "fig-3-02.png"
+  },
+  {
+    "id": "fig-3-03",
+    "label": "3.3",
+    "pdf_page": 83,
+    "caption_ocr": "Fig. 3.3. Degenerate modes of vibration in a square membrane corresponding to different values of a and b in Eq. (3.5). Arrows point to the nodal lines (Morse, 1948).",
+    "box_pt": [
+      28.0,
+      273.6,
+      414.0,
+      353.5
+    ],
+    "method": "below",
+    "file": "fig-3-03.png"
+  },
+  {
+    "id": "fig-3-04",
+    "label": "3.4",
+    "pdf_page": 83,
+    "caption_ocr": "Fig. 3.4. Reaction of a string and membrane to a force applied at a point.",
+    "box_pt": [
+      28.0,
+      374.9,
+      414.0,
+      588.9
+    ],
+    "method": "below",
+    "file": "fig-3-04.png"
+  },
+  {
+    "id": "fig-3-05",
+    "label": "3.5",
+    "pdf_page": 84,
+    "caption_ocr": "Fig. 3.5. First three Bessel functions.",
+    "box_pt": [
+      28.0,
+      427.5,
+      414.0,
+      587.3
+    ],
+    "method": "below",
+    "file": "fig-3-05.png"
+  },
+  {
+    "id": "fig-3-06",
+    "label": "3.6",
+    "pdf_page": 85,
+    "caption_ocr": "Fig. 3.6. First 14 modes of an ideal membrane. The mode designation (m,n) is given above each figure and the relative below. To convert these to actual fre￾quencies,",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      210.4
+    ],
+    "method": "below",
+    "file": "fig-3-06.png"
+  },
+  {
+    "id": "fig-3-07",
+    "label": "3.7",
+    "pdf_page": 86,
+    "caption_ocr": "Fig. 3.7. (a) Pure longitudinal wave in an infinite solid. (b) Quasi-longitudinal wave in a bar or plate.",
+    "box_pt": [
+      28.0,
+      381.3,
+      414.0,
+      589.7
+    ],
+    "method": "below",
+    "file": "fig-3-07.png"
+  },
+  {
+    "id": "fig-3-08",
+    "label": "3.8",
+    "pdf_page": 89,
+    "caption_ocr": "Fig. 3.8. Vibrational modes of circular plates: (a) free edge and (b) clamped or simply supported edge. The mode number (n, m) gives the number of nodal diameters and circles, respectively.",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      359.7
+    ],
+    "method": "below",
+    "file": "fig-3-08.png"
+  },
+  {
+    "id": "fig-3-09",
+    "label": "3.9",
+    "pdf_page": 91,
+    "caption_ocr": "Fig. 3.9. Chladni patterns showing the vibrational modes of rectangular plates of different shapes: (a) Lx/Ly = 2; (b) Lx/Ly = 3/2 (Waller, 1949).",
+    "box_pt": [
+      28.0,
+      337.9,
+      414.0,
+      602.3
+    ],
+    "method": "below",
+    "file": "fig-3-09.png"
+  },
+  {
+    "id": "fig-3-10",
+    "label": "3.10",
+    "pdf_page": 92,
+    "caption_ocr": "Fig. 3.10. Mixing ofthe (2, 0) and (0, 2) modes in rectangular plates with different Lx/Ly ratios (after Waller, 1961).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      184.8
+    ],
+    "method": "below",
+    "file": "fig-3-10.png"
+  },
+  {
+    "id": "fig-3-11",
+    "label": "3.11",
+    "pdf_page": 92,
+    "caption_ocr": "Fig. 3.11. Normalized frequencies for the (2,0) and (0,2) modes (and modes based on combinations of these) in rectangular plates with free edges and varying Lx/Ly ratios (from Warburton, 1954). B = 2.21 (L;/h)J p(1 - v2 )/E.",
+    "box_pt": [
+      28.0,
+      377.4,
+      414.0,
+      591.1
+    ],
+    "method": "below",
+    "file": "fig-3-11.png"
+  },
+  {
+    "id": "fig-3-12",
+    "label": "3.12",
+    "pdf_page": 93,
+    "caption_ocr": "Fig. 3.12. Graphical construction of combination modes in a square isotropic plate: (a) (2,0 - 0,2), X mode; (b) (2,0 + 0,2), ring mode; (c) (2,1 - 1,2) mode; and (d) (2, 1 + 1,2) mode.",
+    "box_pt": [
+      28.0,
+      263.6,
+      414.0,
+      579.4
+    ],
+    "method": "below",
+    "file": "fig-3-12.png"
+  },
+  {
+    "id": "fig-3-13",
+    "label": "3.13",
+    "pdf_page": 94,
+    "caption_ocr": "Fig. 3.13. The first 10 modes of an isotropic square plate with free edges. The modes are designated hy m and n, the numbers of nodal lines in the two directions, and the relative frequencies for a plate with v = 0.3 are given below the figures.",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      215.3
+    ],
+    "method": "below",
+    "file": "fig-3-13.png"
+  },
+  {
+    "id": "fig-3-14",
+    "label": "3.14",
+    "pdf_page": 95,
+    "caption_ocr": "Fig. 3.14. Modal frequencies of an isotropic aluminum plate (Lx constant). Lines repre￾senting the (1, 1) and (2, 2) twisting modes have a slope of 1; lines representing the (0, 2) and (0,3) bending modes have a slope of 2 (from Caldersmith and Rossing, 1983).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      469.3
+    ],
+    "method": "below",
+    "file": "fig-3-14.png"
+  },
+  {
+    "id": "fig-3-15",
+    "label": "3.15",
+    "pdf_page": 96,
+    "caption_ocr": "Fig. 3.15. Modal patterns for the first eight modes of a square plate with clamped edges. Relative frequencies are given below the patterns.",
+    "box_pt": [
+      28.0,
+      392.2,
+      414.0,
+      576.5
+    ],
+    "method": "below",
+    "file": "fig-3-15.png"
+  },
+  {
+    "id": "fig-3-16",
+    "label": "3.16",
+    "pdf_page": 98,
+    "caption_ocr": "Fig. 3.16. Modal frequencies of a quarter-cut spruce plate (Lx constant). The (1,1) twisting mode has a slope of 1; the (0,2) bending mode has a slope of 2 (Caldersmith and Rossing, 1983).",
+    "box_pt": [
+      28.0,
+      59.5,
+      414.0,
+      375.8
+    ],
+    "method": "below",
+    "file": "fig-3-16.png"
+  },
+  {
+    "id": "fig-3-17",
+    "label": "3.17",
+    "pdf_page": 99,
+    "caption_ocr": "Fig. 3.17. Modal shapes of the A(2,0) + B(0,2) combination modes in a quarter-cut spruce plate. In (a) and (e), IAI « 1 (opposite in sign in the two cases). In (f) and (j), IBI « 1. In (c) and (h), Al B = ± 1 (Caldersmith and Rossing, 1983).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      379.5
+    ],
+    "method": "below",
+    "file": "fig-3-17.png"
+  },
+  {
+    "id": "fig-3-18",
+    "label": "3.18",
+    "pdf_page": 100,
+    "caption_ocr": "Fig. 3.18. Chladni patterns showing two modes of vibration in the top and back of a viola (Hutchins, 1977).",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      209.7
+    ],
+    "method": "below",
+    "file": "fig-3-18.png"
+  },
+  {
+    "id": "fig-3-19",
+    "label": "3.19",
+    "pdf_page": 101,
+    "caption_ocr": "Fig. 3.19. Calculated motion center B and frequency 00 for vibrations of amplitude A on a thin spherical-cap shell of dome height H. The normal mode frequency for small-amplitude vibrations is 000 (Fletcher, 1985).",
+    "box_pt": [
+      28.0,
+      289.2,
+      414.0,
+      579.0
+    ],
+    "method": "below",
+    "file": "fig-3-19.png"
+  },
+  {
+    "id": "fig-3-20",
+    "label": "3.20",
+    "pdf_page": 102,
+    "caption_ocr": "Fig. 3.20. Calculated motion center B and frequency w for vibrations of amplitude A on a spherical-cap shell of dome height H when the normalized shell thickness h/H has the value shown as a parameter. The normal mode frequency for small-amplitude vibrations is woo The broken curve shows the limited range behavior of a moderately thin everted shell (Fletcher, 1985).",
+    "box_pt": [
+      28.0,
+      221.0,
+      414.0,
+      556.0
+    ],
+    "method": "below",
+    "file": "fig-3-20.png"
+  },
+  {
+    "id": "fig-3-21",
+    "label": "3.21",
+    "pdf_page": 105,
+    "caption_ocr": "Fig. 3.21. Impedance head consisting of an accelerometer and force transducer.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      231.6
+    ],
+    "method": "below",
+    "file": "fig-3-21.png"
+  },
+  {
+    "id": "fig-3-22",
+    "label": "3.22",
+    "pdf_page": 106,
+    "caption_ocr": "Fig. 3.22. Normalized driving-point impedance at one end of a bar with free ends. Note that the horizontal axis is proportional to Jl; the normalized impedance, which includes a factor II!, decreases with frequency even though the actual driving-point impedance increases as Jl. Three different values of damping are shown (Snowdon, 1965).",
+    "box_pt": [
+      28.0,
+      275.4,
+      414.0,
+      567.5
+    ],
+    "method": "below",
+    "file": "fig-3-22.png"
+  },
+  {
+    "id": "fig-3-23",
+    "label": "3.23",
+    "pdf_page": 107,
+    "caption_ocr": "Fig. 3.23. Driving-point admittance of a rectangular plate with simply-supported edges: (a) driven at the center and (b) driven off center (after Cremer et aI., 1973).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      310.0
+    ],
+    "method": "below",
+    "file": "fig-3-23.png"
+  }
+]

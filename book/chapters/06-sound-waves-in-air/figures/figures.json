@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fig-6-01",
+    "label": "6.1",
+    "pdf_page": 153,
+    "caption_ocr": "Fig. 6.1. In passage of a plane wave of displacement the fluid on plane AB is displaced",
+    "box_pt": [
+      28.0,
+      459.0,
+      414.0,
+      589.7
+    ],
+    "method": "below",
+    "file": "fig-6-01.png"
+  },
+  {
+    "id": "fig-6-02",
+    "label": "6.2",
+    "pdf_page": 158,
+    "caption_ocr": "Fig. 6.2. Equal loudness curves for human hearing. The curve marked MAF (minimum audible field) is the nominal threshold of binaural hearing for pure tones, and the l20-phon curve is the threshold of pain.",
+    "box_pt": [
+      28.0,
+      378.2,
+      414.0,
+      589.5
+    ],
+    "method": "below",
+    "file": "fig-6-02.png"
+  },
+  {
+    "id": "fig-6-03",
+    "label": "6.3",
+    "pdf_page": 165,
+    "caption_ocr": "Fig. 6.3. Two versions of the Helmholtz resonator. In (a), the resonator is excited by an external acoustic wave of pressure PI' while in (b), it is excited by the motion of a small piston of area SI' The network describing case (a) is shown in (c), and the network describing case (b) is shown in (d).",
+    "box_pt": [
+      28.0,
+      347.8,
+      414.0,
+      578.4
+    ],
+    "method": "below",
+    "file": "fig-6-03.png"
+  }
+]

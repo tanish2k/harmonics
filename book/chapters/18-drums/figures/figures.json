@@ -1,0 +1,282 @@
+[
+  {
+    "id": "fig-18-01",
+    "label": "18.1",
+    "pdf_page": 510,
+    "caption_ocr": "Fig. 18.1. The effective surface density of the air load for a circular piston in a very large baffie. The dashed curve gives the surface density of a timpani head for a comparison.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      194.6
+    ],
+    "method": "below",
+    "file": "fig-18-01.png"
+  },
+  {
+    "id": "fig-18-02",
+    "label": "18.2",
+    "pdf_page": 510,
+    "caption_ocr": "Fig. 18.2. Wave velocity as a function of frequency for a timpani membrane at two different tensions without a kettle. The dashed curves are the wave velocities in",
+    "box_pt": [
+      28.0,
+      317.7,
+      414.0,
+      564.5
+    ],
+    "method": "below",
+    "file": "fig-18-02.png"
+  },
+  {
+    "id": "fig-18-03",
+    "label": "18.3",
+    "pdf_page": 516,
+    "caption_ocr": "Fig. 18.3. Normal modes of the air in a rigidly capped kettle for three different air volumes.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      242.2
+    ],
+    "method": "below",
+    "file": "fig-18-03.png"
+  },
+  {
+    "id": "fig-18-04",
+    "label": "18.4",
+    "pdf_page": 517,
+    "caption_ocr": "Fig. 18.4. Sound spectra from a 65-cm timpani tuned to E3: (a) approximately 0.03 s after striking at the normal point, (b) approximately 1 s later, (c) approximately 0.03 s after striking at the center, and (d) approximately 1 s later (from Rossing and Kvistad, 1976).",
+    "box_pt": [
+      28.0,
+      56.8,
+      414.0,
+      407.1
+    ],
+    "method": "below",
+    "file": "fig-18-04.png"
+  },
+  {
+    "id": "fig-18-05",
+    "label": "18.5",
+    "pdf_page": 519,
+    "caption_ocr": "Fig. 18.5. Radiation from a vibrating membrane: (a) monopole radiation from a baffled membrane vibrating in its (01) mode; (b) dipole radiation from an unbaffled membrane vibrating in its (01) mode; (c) dipole radiation from a baffled membrane vibrating in its (11) mode; (d) quadrupole radiation from an unbaffled membrane vibrating in its (11) mode; and (e) quadrupole radiation from a baffled membrane vibrating in its (21) mode.",
+    "box_pt": [
+      28.0,
+      57.8,
+      414.0,
+      175.3
+    ],
+    "method": "below",
+    "file": "fig-18-05.png"
+  },
+  {
+    "id": "fig-18-06",
+    "label": "18.6",
+    "pdf_page": 520,
+    "caption_ocr": "Fig. 18.6. Sound radiation from a 40-cm-diameter kettledrum. is twice the number of nodal diameters (Fleischer, 1988).",
+    "box_pt": [
+      28.0,
+      57.6,
+      414.0,
+      570.6
+    ],
+    "method": "below",
+    "file": "fig-18-06.png"
+  },
+  {
+    "id": "fig-18-07",
+    "label": "18.7",
+    "pdf_page": 523,
+    "caption_ocr": "Fig. IS.7. Sound spectra from a 36-cm-diameter side drum. Solid curves resulted from striking the drum at the center; for the dashed curves, the drum was struck about midway between the center and the rim. Upper curves were recorded at the time of strike, lower curves are delayed 0.5 s.",
+    "box_pt": [
+      28.0,
+      328.0,
+      414.0,
+      577.2
+    ],
+    "method": "below",
+    "file": "fig-18-07.png"
+  },
+  {
+    "id": "fig-18-08",
+    "label": "18.8",
+    "pdf_page": 525,
+    "caption_ocr": "Fig. 18.8. Dependence offrequency on amplitude for a 33-cm tom-tom head vibrating in its fundamental mode. The vertical axis is the square of the ratio of the frequency to the low-amplitude frequency. The tension was 351 N/m, which is at the low end of the normal playing range for this drum (Rose, 1978).",
+    "box_pt": [
+      28.0,
+      330.1,
+      414.0,
+      578.1
+    ],
+    "method": "below",
+    "file": "fig-18-08.png"
+  },
+  {
+    "id": "fig-18-09",
+    "label": "18.9",
+    "pdf_page": 527,
+    "caption_ocr": "Fig. 18.9. Velocity waveforms for snares (vs) and snare head (Vh) in a snare drum. Arrow marks the time at which snares first strike the head (8ork, 1983).",
+    "box_pt": [
+      28.0,
+      300.2,
+      414.0,
+      590.3
+    ],
+    "method": "below",
+    "file": "fig-18-09.png"
+  },
+  {
+    "id": "fig-18-11",
+    "label": "18.11",
+    "pdf_page": 530,
+    "caption_ocr": "Fig. 18.11. Tabla.",
+    "box_pt": [
+      28.0,
+      57.7,
+      414.0,
+      248.0
+    ],
+    "method": "below",
+    "file": "fig-18-11.png"
+  },
+  {
+    "id": "fig-18-12",
+    "label": "18.12",
+    "pdf_page": 530,
+    "caption_ocr": "Fig. 18.12. Mrdanga.",
+    "box_pt": [
+      28.0,
+      258.7,
+      252.7,
+      285.7
+    ],
+    "method": "side",
+    "file": null
+  },
+  {
+    "id": "fig-18-13",
+    "label": "18.13",
+    "pdf_page": 531,
+    "caption_ocr": "Fig. 18.13. Chladni patterns of six different modes of the tabla, all of which have frequencies near the third harmonic. The (02) and (21) normal modes are shown in (a) and (f), respectively; the other modes are combinations of these (from Raman, 1934).",
+    "box_pt": [
+      28.0,
+      56.9,
+      414.0,
+      314.2
+    ],
+    "method": "below",
+    "file": "fig-18-13.png"
+  },
+  {
+    "id": "fig-18-14",
+    "label": "18.14",
+    "pdf_page": 531,
+    "caption_ocr": "Fig. 18.14. Method used to excite the mode in Fig. 18. 13 (c). Two fingers damp the membrane at the two nodes, and a third finger strikes it at a point 90° away (from Raman, 1934).",
+    "box_pt": [
+      28.0,
+      441.2,
+      414.0,
+      588.8
+    ],
+    "method": "below",
+    "file": "fig-18-14.png"
+  },
+  {
+    "id": "fig-18-15",
+    "label": "18.15",
+    "pdf_page": 532,
+    "caption_ocr": "Fig. 18.15. Nodal patterns of the nine normal modes plus seven of the combination modes that correspond to the five harmonics of a tabla or mrdanga head.",
+    "box_pt": [
+      28.0,
+      57.9,
+      414.0,
+      300.2
+    ],
+    "method": "below",
+    "file": "fig-18-15.png"
+  },
+  {
+    "id": "fig-18-16",
+    "label": "18.16",
+    "pdf_page": 533,
+    "caption_ocr": "Fig. 18.16. Frequencies of prominent partials in the sound spectra of the mrdanga with no patch and at various stages during application ofthe patch (from Rossing and Sykes, 1982).",
+    "box_pt": [
+      28.0,
+      57.1,
+      414.0,
+      456.7
+    ],
+    "method": "below",
+    "file": "fig-18-16.png"
+  },
+  {
+    "id": "fig-18-17",
+    "label": "18.17",
+    "pdf_page": 534,
+    "caption_ocr": "Fig.1S.17. Sound spectra from the din stroke with no patch, with about half the layers in place, and with the finished patch.",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      341.3
+    ],
+    "method": "below",
+    "file": "fig-18-17.png"
+  },
+  {
+    "id": "fig-18-18",
+    "label": "18.18",
+    "pdf_page": 535,
+    "caption_ocr": "Fig. 18.18. Japanese drums: (a) O-daiko, (b) turi-daiko, and (c) kotodumi.",
+    "box_pt": [
+      28.0,
+      56.7,
+      414.0,
+      254.7
+    ],
+    "method": "below",
+    "file": "fig-18-18.png"
+  },
+  {
+    "id": "fig-18-19",
+    "label": "18.19",
+    "pdf_page": 537,
+    "caption_ocr": "Fig. 18.19. Javanese drums: (a) kendang gending and (b) kendang ciblon (from Lindsay, 1979).",
+    "box_pt": [
+      28.0,
+      57.1,
+      414.0,
+      199.4
+    ],
+    "method": "below",
+    "file": "fig-18-19.png"
+  },
+  {
+    "id": "fig-18-20",
+    "label": "18.20",
+    "pdf_page": 537,
+    "caption_ocr": "Fig. 18.20. Sound spectrum of a Balinese drum (from Rossing and Shepherd, 1982).",
+    "box_pt": [
+      28.0,
+      220.2,
+      414.0,
+      432.6
+    ],
+    "method": "below",
+    "file": "fig-18-20.png"
+  },
+  {
+    "id": "fig-18-21",
+    "label": "18.21",
+    "pdf_page": 538,
+    "caption_ocr": "Fig. 18.21. Sound spectra for three different strokes on a conga drum: --, open tone;",
+    "box_pt": [
+      28.0,
+      369.4,
+      414.0,
+      586.7
+    ],
+    "method": "below",
+    "file": "fig-18-21.png"
+  }
+]

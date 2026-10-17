@@ -1,0 +1,212 @@
+[
+  {
+    "id": "fig-19-01",
+    "label": "19.1",
+    "pdf_page": 544,
+    "caption_ocr": "Fig. 19.1. Vibrational modes of a glockenspiel bar. Relative frequencies in a C6 bar are given.",
+    "box_pt": [
+      28.0,
+      57.9,
+      414.0,
+      349.9
+    ],
+    "method": "below",
+    "file": "fig-19-01.png"
+  },
+  {
+    "id": "fig-19-02",
+    "label": "19.2",
+    "pdf_page": 545,
+    "caption_ocr": "Fig. 19.2. Scale drawing of a marimba bar tuned to E3 (f = 265 Hz). The dashed lines locate the nodes of the first seven modes (from Rossing, 1976).",
+    "box_pt": [
+      28.0,
+      56.6,
+      414.0,
+      253.9
+    ],
+    "method": "below",
+    "file": "fig-19-02.png"
+  },
+  {
+    "id": "fig-19-04",
+    "label": "19.4",
+    "pdf_page": 548,
+    "caption_ocr": "Fig. 19.4. Sound spectrum for an E3 marimba bar. The partials are also indicated on music statTs, which include a \"super-treble\" clef, two octaves above the treble clef.",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      221.6
+    ],
+    "method": "below",
+    "file": "fig-19-04.png"
+  },
+  {
+    "id": "fig-19-05",
+    "label": "19.5",
+    "pdf_page": 548,
+    "caption_ocr": "Fig. 19.5. Oscillograms of the first three partials from an A3 marimba bar. The second and third partials have been amplified for clarity (Bork and Meyer, 1982).",
+    "box_pt": [
+      28.0,
+      242.3,
+      414.0,
+      430.8
+    ],
+    "method": "below",
+    "file": "fig-19-05.png"
+  },
+  {
+    "id": "fig-19-06",
+    "label": "19.6",
+    "pdf_page": 550,
+    "caption_ocr": "Fig. 19.6. Effect of removing material from various locations along: (a) a uniform .. rectangular bar; (b), (c) a marimba bar. The effect on the frequencies of the first four modes are shown. Tuning the third mode can best be done by cutting at a point about 9% of the distance from one end, as shown in (c) (Bork, 1983a).",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      77.5
+    ],
+    "method": "below",
+    "file": null
+  },
+  {
+    "id": "fig-19-07",
+    "label": "19.7",
+    "pdf_page": 550,
+    "caption_ocr": "Fig. 19.7. Cross section of marimba bar indicating tuning regions (see text).",
+    "box_pt": [
+      28.0,
+      546.0,
+      414.0,
+      597.9
+    ],
+    "method": "below",
+    "file": "fig-19-07.png"
+  },
+  {
+    "id": "fig-19-08",
+    "label": "19.8",
+    "pdf_page": 551,
+    "caption_ocr": "Fig. 19.8. Sound decay for a marimba bar with a resonator (curve A) and a bar without a resonator (curve B). If the background level (dashed line) is high enough, the sound represented by curve A may appear to be longer in duration.",
+    "box_pt": [
+      28.0,
+      417.9,
+      414.0,
+      577.4
+    ],
+    "method": "below",
+    "file": "fig-19-08.png"
+  },
+  {
+    "id": "fig-19-09",
+    "label": "19.9",
+    "pdf_page": 553,
+    "caption_ocr": "Fig. 19.9. Sound pressure levels as functions of frequency at three different points for )../4 (one closed end) and )../2 (both ends open) resonators (Bork, 1983a).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      273.9
+    ],
+    "method": "below",
+    "file": "fig-19-09.png"
+  },
+  {
+    "id": "fig-19-10",
+    "label": "19.10",
+    "pdf_page": 554,
+    "caption_ocr": "Fig. 19.10. Modal frequencies of an F1 xylophone bar. Solid lines have slopes of 1 or 2.",
+    "box_pt": [
+      28.0,
+      263.7,
+      414.0,
+      587.4
+    ],
+    "method": "below",
+    "file": "fig-19-10.png"
+  },
+  {
+    "id": "fig-19-11",
+    "label": "19.11",
+    "pdf_page": 555,
+    "caption_ocr": "Fig. 19.11. Sound level recording for an A3 bar (f = 440 Hz) with a vibe rate of about 4 Hz. The level fluctuates about 6 dB, and the decay time (60 dB) is 7 s.",
+    "box_pt": [
+      28.0,
+      382.4,
+      414.0,
+      589.3
+    ],
+    "method": "below",
+    "file": "fig-19-11.png"
+  },
+  {
+    "id": "fig-19-12",
+    "label": "19.12",
+    "pdf_page": 557,
+    "caption_ocr": "Fig. 19.12. Dependence of the frequency of maximum excitation on the mallet head velocity of different mallets (Bork, 1983b).",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      347.3
+    ],
+    "method": "below",
+    "file": "fig-19-12.png"
+  },
+  {
+    "id": "fig-19-13",
+    "label": "19.13",
+    "pdf_page": 558,
+    "caption_ocr": "Fig. 19.13. Frequencies of a G4 chime as a function of mode number m, along with those predicted by a thin-bar theory (Rayleigh) and thick-bar theory (Fliigge). The first five modes are shown on musical staves, along with the subjective strike tone (from Rossing, 1976).",
+    "box_pt": [
+      28.0,
+      249.6,
+      414.0,
+      564.2
+    ],
+    "method": "below",
+    "file": "fig-19-13.png"
+  },
+  {
+    "id": "fig-19-14",
+    "label": "19.14",
+    "pdf_page": 560,
+    "caption_ocr": "Fig. 19.14. Sound spectra for a 25-cm steel triangle (a) struck in the plane and (b) struck perpendicular to the plane. Two frequency and amplitude ranges are shown in each case (Rossing, 1976).",
+    "box_pt": [
+      28.0,
+      419.0,
+      414.0,
+      564.3
+    ],
+    "method": "below",
+    "file": "fig-19-14.png"
+  },
+  {
+    "id": "fig-19-15",
+    "label": "19.15",
+    "pdf_page": 561,
+    "caption_ocr": "Fig. 19.15. Mode frequencies for a 25-cm steel triangle driven in the plane and perpendicular to the plane. The line gives the predicted frequencies for a steel rod of the same diameter and length.",
+    "box_pt": [
+      28.0,
+      57.5,
+      414.0,
+      332.3
+    ],
+    "method": "below",
+    "file": "fig-19-15.png"
+  },
+  {
+    "id": "fig-19-16",
+    "label": "19.16",
+    "pdf_page": 562,
+    "caption_ocr": "Fig. 19.16. Sound spectrum from one of the jegogan bars (bar 3 in Table 19.4). The spectrum is shown at the time of striking (t = 0) and 1 s later. Note the rapid decay of the higher modes of vibration (Rossing and Shepherd, 1982).",
+    "box_pt": [
+      28.0,
+      87.3,
+      414.0,
+      367.3
+    ],
+    "method": "below",
+    "file": "fig-19-16.png"
+  }
+]

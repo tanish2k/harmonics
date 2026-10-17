@@ -1,0 +1,156 @@
+[
+  {
+    "id": "fig-11-01",
+    "label": "11.1",
+    "pdf_page": 300,
+    "caption_ocr": "Fig. 11.1. In plucked-string instruments of the zither family such as the psaltery, the strings run parallel to the sound board. There is one string per note and frets are absent.",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      254.6
+    ],
+    "method": "below",
+    "file": "fig-11-01.png"
+  },
+  {
+    "id": "fig-11-02",
+    "label": "11.2",
+    "pdf_page": 300,
+    "caption_ocr": "Fig. 11.2. The Japanese koto or soh is a long, arched zither with 13 silk strings passing over moveable bridges. It is played with thimbleJike plectra on the fingers of the right hand, while the left hand presses on the non sounding part of the string to interpolate semitones and produce vibrato effects.",
+    "box_pt": [
+      28.0,
+      380.3,
+      414.0,
+      568.1
+    ],
+    "method": "below",
+    "file": "fig-11-02.png"
+  },
+  {
+    "id": "fig-11-03",
+    "label": "11.3",
+    "pdf_page": 301,
+    "caption_ocr": "Fig. 11.3. Nodal curves for the first few modes of the top plate of a koto, with their frequencies in hertz (Ando, 1986).",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      216.8
+    ],
+    "method": "below",
+    "file": "fig-11-03.png"
+  },
+  {
+    "id": "fig-11-04",
+    "label": "11.4",
+    "pdf_page": 303,
+    "caption_ocr": "Fig. 11.4. In both small Welsh, Irish, and Scottish harps and in modern concert harps, the plane of the soundboard is normal to the plane ofthe strings, and individual strings meet the soundboard at an angle of about 30°. The concert harp has pedal levers to alter the pitch of all strings with the same note name by one or two semi tones.",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      382.4
+    ],
+    "method": "below",
+    "file": "fig-11-04.png"
+  },
+  {
+    "id": "fig-11-05",
+    "label": "11.5",
+    "pdf_page": 304,
+    "caption_ocr": "Fig. 11.5. In the double-action harp of Erard, each string passes between two buttons bearing pegs. When the buttons are rotated separately by the mechanism, the length of the string is reduced by either l8 or 128' thus raising the pitch by one or two semitones. The open strings (a) are tuned in the key so that (b) corresponds to Cq and (c) to C:jj:.",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      243.8
+    ],
+    "method": "below",
+    "file": "fig-11-05.png"
+  },
+  {
+    "id": "fig-11-06",
+    "label": "11.6",
+    "pdf_page": 305,
+    "caption_ocr": "Fig. 11.6. Nodal patterns for representative low-, medium-, and high-frequency vi￾bration",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      206.2
+    ],
+    "method": "below",
+    "file": "fig-11-06.png"
+  },
+  {
+    "id": "fig-11-07",
+    "label": "11.7",
+    "pdf_page": 306,
+    "caption_ocr": "Fig. 11.7. The structure of a typical one-manual harpsichord with a single choir of strings (Fletcher, 1977).",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      291.8
+    ],
+    "method": "below",
+    "file": "fig-11-07.png"
+  },
+  {
+    "id": "fig-11-08",
+    "label": "11.8",
+    "pdf_page": 307,
+    "caption_ocr": "Fig. 11.8. The mechanism of a harpsichord. The key raises the jack and the plectrum plucks the string. When the key is released the spring-loaded tongue deflects to allow the plectrum to slip back under the string, while the felt damper pad terminates the string vibration. The stop rail can be moved slightly sideways to disengage all the jacks for a particular choir of strings (Hubbard, 1967).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      296.7
+    ],
+    "method": "below",
+    "file": "fig-11-08.png"
+  },
+  {
+    "id": "fig-11-09",
+    "label": "11.9",
+    "pdf_page": 309,
+    "caption_ocr": "Fig. 11.9. The radiated sound spectrum of the sound board of a large harpsichord excited by a sharp tap on the bridge. Resolution is one-third octave (after Weyer, 1976).",
+    "box_pt": [
+      28.0,
+      477.7,
+      414.0,
+      600.9
+    ],
+    "method": "below",
+    "file": "fig-11-09.png"
+  },
+  {
+    "id": "fig-11-10",
+    "label": "11.10",
+    "pdf_page": 313,
+    "caption_ocr": "Fig. 11.10. The typical fretted clavichord. The strings shown are the 10th pair, and there are 20 pairs in all. The overall length of the instrument is 1 m (Thwaites and Fletcher, 1981). (Copyright © Scientific American.)",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      183.2
+    ],
+    "method": "below",
+    "file": "fig-11-10.png"
+  },
+  {
+    "id": "fig-11-11",
+    "label": "11.11",
+    "pdf_page": 315,
+    "caption_ocr": "Fig. 11.11. Mechanical admittance of the soundboard of a clavichord, in dB relative to 10-2 m s-1 N-l, measured at 5 different positions along the bridge from the bass-string end at the top to the treble at the bottom of the figure. (Thwaites and Fletcher, 1981). (Copyright © Scientific American.)",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      338.6
+    ],
+    "method": "below",
+    "file": "fig-11-11.png"
+  }
+]

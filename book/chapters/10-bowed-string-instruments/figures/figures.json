@@ -1,0 +1,632 @@
+[
+  {
+    "id": "fig-10-01",
+    "label": "10.1",
+    "pdf_page": 250,
+    "caption_ocr": "Fig. 10.1. Parts of a violin (from Rossing, 1982).",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      334.1
+    ],
+    "method": "below",
+    "file": "fig-10-01.png"
+  },
+  {
+    "id": "fig-10-02",
+    "label": "10.2",
+    "pdf_page": 251,
+    "caption_ocr": "Fig. 10.2. Helmholtz motion with a single discontinuity in a bowed string: (a) velocity diagram and (b) displacement diagram (Raman, 1918).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      310.6
+    ],
+    "method": "below",
+    "file": "fig-10-02.png"
+  },
+  {
+    "id": "fig-10-03",
+    "label": "10.3",
+    "pdf_page": 252,
+    "caption_ocr": "Fig. 10.3. Helmholtz motion with two discontinuities in a bowed string: (a) velocity diagram and (b) displacement diagram (Raman, 1918).",
+    "box_pt": [
+      28.0,
+      58.2,
+      414.0,
+      300.5
+    ],
+    "method": "below",
+    "file": "fig-10-03.png"
+  },
+  {
+    "id": "fig-10-04",
+    "label": "10.4",
+    "pdf_page": 252,
+    "caption_ocr": "Fig. 10.4. Helmholtz motion of a string bowed at Xb = L/2: (a) velocity diagram and (b) displacement diagram (Raman, 1918).",
+    "box_pt": [
+      28.0,
+      322.2,
+      414.0,
+      577.5
+    ],
+    "method": "below",
+    "file": "fig-10-04.png"
+  },
+  {
+    "id": "fig-10-05",
+    "label": "10.5",
+    "pdf_page": 253,
+    "caption_ocr": "Fig. 10.5. Helmholtz motion of a string bowed at Xb = L13: (a) velocity diagram and (b) displacement diagram (Raman, 1918).",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      295.4
+    ],
+    "method": "below",
+    "file": "fig-10-05.png"
+  },
+  {
+    "id": "fig-10-06",
+    "label": "10.6",
+    "pdf_page": 254,
+    "caption_ocr": "Fig. 10.6. Range of bowing force for different bow-to-bridge distances for a cello bowed at 20 cm/s (after Schelleng, 1973).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      241.3
+    ],
+    "method": "below",
+    "file": "fig-10-06.png"
+  },
+  {
+    "id": "fig-10-07",
+    "label": "10.7",
+    "pdf_page": 255,
+    "caption_ocr": "Fig. 10.7. Starting characteristics of a violin A string with different bow forces: (a) 0.2 N, (b) 0.6 N, and (c) 0.8 N. Fundamental and second harmonic components of string motion are shown (Pickering, 1986a).",
+    "box_pt": [
+      28.0,
+      217.1,
+      414.0,
+      578.0
+    ],
+    "method": "below",
+    "file": "fig-10-07.png"
+  },
+  {
+    "id": "fig-10-08",
+    "label": "10.8",
+    "pdf_page": 256,
+    "caption_ocr": "Fig. 10.8. Starting characteristic of a violin D string as a function of bow force and bow speed (Pickering, 1986a).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      211.8
+    ],
+    "method": "below",
+    "file": "fig-10-08.png"
+  },
+  {
+    "id": "fig-10-09",
+    "label": "10.9",
+    "pdf_page": 258,
+    "caption_ocr": "Fig. 10.9. Lissajous pattern of a steel string showing torsional motion and Helmholtz motion (Kondo et aI., 1986).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      225.4
+    ],
+    "method": "below",
+    "file": "fig-10-09.png"
+  },
+  {
+    "id": "fig-10-10",
+    "label": "10.10",
+    "pdf_page": 260,
+    "caption_ocr": "Fig. 10.10. Mechanical admittances of six violins as measured at the bridges (Bel die, 1974, as presented by Cremer, 1985).",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      482.7
+    ],
+    "method": "below",
+    "file": "fig-10-10.png"
+  },
+  {
+    "id": "fig-10-11",
+    "label": "10.11",
+    "pdf_page": 261,
+    "caption_ocr": "Fig. 10.11. Frequency ranges for different types of resonances or eigenmodes in a violin (from Alonso Moral and Jansson, 1982a).",
+    "box_pt": [
+      28.0,
+      453.7,
+      414.0,
+      589.4
+    ],
+    "method": "below",
+    "file": "fig-10-11.png"
+  },
+  {
+    "id": "fig-10-12",
+    "label": "10.12",
+    "pdf_page": 262,
+    "caption_ocr": "Fig. 10.12. Modal shapes for six modes in a violin. C1 (185 Hz): one-dimensional bending; Ao (275 Hz): air flows in and out ofthe f-holes; C2 (405 Hz): two-dimensional flexure; Tl (460 Hz): mainly motion ofthe top plates; C3 (530 Hz), C4 (700 Hz): two-dimensional flexure. Top plate and back plate are shown for each mode. The heavy lines are nodal lines; the direction of motion is indicated by + or -. The drive point is indicated by a small triangle (after Alonso Moral and Jansson, 1982a).",
+    "box_pt": [
+      28.0,
+      58.5,
+      414.0,
+      295.8
+    ],
+    "method": "below",
+    "file": "fig-10-12.png"
+  },
+  {
+    "id": "fig-10-13",
+    "label": "10.13",
+    "pdf_page": 263,
+    "caption_ocr": "Fig. 10.13. Input admittance (driving point mobility) of a Guarneri violin driven on the bass bar side (Alonso Moral and Jansson, 1982b).",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      209.3
+    ],
+    "method": "below",
+    "file": "fig-10-13.png"
+  },
+  {
+    "id": "fig-10-14",
+    "label": "10.14",
+    "pdf_page": 263,
+    "caption_ocr": "Fig. 10.14. Input admittance (driving point mobility) for the best violin in a violin makers competition. Solid curve is driven on the bass bar side and dashed curve on the soundpost side. Note the uniform high level of the T1 C3 and C4 peaks (for the",
+    "box_pt": [
+      28.0,
+      230.3,
+      414.0,
+      392.5
+    ],
+    "method": "below",
+    "file": "fig-10-14.png"
+  },
+  {
+    "id": "fig-10-15",
+    "label": "10.15",
+    "pdf_page": 265,
+    "caption_ocr": "Fig. 10.15. Time-average holographic interferograms of a free violin top plate and back plate (Hutchins et aI., 1971).",
+    "box_pt": [
+      28.0,
+      298.6,
+      414.0,
+      589.6
+    ],
+    "method": "below",
+    "file": "fig-10-15.png"
+  },
+  {
+    "id": "fig-10-16",
+    "label": "10.16",
+    "pdf_page": 268,
+    "caption_ocr": "Fig. 10.16. Frequency response of a violin bridge. (a) Input impedance and (b) force transfer from input (string notch) to outputs (bridge feet); solid curve is sound post foot and dashed curve is bass bar foot (after Reinecke, 1973).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      344.3
+    ],
+    "method": "below",
+    "file": "fig-10-16.png"
+  },
+  {
+    "id": "fig-10-17",
+    "label": "10.17",
+    "pdf_page": 269,
+    "caption_ocr": "Fig. 10.17. First two vibrational modes of a violin bridge (left) and a cello bridge (right) (after Reinecke, 1973).",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      215.3
+    ],
+    "method": "below",
+    "file": "fig-10-17.png"
+  },
+  {
+    "id": "fig-10-18",
+    "label": "10.18",
+    "pdf_page": 269,
+    "caption_ocr": "Fig. 10.18. Force transfer function of the bridge with additional mass (1.5 g) and additional stiffness (data of Reinecke cited in Muller, 1979).",
+    "box_pt": [
+      28.0,
+      363.9,
+      414.0,
+      590.7
+    ],
+    "method": "below",
+    "file": "fig-10-18.png"
+  },
+  {
+    "id": "fig-10-19",
+    "label": "10.19",
+    "pdf_page": 270,
+    "caption_ocr": "Fig. 10.19. Tilting the bridge slightly so that IX = {3 will result in equal tension in both string segments (Hacklinger, 1980).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      163.6
+    ],
+    "method": "below",
+    "file": "fig-10-19.png"
+  },
+  {
+    "id": "fig-10-20",
+    "label": "10.20",
+    "pdf_page": 271,
+    "caption_ocr": "Fig. 10.20. Directional characteristics of two violins driven sinusoidally at the bridge (Meyer, 1975).",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      171.9
+    ],
+    "method": "below",
+    "file": "fig-10-20.png"
+  },
+  {
+    "id": "fig-10-21",
+    "label": "10.21",
+    "pdf_page": 271,
+    "caption_ocr": "Fig. 10.21. Directional characteristics of two violins in the plane of the bridge. (a) Meinel (1937); (b) Backhaus and Weymann (1939).",
+    "box_pt": [
+      28.0,
+      369.0,
+      414.0,
+      595.5
+    ],
+    "method": "below",
+    "file": "fig-10-21.png"
+  },
+  {
+    "id": "fig-10-22",
+    "label": "10.22",
+    "pdf_page": 272,
+    "caption_ocr": "Fig. 10.22. Directional characteristics of a violin in a longitudinal plane at 880 Hz. Solid curve: measured characteristics; dashed curve: synthesized with directional Green's functions (Cremer and Lehringer, 1973).",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      222.7
+    ],
+    "method": "below",
+    "file": "fig-10-22.png"
+  },
+  {
+    "id": "fig-10-23",
+    "label": "10.23",
+    "pdf_page": 273,
+    "caption_ocr": "Fig. 10.23. Monopole radiativity of two very simple violin models. (a) Model with no f-holes has only a single body resonance. (b) Model with an f-hole adds an air resonance (Weinreich, 1985).",
+    "box_pt": [
+      28.0,
+      57.7,
+      414.0,
+      214.8
+    ],
+    "method": "below",
+    "file": "fig-10-23.png"
+  },
+  {
+    "id": "fig-10-24",
+    "label": "10.24",
+    "pdf_page": 273,
+    "caption_ocr": "Fig. 10.24. Monopole radiativity of a violin at low frequency. Solid curve is for force parallel to the top plate; dotted curve is for a perpendicular force (Weinreich, 1985).",
+    "box_pt": [
+      28.0,
+      371.3,
+      414.0,
+      590.7
+    ],
+    "method": "below",
+    "file": "fig-10-24.png"
+  },
+  {
+    "id": "fig-10-25",
+    "label": "10.25",
+    "pdf_page": 274,
+    "caption_ocr": "Fig. 10.25. Monopole radiativity curves of violins by Vuillaume (left) and C. Hutchins (right). Scale is the same as in Fig. 10.24 (Weinreich, 1985).",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      216.6
+    ],
+    "method": "below",
+    "file": "fig-10-25.png"
+  },
+  {
+    "id": "fig-10-26",
+    "label": "10.26",
+    "pdf_page": 275,
+    "caption_ocr": "Fig. 10.26. Directional characteristics of a symmetrically oscillating two-plate system with varying numbers of half bending waves n. Frequency is proportional to n2 ; n = 4 represents the critical frequency (Cremer, 1984).",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      437.6
+    ],
+    "method": "below",
+    "file": "fig-10-26.png"
+  },
+  {
+    "id": "fig-10-27",
+    "label": "10.27",
+    "pdf_page": 276,
+    "caption_ocr": "Fig. 10.27. Average directivity for five cellos. Probability distributions show angular regions in the vertical plane for which the intensity remains above one-half of its maximum value (Meyer, 1972).",
+    "box_pt": [
+      28.0,
+      155.4,
+      414.0,
+      574.1
+    ],
+    "method": "below",
+    "file": "fig-10-27.png"
+  },
+  {
+    "id": "fig-10-28",
+    "label": "10.28",
+    "pdf_page": 277,
+    "caption_ocr": "Fig. 10.28. Principal radiation directions for the cello in the vertical (left) and horizontal (right) planes (Meyer, 1972).",
+    "box_pt": [
+      28.0,
+      57.8,
+      414.0,
+      295.4
+    ],
+    "method": "below",
+    "file": "fig-10-28.png"
+  },
+  {
+    "id": "fig-10-30",
+    "label": "10.30",
+    "pdf_page": 279,
+    "caption_ocr": "Fig. 10.30. Principal radiation directions for the violin in the horizontal plane (Meyer 1972).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      347.6
+    ],
+    "method": "below",
+    "file": "fig-10-30.png"
+  },
+  {
+    "id": "fig-10-31",
+    "label": "10.31",
+    "pdf_page": 279,
+    "caption_ocr": "Fig. 10.31. Sound pressure level averaged over six microphones 1 m away from a sinusoidally driven violin. Straight line has a slope of -9 dB/octave (Jansson et aI., 1986).",
+    "box_pt": [
+      28.0,
+      368.6,
+      414.0,
+      495.4
+    ],
+    "method": "below",
+    "file": "fig-10-31.png"
+  },
+  {
+    "id": "fig-10-32",
+    "label": "10.32",
+    "pdf_page": 280,
+    "caption_ocr": "Fig. 10.32. (a) Sound pressure level of a violin in a reverberant room and (b) bridge input admittance for the same violin on a logarithmic scale (Beldie, 1974).",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      271.5
+    ],
+    "method": "below",
+    "file": "fig-10-32.png"
+  },
+  {
+    "id": "fig-10-33",
+    "label": "10.33",
+    "pdf_page": 281,
+    "caption_ocr": "Fig. 10.33. Total intensity curves for five Stradivarius violins bowed one note at a time (Saunders, 1937).",
+    "box_pt": [
+      28.0,
+      57.1,
+      414.0,
+      362.3
+    ],
+    "method": "below",
+    "file": "fig-10-33.png"
+  },
+  {
+    "id": "fig-10-34",
+    "label": "10.34",
+    "pdf_page": 281,
+    "caption_ocr": "Fig. 10.34. Long-term-average spectra of bowed scales on a violin recorded at five different microphones in an anechoic room (left) and a reverberation room (right). The sound field in the reverberation room is relatively independent of microphone position. \"Bark\" corresponds to the number of the critical band (Jansson, 1976).",
+    "box_pt": [
+      28.0,
+      384.0,
+      414.0,
+      554.3
+    ],
+    "method": "below",
+    "file": "fig-10-34.png"
+  },
+  {
+    "id": "fig-10-35",
+    "label": "10.35",
+    "pdf_page": 283,
+    "caption_ocr": "Fig. 10.35. Oscillograms ofthe body and string showing alternate growth of amplitude characteristic of a wolf tone (Raman, 1916).",
+    "box_pt": [
+      28.0,
+      420.0,
+      414.0,
+      576.6
+    ],
+    "method": "below",
+    "file": "fig-10-35.png"
+  },
+  {
+    "id": "fig-10-36",
+    "label": "10.36",
+    "pdf_page": 285,
+    "caption_ocr": "Fig. 10.36. Tuning ofthe two lowest resonances of different violins: 1-6 are Stradivarius violins; 7-20 are other old Italian masters (Meyer, 1983).",
+    "box_pt": [
+      28.0,
+      231.7,
+      414.0,
+      283.2
+    ],
+    "method": "below",
+    "file": "fig-10-36.png"
+  },
+  {
+    "id": "fig-10-37",
+    "label": "10.37",
+    "pdf_page": 285,
+    "caption_ocr": "Fig. 10.37. Averaged level of the response curves of different violins. L31S : level of the 315-Hz, third-octave band; L400 : level of the 400-Hz, third-octave band, (Meyer, 1985).",
+    "box_pt": [
+      28.0,
+      304.8,
+      414.0,
+      578.9
+    ],
+    "method": "below",
+    "file": "fig-10-37.png"
+  },
+  {
+    "id": "fig-10-38",
+    "label": "10.38",
+    "pdf_page": 286,
+    "caption_ocr": "Fig. 10.38. Response curves of three groups of violins. Top: ten old Italian violins; center: master violins; bottom: factory-made violins (Diinnwald, 1983).",
+    "box_pt": [
+      28.0,
+      298.7,
+      414.0,
+      601.5
+    ],
+    "method": "below",
+    "file": "fig-10-38.png"
+  },
+  {
+    "id": "fig-10-39",
+    "label": "10.39",
+    "pdf_page": 287,
+    "caption_ocr": "Fig. 10.39. Quality parameters Land N for 350 violins. (_ = old Italian violins; • = others) (Diinnwald, 1985).",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      295.4
+    ],
+    "method": "below",
+    "file": "fig-10-39.png"
+  },
+  {
+    "id": "fig-10-40",
+    "label": "10.40",
+    "pdf_page": 288,
+    "caption_ocr": "Fig. 10.40. Sound level of a played viola. When notes are played on two different strings, the solid curve represents the lower string and the dashed curve the higher string (Barnes et aI., 1983).",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      274.6
+    ],
+    "method": "below",
+    "file": "fig-10-40.png"
+  },
+  {
+    "id": "fig-10-41",
+    "label": "10.41",
+    "pdf_page": 289,
+    "caption_ocr": "Fig. 10.41. Tunings and resonances of the violin, viola, cello, and double bass. The air resonance is denoted by A and the main body resonance by W. The open strings are denoted by o.",
+    "box_pt": [
+      28.0,
+      57.9,
+      414.0,
+      251.4
+    ],
+    "method": "below",
+    "file": "fig-10-41.png"
+  },
+  {
+    "id": "fig-10-42",
+    "label": "10.42",
+    "pdf_page": 289,
+    "caption_ocr": "Fig. 10.42. Input admittance curve for a high-quality double bass (AskenfeIt, 1982).",
+    "box_pt": [
+      28.0,
+      448.5,
+      414.0,
+      611.9
+    ],
+    "method": "below",
+    "file": "fig-10-42.png"
+  },
+  {
+    "id": "fig-10-43",
+    "label": "10.43",
+    "pdf_page": 290,
+    "caption_ocr": "Fig. 10.43. Bowed loudness curves for a treble viol and bass viol. A and W denote the air resonance and main body resonance (cf. modes Ao and Tl in Fig. 10.12). Frequencies of the open strings are noted (A.gren, 1968).",
+    "box_pt": [
+      28.0,
+      359.3,
+      414.0,
+      579.6
+    ],
+    "method": "below",
+    "file": "fig-10-43.png"
+  },
+  {
+    "id": "fig-10-44",
+    "label": "10.44",
+    "pdf_page": 291,
+    "caption_ocr": "Fig. 10.44. Holographic interferograms of a treble viol top plate. The first two plate modes probably resemble the modal shapes at the air and main body resonances (244 and 440 Hz) in the complete instrument, since the edge is attached to a jig and a soundpost presses against it (Agren and Stetson, 1972).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      276.5
+    ],
+    "method": "below",
+    "file": "fig-10-44.png"
+  },
+  {
+    "id": "fig-10-45",
+    "label": "10.45",
+    "pdf_page": 292,
+    "caption_ocr": "Fig. 10.45. Theoretical and actual scalings of the new violin family and conventional instruments compared to the violin (= 1.0) (adapted from Hutchins, 1980).",
+    "box_pt": [
+      28.0,
+      249.0,
+      414.0,
+      589.4
+    ],
+    "method": "below",
+    "file": "fig-10-45.png"
+  },
+  {
+    "id": "fig-10-46",
+    "label": "10.46",
+    "pdf_page": 293,
+    "caption_ocr": "Fig. 10.46. The eight instruments in the new violin family (photograph by John Castronova).",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      317.7
+    ],
+    "method": "below",
+    "file": "fig-10-46.png"
+  }
+]

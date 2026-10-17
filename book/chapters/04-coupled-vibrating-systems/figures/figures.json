@@ -1,0 +1,324 @@
+[
+  {
+    "id": "fig-4-01",
+    "label": "4.1",
+    "pdf_page": 111,
+    "caption_ocr": "Fig. 4.1. Two simple pendulums coupled by a spring.",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      208.6
+    ],
+    "method": "below",
+    "file": "fig-4-01.png"
+  },
+  {
+    "id": "fig-4-02",
+    "label": "4.2",
+    "pdf_page": 112,
+    "caption_ocr": "Fig. 4.2. Relationship of the normal coordinates (ql' q2) oftwo coupled oscillators to the individual coordinates (XA,XB).",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      235.9
+    ],
+    "method": "below",
+    "file": "fig-4-02.png"
+  },
+  {
+    "id": "fig-4-03",
+    "label": "4.3",
+    "pdf_page": 113,
+    "caption_ocr": "Fig. 4.3. Motion of two coupled pendulums with flashlight bulbs attached to the bobs. Pendulum B had an initial displacement; pendulum A had none. Note the exchange of kinetic energy at a rate OJm/n, and also note the effect of damping (from French, 1971).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      215.3
+    ],
+    "method": "below",
+    "file": "fig-4-03.png"
+  },
+  {
+    "id": "fig-4-04",
+    "label": "4.4",
+    "pdf_page": 114,
+    "caption_ocr": "Fig. 4.4. Motion of two strongly coupled pendulums with We = 2wo.",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      185.7
+    ],
+    "method": "below",
+    "file": "fig-4-04.png"
+  },
+  {
+    "id": "fig-4-05",
+    "label": "4.5",
+    "pdf_page": 114,
+    "caption_ocr": "Fig. 4.5. Dependence ofthe mode frequencies on the coupling strength for two coupled pendulums.",
+    "box_pt": [
+      28.0,
+      487.8,
+      414.0,
+      600.7
+    ],
+    "method": "below",
+    "file": "fig-4-05.png"
+  },
+  {
+    "id": "fig-4-06",
+    "label": "4.6",
+    "pdf_page": 115,
+    "caption_ocr": "Fig. 4.6. Two-mass oscillator (compare Fig. 4.1.).",
+    "box_pt": [
+      28.0,
+      443.6,
+      414.0,
+      600.9
+    ],
+    "method": "below",
+    "file": "fig-4-06.png"
+  },
+  {
+    "id": "fig-4-07",
+    "label": "4.7",
+    "pdf_page": 117,
+    "caption_ocr": "Fig. 4.7. Frequency response of the two-mass coupled system in Fig. 4.6 to a driving force applied to mass A. (a) Amplitudes of X A and XB' (b) Absolute values of amplitude on a logarithmic scale. (c) Phases of masses A and B with respect to the driving force.",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      546.9
+    ],
+    "method": "below",
+    "file": "fig-4-07.png"
+  },
+  {
+    "id": "fig-4-08",
+    "label": "4.8",
+    "pdf_page": 118,
+    "caption_ocr": "Fig. 4.8. (a) Amplitude of mass A or mass B as functions of driving frequency when a force is applied to mass A. (b) Phases of masses A and B with respect to the driving force. (c) Phase difference between X A and X B.",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      323.5
+    ],
+    "method": "below",
+    "file": "fig-4-08.png"
+  },
+  {
+    "id": "fig-4-09",
+    "label": "4.9",
+    "pdf_page": 118,
+    "caption_ocr": "Fig. 4.9. Two RLC circuits coupled by mutual inductance M.",
+    "box_pt": [
+      28.0,
+      505.6,
+      414.0,
+      599.3
+    ],
+    "method": "below",
+    "file": "fig-4-09.png"
+  },
+  {
+    "id": "fig-4-10",
+    "label": "4.10",
+    "pdf_page": 120,
+    "caption_ocr": "Fig. 4.10. Behavior of the circuit of Fig. 4.9 for three values ofthe coupling constant k.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      238.5
+    ],
+    "method": "below",
+    "file": "fig-4-10.png"
+  },
+  {
+    "id": "fig-4-11",
+    "label": "4.11",
+    "pdf_page": 120,
+    "caption_ocr": "Fig. 4.11. Variation of modal frequencies with mutual inductance M of identical coupled circits.",
+    "box_pt": [
+      28.0,
+      414.5,
+      414.0,
+      587.8
+    ],
+    "method": "below",
+    "file": "fig-4-11.png"
+  },
+  {
+    "id": "fig-4-12",
+    "label": "4.12",
+    "pdf_page": 121,
+    "caption_ocr": "Fig. 4.12. Two LC circuits coupled by a coupling capacitor Ce •",
+    "box_pt": [
+      28.0,
+      59.0,
+      414.0,
+      164.8
+    ],
+    "method": "below",
+    "file": "fig-4-12.png"
+  },
+  {
+    "id": "fig-4-13",
+    "label": "4.13",
+    "pdf_page": 122,
+    "caption_ocr": "Fig. 4.13. Normal mode frequencies ofthe circuit in Fig. 4.l2. The dashed lines indicate the uncoupled case (k -+ 0 or Co -+ 00).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      260.9
+    ],
+    "method": "below",
+    "file": "fig-4-13.png"
+  },
+  {
+    "id": "fig-4-14",
+    "label": "4.14",
+    "pdf_page": 123,
+    "caption_ocr": "Fig. 4.14. Two-mass vibrator (a) and its equivalent electrical circuit (b).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      229.0
+    ],
+    "method": "below",
+    "file": "fig-4-14.png"
+  },
+  {
+    "id": "fig-4-15",
+    "label": "4.15",
+    "pdf_page": 124,
+    "caption_ocr": "Fig. 4.15. Four-mass vibrating system.",
+    "box_pt": [
+      28.0,
+      487.0,
+      414.0,
+      587.8
+    ],
+    "method": "below",
+    "file": "fig-4-15.png"
+  },
+  {
+    "id": "fig-4-16",
+    "label": "4.16",
+    "pdf_page": 125,
+    "caption_ocr": "Fig. 4.16. Mobility plot for a lightly damped system with two degrees of freedom: (a) driving-point mobility and (b) transfer mobility. The lighter curves indicate the contri￾butions",
+    "box_pt": [
+      28.0,
+      217.0,
+      414.0,
+      566.9
+    ],
+    "method": "below",
+    "file": "fig-4-16.png"
+  },
+  {
+    "id": "fig-4-17",
+    "label": "4.17",
+    "pdf_page": 126,
+    "caption_ocr": "Fig. 4.17. Example of a transfer mobility curve for a lightly damped structure with four degrees of freedom. The lighter curves indicate the contributions from the four normal modes, which contribute to the frequency response function (after Ewins, 1984).",
+    "box_pt": [
+      28.0,
+      322.3,
+      414.0,
+      565.8
+    ],
+    "method": "below",
+    "file": "fig-4-17.png"
+  },
+  {
+    "id": "fig-4-18",
+    "label": "4.18",
+    "pdf_page": 127,
+    "caption_ocr": "Fig. 4.18. Normal mode splitting as a function of the ratio of string mass m to sound board mass M times the mode number n on the string when the resonance frequencies of the string and soundboard mode are the same. 0+ and 0_ are the mode angular frequencies in the coupled system, and Q-values for the sound board appear on each curve (Gough, 1981).",
+    "box_pt": [
+      28.0,
+      287.7,
+      414.0,
+      566.6
+    ],
+    "method": "below",
+    "file": "fig-4-18.png"
+  },
+  {
+    "id": "fig-4-21",
+    "label": "4.21",
+    "pdf_page": 131,
+    "caption_ocr": "Fig. 4.21. The normal modes of two nonidentical strings with resistive coupling. Solid curves give the frequencies and dashed curves the line widths (Gough, 1981).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      296.2
+    ],
+    "method": "below",
+    "file": "fig-4-21.png"
+  },
+  {
+    "id": "fig-4-22",
+    "label": "4.22",
+    "pdf_page": 132,
+    "caption_ocr": "Fig. 4.22. The normal modes of a two-string system coupled by a bridge with a complex impedance. The dotted curve represents the greatest reactance, the solid curve the least (after Weinreich, 1977).",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      286.9
+    ],
+    "method": "below",
+    "file": "fig-4-22.png"
+  },
+  {
+    "id": "fig-4-a4-03",
+    "label": "A4.3",
+    "pdf_page": 135,
+    "caption_ocr": "Fig. A4.3. Plots of frequency response functions showing both magnitude and phase.",
+    "box_pt": [
+      28.0,
+      62.0,
+      414.0,
+      354.4
+    ],
+    "method": "below",
+    "file": "fig-4-a4-03.png"
+  },
+  {
+    "id": "fig-4-a4-04",
+    "label": "A4.4",
+    "pdf_page": 135,
+    "caption_ocr": "Fig. A4.4. Real and imaginary parts of several frequency response functions: (a) compliance, (b) mobility, and (c) accelerance.",
+    "box_pt": [
+      28.0,
+      365.0,
+      414.0,
+      591.0
+    ],
+    "method": "below",
+    "file": "fig-4-a4-04.png"
+  },
+  {
+    "id": "fig-4-a4-05",
+    "label": "A4.5",
+    "pdf_page": 136,
+    "caption_ocr": "Fig. A4.5. Nyquist plots show real and imaginary parts of (a) compliance, (b) mobility, and (c) accelerance.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      190.0
+    ],
+    "method": "below",
+    "file": "fig-4-a4-05.png"
+  }
+]

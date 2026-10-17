@@ -1,0 +1,24 @@
+# The source book is copyrighted. Keep the PDF out of git (see book/source/README.md).
+book/source/*.pdf
+# Regenerable page renders and contact sheets
+book/.cache/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# JS / Rust (later)
+node_modules/
+.turbo/
+dist/
+target/
+.astro/
+
+# Local env and OS files
+.env
+.env.*
+!.env.example
+.DS_Store

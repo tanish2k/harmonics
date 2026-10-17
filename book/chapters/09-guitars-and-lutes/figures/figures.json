@@ -1,0 +1,408 @@
+[
+  {
+    "id": "fig-9-01",
+    "label": "9.1",
+    "pdf_page": 220,
+    "caption_ocr": "Fig. 9.1. An exploded view of a guitar, showing its construction (Rossing, 1982a).",
+    "box_pt": [
+      28.0,
+      56.7,
+      414.0,
+      192.0
+    ],
+    "method": "below",
+    "file": "fig-9-01.png"
+  },
+  {
+    "id": "fig-9-02",
+    "label": "9.2",
+    "pdf_page": 220,
+    "caption_ocr": "Fig. 9.2. Various designs for bracing a guitar sound board: (a) traditional (Torres) fan bracing; (b) Bouchet (France); (c) Ramirez (Spain); (d) crossed bracing (Rossing, 1982a).",
+    "box_pt": [
+      28.0,
+      201.9,
+      414.0,
+      354.0
+    ],
+    "method": "below",
+    "file": "fig-9-02.png"
+  },
+  {
+    "id": "fig-9-03",
+    "label": "9.3",
+    "pdf_page": 221,
+    "caption_ocr": "Fig. 9.3. Simple schematic of a guitar. At low frequency, sound is radiated by the top and back plates and the soundhole. At high frequency, most of the sound is radiated by the top plate.",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      236.8
+    ],
+    "method": "below",
+    "file": "fig-9-03.png"
+  },
+  {
+    "id": "fig-9-04",
+    "label": "9.4",
+    "pdf_page": 222,
+    "caption_ocr": "Fig. 9.4. Waveform of the force on a guitar bridge when a string is plucked with a displacement d = t ofthe distance from the bridge to the nut (similar waveforms were calculated by Houtsma et aI., 1975).",
+    "box_pt": [
+      28.0,
+      56.9,
+      414.0,
+      184.1
+    ],
+    "method": "below",
+    "file": "fig-9-04.png"
+  },
+  {
+    "id": "fig-9-05",
+    "label": "9.5",
+    "pdf_page": 223,
+    "caption_ocr": "Fig. 9.5. Waveforms and spectra of the transverse bridge force for a string plucked at its center (a), at t of its length (b), and at lo of its length (c) from the bridge. Also shown above the waveforms are the string shapes at successive intervals during the vibration period (Fletcher, 1976b).",
+    "box_pt": [
+      28.0,
+      59.5,
+      414.0,
+      579.2
+    ],
+    "method": "below",
+    "file": "fig-9-05.png"
+  },
+  {
+    "id": "fig-9-06",
+    "label": "9.6",
+    "pdf_page": 225,
+    "caption_ocr": "Fig. 9.6. Vibration modes of a guitar plate blank (without braces) with a free edge (adapted from Rossing, 1982b).",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      245.5
+    ],
+    "method": "below",
+    "file": "fig-9-06.png"
+  },
+  {
+    "id": "fig-9-07",
+    "label": "9.7",
+    "pdf_page": 226,
+    "caption_ocr": "Fig. 9.7. Vibration modes of a classical guitar top plate with traditional fan bracing (adapted from Richardson and Roberts, 1985).",
+    "box_pt": [
+      28.0,
+      56.6,
+      414.0,
+      290.5
+    ],
+    "method": "below",
+    "file": "fig-9-07.png"
+  },
+  {
+    "id": "fig-9-08",
+    "label": "9.8",
+    "pdf_page": 226,
+    "caption_ocr": "Fig. 9.S. Vibration modes of a classical guitar top plate glued to fixed ribs but without the back (Jansson, 1971).",
+    "box_pt": [
+      28.0,
+      312.1,
+      414.0,
+      423.0
+    ],
+    "method": "below",
+    "file": "fig-9-08.png"
+  },
+  {
+    "id": "fig-9-09",
+    "label": "9.9",
+    "pdf_page": 227,
+    "caption_ocr": "Fig. 9.9. (a) Modes of a folk guitar top (Martin D-28) with the back and ribs in sand. (b) Modes of the back with the top and ribs in sand. (c) Modes of the air cavity with the guitar body in sand. Modal designations are given above the figures and modal frequencies below (Rossing et a!., 1985).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      283.9
+    ],
+    "method": "below",
+    "file": "fig-9-09.png"
+  },
+  {
+    "id": "fig-9-10",
+    "label": "9.10",
+    "pdf_page": 228,
+    "caption_ocr": "Fig. 9.10. (a) Two-mass model representing the motion of a guitar with a rigid back plate and ribs. (b) Equivalent electrical circuit for the two-mass model. The equivalent currents are volume velocities (Rossing et aI., 1985).",
+    "box_pt": [
+      28.0,
+      467.0,
+      414.0,
+      591.2
+    ],
+    "method": "below",
+    "file": "fig-9-10.png"
+  },
+  {
+    "id": "fig-9-11",
+    "label": "9.11",
+    "pdf_page": 229,
+    "caption_ocr": "Fig. 9.11. Low-frequency response curve for a Martin D-28 folk guitar with its back plate and ribs immobilized in sand. The bridge was driven on its treble side by a sinusoidal force of constant amplitude, and the acceleration was recorded at the driving point.",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      267.3
+    ],
+    "method": "below",
+    "file": "fig-9-11.png"
+  },
+  {
+    "id": "fig-9-12",
+    "label": "9.12",
+    "pdf_page": 230,
+    "caption_ocr": "Fig. 9.12. (a) Three-mass model of a guitar representing coupled motion of the top plate, back plate, and enclosed air. (b) Equivalent electrical circuit for three-mass model. Symbols are similar to those used in Fig. 9.10 (Rossing et aI., 1985).",
+    "box_pt": [
+      28.0,
+      56.8,
+      414.0,
+      181.2
+    ],
+    "method": "below",
+    "file": "fig-9-12.png"
+  },
+  {
+    "id": "fig-9-13",
+    "label": "9.13",
+    "pdf_page": 230,
+    "caption_ocr": "Fig. 9.13. Frequency response curve predicted by the three-mass model. A third resonance and a second antiresonance have been added to the response curve of the two-mass model.",
+    "box_pt": [
+      28.0,
+      213.7,
+      414.0,
+      351.2
+    ],
+    "method": "below",
+    "file": "fig-9-13.png"
+  },
+  {
+    "id": "fig-9-14",
+    "label": "9.14",
+    "pdf_page": 232,
+    "caption_ocr": "Fig. 9.14. Vibrational motion of a freely supported Martin D-28 folk guitar at three strong resonances in the low-frequency range.",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      145.7
+    ],
+    "method": "below",
+    "file": "fig-9-14.png"
+  },
+  {
+    "id": "fig-9-15",
+    "label": "9.15",
+    "pdf_page": 232,
+    "caption_ocr": "Fig. 9.15. Vibrational configurations of a Martin D-28 guitar at two resonances resulting from \"see-saw\" motion of the (1 0)",
+    "box_pt": [
+      28.0,
+      166.9,
+      414.0,
+      269.6
+    ],
+    "method": "below",
+    "file": "fig-9-15.png"
+  },
+  {
+    "id": "fig-9-16",
+    "label": "9.16",
+    "pdf_page": 232,
+    "caption_ocr": "Fig. 9.16. Time-averaged holographic interferograms of top-plate modes of a guitar (Guitar BRI1). The resonant frequencies and Q values of each mode are shown below the interferograms (Richardson and Roberts, 1985).",
+    "box_pt": [
+      28.0,
+      291.0,
+      414.0,
+      565.7
+    ],
+    "method": "below",
+    "file": "fig-9-16.png"
+  },
+  {
+    "id": "fig-9-17",
+    "label": "9.17",
+    "pdf_page": 233,
+    "caption_ocr": "Fig. 9.17. Holographic interferograms showing top plate distortions for (a) a static force at 1.0 N applied to the sixth string parallel to the bridge, (b) a force of 0.5 N applied to the first string perpendicular to the bridge, (c) a longitudinal force of 2.0 N applied to the first string, and (d) a torque caused by twisting the third string one full turn (Jansson, 1982).",
+    "box_pt": [
+      28.0,
+      429.8,
+      414.0,
+      554.7
+    ],
+    "method": "below",
+    "file": "fig-9-17.png"
+  },
+  {
+    "id": "fig-9-18",
+    "label": "9.18",
+    "pdf_page": 234,
+    "caption_ocr": "Fig. 9.18. Decay rates of guitar tone for different plucking directions (Jansson, 1983).",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      280.1
+    ],
+    "method": "below",
+    "file": "fig-9-18.png"
+  },
+  {
+    "id": "fig-9-19",
+    "label": "9.19",
+    "pdf_page": 234,
+    "caption_ocr": "Fig. 9.19. Finger motion and resulting string motion of apoyando and tirando strokes. In the apoyando stroke, the finger comes to rest on an adjacent string; in the tirando stroke, it rises enough to clear it (after Taylor, 1978).",
+    "box_pt": [
+      28.0,
+      417.7,
+      414.0,
+      590.9
+    ],
+    "method": "below",
+    "file": "fig-9-19.png"
+  },
+  {
+    "id": "fig-9-20",
+    "label": "9.20",
+    "pdf_page": 235,
+    "caption_ocr": "Fig. 9.20. Mechanical frequency response and sound spectrum I m in front of a Martin D-28 folk guitar driven by a sinusoidal force ofO.15 N applied to the treble side ofthe bridge. Solid curve, sound spectrum; dashed curves, acceleration level at the driving point.",
+    "box_pt": [
+      28.0,
+      345.7,
+      414.0,
+      578.6
+    ],
+    "method": "below",
+    "file": "fig-9-20.png"
+  },
+  {
+    "id": "fig-9-21",
+    "label": "9.21",
+    "pdf_page": 236,
+    "caption_ocr": "Fig. 9.21. Sound radiation patterns at four resonance frequencies in a Martin D-28 folk guitar (compare with Figs. 9.14 and 9.15, which show the corresponding vibrational configurations) (from Popp and Rossing, 1986).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      186.3
+    ],
+    "method": "below",
+    "file": "fig-9-21.png"
+  },
+  {
+    "id": "fig-9-22",
+    "label": "9.22",
+    "pdf_page": 237,
+    "caption_ocr": "Fig. 9.22. Comparison of the sound level of the fundamentals of played notes (bars) to the guitar frequency response function (solid curve) with its level adjusted for a good fit. A graph of the rate of sound decay (dB/s) versus frequency similarly follows the frequency response curve (Caldersmith and Jansson, 1980).",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      250.8
+    ],
+    "method": "below",
+    "file": "fig-9-22.png"
+  },
+  {
+    "id": "fig-9-23",
+    "label": "9.23",
+    "pdf_page": 238,
+    "caption_ocr": "Fig. 9.23. Examples of asymmetric top plates.",
+    "box_pt": [
+      28.0,
+      57.8,
+      414.0,
+      227.4
+    ],
+    "method": "below",
+    "file": "fig-9-23.png"
+  },
+  {
+    "id": "fig-9-24",
+    "label": "9.24",
+    "pdf_page": 239,
+    "caption_ocr": "Fig. 9.24. (a) Electromagnetic pickup for a guitar. (b) Arrangement of multiple pickups to sample various modes of vibration of the string.",
+    "box_pt": [
+      28.0,
+      453.5,
+      414.0,
+      588.2
+    ],
+    "method": "below",
+    "file": "fig-9-24.png"
+  },
+  {
+    "id": "fig-9-25",
+    "label": "9.25",
+    "pdf_page": 240,
+    "caption_ocr": "Fig. 9.25. Fret placement. According to the rule of eighteen, each fret is placed 1/18 of the remaining distance d to the bridge saddle, or x = d/18. (Greater accuracy is obtained by using 17.817 rather than 18.)",
+    "box_pt": [
+      28.0,
+      56.4,
+      414.0,
+      121.6
+    ],
+    "method": "below",
+    "file": "fig-9-25.png"
+  },
+  {
+    "id": "fig-9-26",
+    "label": "9.26",
+    "pdf_page": 241,
+    "caption_ocr": "Fig. 9.26. A sixteenth-century lute.",
+    "box_pt": [
+      28.0,
+      484.0,
+      414.0,
+      611.7
+    ],
+    "method": "below",
+    "file": "fig-9-26.png"
+  },
+  {
+    "id": "fig-9-27",
+    "label": "9.27",
+    "pdf_page": 242,
+    "caption_ocr": "Fig. 9.27. (a) Mechanical input impedance (mobility at the treble end of a lute bridge and (b) sound pressure level 1 m from top plate (belly) (Firth, 1977).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      222.1
+    ],
+    "method": "below",
+    "file": "fig-9-27.png"
+  },
+  {
+    "id": "fig-9-28",
+    "label": "9.28",
+    "pdf_page": 242,
+    "caption_ocr": "Fig. 9.28. (a) Barring pattern and nodal patterns in the top plate of a lute at five resonances and (b) locations of nodes compared to the bridge and the bars (Firth, 1977).",
+    "box_pt": [
+      28.0,
+      243.1,
+      414.0,
+      458.0
+    ],
+    "method": "below",
+    "file": "fig-9-28.png"
+  },
+  {
+    "id": "fig-9-29",
+    "label": "9.29",
+    "pdf_page": 243,
+    "caption_ocr": "Fig. 9.29. Plucked string instruments: (a) ud (Iraq), (b) p'i-p'a (China), (c) mandolin (Italy), (d) gekkin (Japan), (e) cittern (seventeenth-century Europe), (f) balalaika (Russia), (g) sitar (North India), (h) vina (South India), and (i) tampura (India).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      491.4
+    ],
+    "method": "below",
+    "file": "fig-9-29.png"
+  }
+]

@@ -1,0 +1,394 @@
+[
+  {
+    "id": "fig-16-01",
+    "label": "16.1",
+    "pdf_page": 438,
+    "caption_ocr": "Fig. 16.1. (a) Sinuous and (b) varicose disturbances of a plane jet.",
+    "box_pt": [
+      28.0,
+      459.3,
+      414.0,
+      611.2
+    ],
+    "method": "below",
+    "file": "fig-16-01.png"
+  },
+  {
+    "id": "fig-16-02",
+    "label": "16.2",
+    "pdf_page": 439,
+    "caption_ocr": "Fig. 16.2. Propagation velocity u and growth parameter fl for disturbances on a plane jet of thickness 2b and having a top-hat velocity profile with center velocity V.",
+    "box_pt": [
+      28.0,
+      282.9,
+      414.0,
+      590.1
+    ],
+    "method": "below",
+    "file": "fig-16-02.png"
+  },
+  {
+    "id": "fig-16-04",
+    "label": "16.4",
+    "pdf_page": 442,
+    "caption_ocr": "Fig. 16.4. Vortex street on a laminar jet emerging from a slit into an acoustic flow field normal to the center plane of the jet.",
+    "box_pt": [
+      28.0,
+      56.5,
+      414.0,
+      231.6
+    ],
+    "method": "below",
+    "file": "fig-16-04.png"
+  },
+  {
+    "id": "fig-16-05",
+    "label": "16.5",
+    "pdf_page": 442,
+    "caption_ocr": "Fig. 16.5. Evolution of the velocity profile of a plane jet emerging from a slit.",
+    "box_pt": [
+      28.0,
+      252.4,
+      414.0,
+      382.3
+    ],
+    "method": "below",
+    "file": "fig-16-05.png"
+  },
+  {
+    "id": "fig-16-06",
+    "label": "16.6",
+    "pdf_page": 443,
+    "caption_ocr": "Fig. 16.6. A growing sinuous wave on a plane jet emerging from a slit.",
+    "box_pt": [
+      28.0,
+      494.6,
+      414.0,
+      600.5
+    ],
+    "method": "below",
+    "file": "fig-16-06.png"
+  },
+  {
+    "id": "fig-16-07",
+    "label": "16.7",
+    "pdf_page": 444,
+    "caption_ocr": "Fig. 16.7. Typical jet geometries when the jet is defined by (a) a mechanical windway and (b) the player's lips.",
+    "box_pt": [
+      28.0,
+      465.7,
+      414.0,
+      588.7
+    ],
+    "method": "below",
+    "file": "fig-16-07.png"
+  },
+  {
+    "id": "fig-16-08",
+    "label": "16.8",
+    "pdf_page": 446,
+    "caption_ocr": "Fig. 16.8. Definition of geometrical parameters for a jet-driven pipe.",
+    "box_pt": [
+      28.0,
+      56.7,
+      414.0,
+      167.6
+    ],
+    "method": "below",
+    "file": "fig-16-08.png"
+  },
+  {
+    "id": "fig-16-09",
+    "label": "16.9",
+    "pdf_page": 448,
+    "caption_ocr": "Fig. 16.9. Equivalent network defining the mouth admittance Ym and jet admittance Yj connected to the pipe admittance Yp.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      171.7
+    ],
+    "method": "below",
+    "file": "fig-16-09.png"
+  },
+  {
+    "id": "fig-16-10",
+    "label": "16.10",
+    "pdf_page": 450,
+    "caption_ocr": "Fig. 16.10. General form of (a) jet admittance ¥jew) for a fixed blowing pressure as a function offrequency wand (b) jet admittance ¥j(po) as a function of blowing pressure Po for a fixed frequency w.",
+    "box_pt": [
+      28.0,
+      370.0,
+      414.0,
+      577.3
+    ],
+    "method": "below",
+    "file": "fig-16-10.png"
+  },
+  {
+    "id": "fig-16-11",
+    "label": "16.11",
+    "pdf_page": 451,
+    "caption_ocr": "Fig. 16.11. Admittance of an open pipe as a function of frequency.",
+    "box_pt": [
+      28.0,
+      428.8,
+      414.0,
+      601.0
+    ],
+    "method": "below",
+    "file": "fig-16-11.png"
+  },
+  {
+    "id": "fig-16-12",
+    "label": "16.12",
+    "pdf_page": 452,
+    "caption_ocr": "Fig. 16.12. Sounding frequencies of the modes of a low-Q organ pipe as a function of jet velocity (Coltman, 1976).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      242.4
+    ],
+    "method": "below",
+    "file": "fig-16-12.png"
+  },
+  {
+    "id": "fig-16-13",
+    "label": "16.13",
+    "pdf_page": 453,
+    "caption_ocr": "Fig. 16.13. Flow Uj of ajet with deflection h into the mouth of a pipe. The steady-state offset is ho. The broken curve shows the flow for a jet with a top-hat velocity profile.",
+    "box_pt": [
+      28.0,
+      445.8,
+      414.0,
+      577.0
+    ],
+    "method": "below",
+    "file": "fig-16-13.png"
+  },
+  {
+    "id": "fig-16-14",
+    "label": "16.14",
+    "pdf_page": 454,
+    "caption_ocr": "Fig. 16.14. Relative levels of the first three harmonics of an organ pipe as a function of the offset ho of the jet (Fletcher and Douglas, 1980).",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      336.1
+    ],
+    "method": "below",
+    "file": "fig-16-14.png"
+  },
+  {
+    "id": "fig-16-16",
+    "label": "16.16",
+    "pdf_page": 457,
+    "caption_ocr": "Fig. 16.16. Pressure ranges over which each of the first four modes of a typical organ pipe or recorder can be made to sound. The points suggest preferred blowing pressures.",
+    "box_pt": [
+      28.0,
+      430.7,
+      414.0,
+      578.7
+    ],
+    "method": "below",
+    "file": "fig-16-16.png"
+  },
+  {
+    "id": "fig-16-17",
+    "label": "16.17",
+    "pdf_page": 458,
+    "caption_ocr": "Fig. 16.17. Measured overblowing behavior of a simple organ pipe (Fletcher, 1976c).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      353.9
+    ],
+    "method": "below",
+    "file": "fig-16-17.png"
+  },
+  {
+    "id": "fig-16-18",
+    "label": "16.18",
+    "pdf_page": 459,
+    "caption_ocr": "Fig. 16.18. Panpipes and shakuhachi.",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      220.8
+    ],
+    "method": "below",
+    "file": "fig-16-18.png"
+  },
+  {
+    "id": "fig-16-19",
+    "label": "16.19",
+    "pdf_page": 461,
+    "caption_ocr": "Fig. 16.19. Modern recorders based upon some of the best surviving Baroque instru￾ments:",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      318.1
+    ],
+    "method": "below",
+    "file": "fig-16-19.png"
+  },
+  {
+    "id": "fig-16-20",
+    "label": "16.20",
+    "pdf_page": 462,
+    "caption_ocr": "Fig. 16.20. Typical fingering chart for a Baroque recorder.",
+    "box_pt": [
+      28.0,
+      56.9,
+      414.0,
+      263.2
+    ],
+    "method": "below",
+    "file": "fig-16-20.png"
+  },
+  {
+    "id": "fig-16-21",
+    "label": "16.21",
+    "pdf_page": 463,
+    "caption_ocr": "Fig. 16.21. Input impedance at the large end of an open, tapering, truncated conical pipe, the truncated part being of the same length as the pipe itself.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      275.9
+    ],
+    "method": "below",
+    "file": "fig-16-21.png"
+  },
+  {
+    "id": "fig-16-22",
+    "label": "16.22",
+    "pdf_page": 465,
+    "caption_ocr": "Fig. 16.22. The range of possible blowing pressures Po for each note on a typical alto recorder and the normal pressure used by a competent player (Martin, 1987).",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      268.6
+    ],
+    "method": "below",
+    "file": "fig-16-22.png"
+  },
+  {
+    "id": "fig-16-23",
+    "label": "16.23",
+    "pdf_page": 466,
+    "caption_ocr": "Fig. 16.23. (a) A modern flute. The design and key mechanism is very close to that originally established by Boehm, and (b) a Baroque flute.",
+    "box_pt": [
+      28.0,
+      476.7,
+      414.0,
+      588.5
+    ],
+    "method": "below",
+    "file": "fig-16-23.png"
+  },
+  {
+    "id": "fig-16-24",
+    "label": "16.24",
+    "pdf_page": 467,
+    "caption_ocr": "Fig. 16.24. (a) The tapered head joint of a modern flute showing the embouchure hole and the cavity between the hole and the stopper. (b) An equivalent network showing the cavity impedance Zc and the embouchure hole impedance Ze.",
+    "box_pt": [
+      28.0,
+      494.7,
+      414.0,
+      578.4
+    ],
+    "method": "below",
+    "file": "fig-16-24.png"
+  },
+  {
+    "id": "fig-16-25",
+    "label": "16.25",
+    "pdf_page": 468,
+    "caption_ocr": "Fig. 16.25. The dependence upon frequency of the end correction t..L, measured from the center ofthe embouchure hole, as a function ofthe distance in millimeters between the embouchure hole and the stopper, shown as a parameter.",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      268.8
+    ],
+    "method": "below",
+    "file": "fig-16-25.png"
+  },
+  {
+    "id": "fig-16-26",
+    "label": "16.26",
+    "pdf_page": 469,
+    "caption_ocr": "Fig. 16.26. Frequency corrections caused by head-joint tapering for three different designs of a flute head joint: (a) Quantz; (b) Rudall Carte; (c) Boehm (Benade and French, 1965).",
+    "box_pt": [
+      28.0,
+      324.0,
+      414.0,
+      578.8
+    ],
+    "method": "below",
+    "file": "fig-16-26.png"
+  },
+  {
+    "id": "fig-16-27",
+    "label": "16.27",
+    "pdf_page": 470,
+    "caption_ocr": "Fig. 16.27. The embouchure hole of a modern flute. The larger dimension of the hole is 12 mm, and its sides are undercut at an angle of about 7°.",
+    "box_pt": [
+      28.0,
+      56.6,
+      414.0,
+      127.1
+    ],
+    "method": "below",
+    "file": "fig-16-27.png"
+  },
+  {
+    "id": "fig-16-28",
+    "label": "16.28",
+    "pdf_page": 473,
+    "caption_ocr": "Fig. 16.28. (a) Blowing pressure Po used by experienced flute players for notes of different pitches. All measured pressures lay between the broken lines, and most were within about 30% from a curve characteristic of the player and parallel to that drawn. (b) Jet length 1 used by experienced flute players for notes of different pitches. All measured values lie between the broken lines (Fletcher, 1975).",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      226.5
+    ],
+    "method": "below",
+    "file": "fig-16-28.png"
+  },
+  {
+    "id": "fig-16-29",
+    "label": "16.29",
+    "pdf_page": 474,
+    "caption_ocr": "Fig. 16.29. Lip opening width Wand height h used by experienced flute players to produce notes at different pitches and volume levels. All measured values lay between the broken lines (Fletcher, 1975).",
+    "box_pt": [
+      28.0,
+      396.2,
+      414.0,
+      578.7
+    ],
+    "method": "below",
+    "file": "fig-16-29.png"
+  },
+  {
+    "id": "fig-16-30",
+    "label": "16.30",
+    "pdf_page": 475,
+    "caption_ocr": "Fig. 16.30. Typical spectra for loud and soft notes of various pitches played by 4 different flutists. The same reference level is used in each case (Fletcher, 1975).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      331.5
+    ],
+    "method": "below",
+    "file": "fig-16-30.png"
+  }
+]

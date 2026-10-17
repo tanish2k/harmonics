@@ -1,0 +1,184 @@
+[
+  {
+    "id": "fig-15-01",
+    "label": "15.1",
+    "pdf_page": 408,
+    "caption_ocr": "Fig. 15.1. Length relations in a tube with a side hole.",
+    "box_pt": [
+      28.0,
+      499.6,
+      414.0,
+      599.5
+    ],
+    "method": "below",
+    "file": "fig-15-01.png"
+  },
+  {
+    "id": "fig-15-02",
+    "label": "15.2",
+    "pdf_page": 410,
+    "caption_ocr": "Fig. 15.2. Typical fingering chart for a wind instrument with six finger holes. Many variants exist, particularly for the semi tone steps on F and C.",
+    "box_pt": [
+      28.0,
+      442.2,
+      414.0,
+      588.0
+    ],
+    "method": "below",
+    "file": "fig-15-02.png"
+  },
+  {
+    "id": "fig-15-03",
+    "label": "15.3",
+    "pdf_page": 411,
+    "caption_ocr": "Fig. 15.3. Positioning of a register hole in a cylindrical instrument, such as the clarinet. The curves show pressure standing waves for the first and second modes of the pipe.",
+    "box_pt": [
+      28.0,
+      513.8,
+      414.0,
+      589.7
+    ],
+    "method": "below",
+    "file": "fig-15-03.png"
+  },
+  {
+    "id": "fig-15-04",
+    "label": "15.4",
+    "pdf_page": 414,
+    "caption_ocr": "Fig. 15.4. Dimension definitions for a side hole in a cylindrical tube.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      203.9
+    ],
+    "method": "below",
+    "file": "fig-15-04.png"
+  },
+  {
+    "id": "fig-15-05",
+    "label": "15.5",
+    "pdf_page": 414,
+    "caption_ocr": "Fig. 15.5. T -section network representing the acoustic effect of a side hole in a tube.",
+    "box_pt": [
+      28.0,
+      489.2,
+      414.0,
+      599.7
+    ],
+    "method": "below",
+    "file": "fig-15-05.png"
+  },
+  {
+    "id": "fig-15-06",
+    "label": "15.6",
+    "pdf_page": 416,
+    "caption_ocr": "Fig. 15.6. Measured impedance curves for a low note and a high note fingered on a clarinet. The frequencies of the fundamental and its harmonics for the note sounded with these fingerings are shown at the foot of each graph. Note the shifted first-mode peak in the lower graph (Backus, 1974).",
+    "box_pt": [
+      28.0,
+      58.2,
+      414.0,
+      442.3
+    ],
+    "method": "below",
+    "file": "fig-15-06.png"
+  },
+  {
+    "id": "fig-15-07",
+    "label": "15.7",
+    "pdf_page": 417,
+    "caption_ocr": "Fig. 15.7. Measured impedance curves for a low note and a high note fingered on an oboe. Note the asymmetric shape of the lower peaks, which is a consequence of the conical bore. The frequencies of the fundamental and its harmonics for the note sounded with these fingerings is shown at the foot of each graph. Note the lower-mode peaks in the lower graph (Backus, 1974).",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      448.8
+    ],
+    "method": "below",
+    "file": "fig-15-07.png"
+  },
+  {
+    "id": "fig-15-09",
+    "label": "15.9",
+    "pdf_page": 426,
+    "caption_ocr": "Fig. 15.9. A modern oboe, bassoon, and clarinet.",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      493.5
+    ],
+    "method": "below",
+    "file": "fig-15-09.png"
+  },
+  {
+    "id": "fig-15-10",
+    "label": "15.10",
+    "pdf_page": 427,
+    "caption_ocr": "Fig. 15.10. Eighteenth century oboe, bassoon, and clarinet.",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      439.7
+    ],
+    "method": "below",
+    "file": "fig-15-10.png"
+  },
+  {
+    "id": "fig-15-11",
+    "label": "15.11",
+    "pdf_page": 427,
+    "caption_ocr": "Fig. 15.11. Reeds for (a) an oboe, (b) a bassoon, and (c) a clarinet, with (d) a clarinet mouthpiece.",
+    "box_pt": [
+      28.0,
+      450.3,
+      414.0,
+      601.7
+    ],
+    "method": "below",
+    "file": "fig-15-11.png"
+  },
+  {
+    "id": "fig-15-12",
+    "label": "15.12",
+    "pdf_page": 428,
+    "caption_ocr": "Fig. 15.12. Radiated sound pressure waveform and corresponding spectrum for three notes played on a clarinet (Fletcher, 1976).",
+    "box_pt": [
+      28.0,
+      250.5,
+      414.0,
+      601.4
+    ],
+    "method": "below",
+    "file": "fig-15-12.png"
+  },
+  {
+    "id": "fig-15-13",
+    "label": "15.13",
+    "pdf_page": 430,
+    "caption_ocr": "Fig. 15.13. Radiated sound pressure waveform and corresponding spectrum for two notes played on an oboe (Fletcher, 1976).",
+    "box_pt": [
+      28.0,
+      345.6,
+      414.0,
+      588.5
+    ],
+    "method": "below",
+    "file": "fig-15-13.png"
+  },
+  {
+    "id": "fig-15-14",
+    "label": "15.14",
+    "pdf_page": 432,
+    "caption_ocr": "Fig. 15.14. A modern saxophone.",
+    "box_pt": [
+      28.0,
+      56.9,
+      414.0,
+      308.4
+    ],
+    "method": "below",
+    "file": "fig-15-14.png"
+  }
+]

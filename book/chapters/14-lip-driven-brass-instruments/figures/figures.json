@@ -1,0 +1,184 @@
+[
+  {
+    "id": "fig-14-01",
+    "label": "14.1",
+    "pdf_page": 377,
+    "caption_ocr": "Fig. 14.1. Some lip-blown instruments, such as the cornett (a) and the serpent (b) (to a different scale), have a conical bore and finger holes very much like those used in woodwind instruments. They are not in modern use, but modern replicas are often used in the performance of old music.",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      245.3
+    ],
+    "method": "below",
+    "file": "fig-14-01.png"
+  },
+  {
+    "id": "fig-14-02",
+    "label": "14.2",
+    "pdf_page": 379,
+    "caption_ocr": "Fig. 14.2. A family of Bessel horns given by the formula a = b(x + xofY, with Xo and b adjusted to give the same throat and mouth diameters in each case. The parameter is the flare constant y.",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      225.6
+    ],
+    "method": "below",
+    "file": "fig-14-02.png"
+  },
+  {
+    "id": "fig-14-03",
+    "label": "14.3",
+    "pdf_page": 380,
+    "caption_ocr": "Fig. 14.3. Mouthpieces for (a) a trumpet and (b) a horn.",
+    "box_pt": [
+      28.0,
+      515.7,
+      414.0,
+      599.1
+    ],
+    "method": "below",
+    "file": "fig-14-03.png"
+  },
+  {
+    "id": "fig-14-04",
+    "label": "14.4",
+    "pdf_page": 381,
+    "caption_ocr": "Fig. 14.4. The linear system diagram for a mouthpiece connected to a brass instrument. Except for a small reactive component (the end correction), the radiation impedance can be taken to be nearly zero.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      190.3
+    ],
+    "method": "below",
+    "file": "fig-14-04.png"
+  },
+  {
+    "id": "fig-14-05",
+    "label": "14.5",
+    "pdf_page": 383,
+    "caption_ocr": "Fig. 14.5. Calculated input impedance of (a) a cylindrical tube of radius 10 mm and length 2 m; (b) a simple mouthcup of volume 5 cm3, choke diameter 3 mm, and choke length 20 mm, loaded by the characteristic impedance of the tube; and (c) the mouth￾piece",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      370.6
+    ],
+    "method": "below",
+    "file": "fig-14-05.png"
+  },
+  {
+    "id": "fig-14-06",
+    "label": "14.6",
+    "pdf_page": 385,
+    "caption_ocr": "Fig. 14.6. Schematic representation of the relation between the radiated pressure amplitude and the internal pressure amplitude for a wind instrument with cut-off frequency w*, where w*a/c = 2, a being the radius of the horn mouth.",
+    "box_pt": [
+      28.0,
+      365.7,
+      414.0,
+      590.3
+    ],
+    "method": "below",
+    "file": "fig-14-06.png"
+  },
+  {
+    "id": "fig-14-07",
+    "label": "14.7",
+    "pdf_page": 387,
+    "caption_ocr": "Fig. 14.7. A tenor trombone. Note the considerable length of the cylindrical tube, of which the slide forms a part, and the approximate Bessel-horn shape of the flaring bell.",
+    "box_pt": [
+      28.0,
+      58.5,
+      414.0,
+      203.4
+    ],
+    "method": "below",
+    "file": "fig-14-07.png"
+  },
+  {
+    "id": "fig-14-08",
+    "label": "14.8",
+    "pdf_page": 388,
+    "caption_ocr": "Fig. 14.8. A trumpet. Note the three valves, of piston design, which insert extra lengths of tubing into the cylindrical part of the bore.",
+    "box_pt": [
+      28.0,
+      56.5,
+      414.0,
+      162.1
+    ],
+    "method": "below",
+    "file": "fig-14-08.png"
+  },
+  {
+    "id": "fig-14-09",
+    "label": "14.9",
+    "pdf_page": 388,
+    "caption_ocr": "Fig. 14.9. A French horn. Note the length of tubing involved and the extra sections inserted by the four valves, which in this case are of the French rotary design.",
+    "box_pt": [
+      28.0,
+      337.9,
+      414.0,
+      601.8
+    ],
+    "method": "below",
+    "file": "fig-14-09.png"
+  },
+  {
+    "id": "fig-14-10",
+    "label": "14.10",
+    "pdf_page": 393,
+    "caption_ocr": "Fig. 14.10. Mouth-cup pressure and flow velocity curves measured by Elliott and Bowsher (1982) for two notes played on a trombone.",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      388.3
+    ],
+    "method": "below",
+    "file": "fig-14-10.png"
+  },
+  {
+    "id": "fig-14-11",
+    "label": "14.11",
+    "pdf_page": 399,
+    "caption_ocr": "Fig. 14.11. The spectral envelopes of the trumpet, trombone, and tuba, scaled in frequency as indicated, for mezzoforte playing (Luce and Clark, 1967).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      251.0
+    ],
+    "method": "below",
+    "file": "fig-14-11.png"
+  },
+  {
+    "id": "fig-14-12",
+    "label": "14.12",
+    "pdf_page": 400,
+    "caption_ocr": "Fig. 14.12. Structural details of several commonly used brass instrument mutes. The open mutes fit tightly in the instrument bell, while the closed mutes are supported on cork pads, leaving an annular opening.",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      142.6
+    ],
+    "method": "below",
+    "file": "fig-14-12.png"
+  },
+  {
+    "id": "fig-14-13",
+    "label": "14.13",
+    "pdf_page": 400,
+    "caption_ocr": "Fig. 14.13. Spectral envelopes of the sound of a normal cornet and of the same",
+    "box_pt": [
+      28.0,
+      355.6,
+      414.0,
+      589.2
+    ],
+    "method": "below",
+    "file": "fig-14-13.png"
+  }
+]

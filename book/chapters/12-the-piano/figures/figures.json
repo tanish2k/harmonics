@@ -1,0 +1,534 @@
+[
+  {
+    "id": "fig-12-01",
+    "label": "12.1",
+    "pdf_page": 318,
+    "caption_ocr": "Fig. 12.1. A simplified diagram of the piano. When a key is depressed, the damper is raised, and the hammer is thrown against the string. Vibrations of the string are transmitted to the sound board by the bridge (from Rossing, 1982).",
+    "box_pt": [
+      28.0,
+      57.8,
+      414.0,
+      150.1
+    ],
+    "method": "below",
+    "file": "fig-12-01.png"
+  },
+  {
+    "id": "fig-12-02",
+    "label": "12.2",
+    "pdf_page": 318,
+    "caption_ocr": "Fig. 12.2. Top view of a small grand piano showing the cast-iron frame, the over￾lapping strings, hammers, and dampers. (Courtesy of Steinway & Sons)",
+    "box_pt": [
+      28.0,
+      351.0,
+      414.0,
+      589.8
+    ],
+    "method": "below",
+    "file": "fig-12-02.png"
+  },
+  {
+    "id": "fig-12-03",
+    "label": "12.3",
+    "pdf_page": 319,
+    "caption_ocr": "Fig. 12.3. Basic construction of a large upright piano. Note the diagonal orientation of the bass strings. The action is above the keys, and the cast-iron frame can be seen both above and below the keys (Reblitz, 1976).",
+    "box_pt": [
+      28.0,
+      357.0,
+      414.0,
+      577.0
+    ],
+    "method": "below",
+    "file": "fig-12-03.png"
+  },
+  {
+    "id": "fig-12-04",
+    "label": "12.4",
+    "pdf_page": 320,
+    "caption_ocr": "Fig. 12.4. (a) Console piano with action mounted above the keyboard. (b) Spinet with action partly below the keyboard (Reblitz, 1976).",
+    "box_pt": [
+      28.0,
+      56.6,
+      414.0,
+      447.9
+    ],
+    "method": "below",
+    "file": "fig-12-04.png"
+  },
+  {
+    "id": "fig-12-05",
+    "label": "12.5",
+    "pdf_page": 321,
+    "caption_ocr": "Fig. 12.5. Typical grand piano action (after Reblitz, 1976).",
+    "box_pt": [
+      28.0,
+      57.7,
+      414.0,
+      303.8
+    ],
+    "method": "below",
+    "file": "fig-12-05.png"
+  },
+  {
+    "id": "fig-12-06",
+    "label": "12.6",
+    "pdf_page": 322,
+    "caption_ocr": "Fig. 12.6. Operation of the grand piano action. (a) Key is pressed down, raising whippen, jack, and hammer. (b) Key begins to lift the damper. (c) Jack engages the regulator, rotates away from hammer knuckle (roller). (d) Hammer rebounds from string and is caught by the backcheck; roller depresses the repetition lever. (e) When key is released a little, backcheck releases hammer, allowing repetition level",
+    "box_pt": [
+      28.0,
+      62.0,
+      414.0,
+      529.2
+    ],
+    "method": "below",
+    "file": "fig-12-06.png"
+  },
+  {
+    "id": "fig-12-07",
+    "label": "12.7",
+    "pdf_page": 323,
+    "caption_ocr": "Fig. 12.7. Upright piano actions: (a) full-size upright (action above the keys), (b) console (directly connected to keys), and (c) spinet (drop action located partly below keys) (after Reblitz, 1976).",
+    "box_pt": [
+      28.0,
+      57.4,
+      414.0,
+      232.5
+    ],
+    "method": "below",
+    "file": "fig-12-07.png"
+  },
+  {
+    "id": "fig-12-08",
+    "label": "12.8",
+    "pdf_page": 324,
+    "caption_ocr": "Fig. 12.S. Simplified diagram of key and hammer.",
+    "box_pt": [
+      28.0,
+      57.7,
+      414.0,
+      173.3
+    ],
+    "method": "below",
+    "file": "fig-12-08.png"
+  },
+  {
+    "id": "fig-12-09",
+    "label": "12.9",
+    "pdf_page": 325,
+    "caption_ocr": "Fig. 12.9. Hammer velocity (Vo) and key depressing time (T,) for different values of force (assumed to be constant during the time T,) (after Dijksterhuis, 1965).",
+    "box_pt": [
+      28.0,
+      56.7,
+      414.0,
+      295.9
+    ],
+    "method": "below",
+    "file": "fig-12-09.png"
+  },
+  {
+    "id": "fig-12-10",
+    "label": "12.10",
+    "pdf_page": 325,
+    "caption_ocr": "Fig. 12.10. Key travel times for increasing force (T2 ) and decreasing force (T3) compared to constant force (T1 ) during touch (after Dijksterhuis, 1965).",
+    "box_pt": [
+      28.0,
+      317.3,
+      414.0,
+      601.7
+    ],
+    "method": "below",
+    "file": "fig-12-10.png"
+  },
+  {
+    "id": "fig-12-11",
+    "label": "12.11",
+    "pdf_page": 328,
+    "caption_ocr": "Fig. 12.11. (a) Singly-wound string and (b) doubly-wound string.",
+    "box_pt": [
+      28.0,
+      431.9,
+      414.0,
+      612.7
+    ],
+    "method": "below",
+    "file": "fig-12-11.png"
+  },
+  {
+    "id": "fig-12-13",
+    "label": "12.13",
+    "pdf_page": 330,
+    "caption_ocr": "Fig. 12.13. Analog simulator that represents a piano string as an electrical transmission line (Nakamura, 1982).",
+    "box_pt": [
+      28.0,
+      435.2,
+      414.0,
+      589.7
+    ],
+    "method": "below",
+    "file": "fig-12-13.png"
+  },
+  {
+    "id": "fig-12-14",
+    "label": "12.14",
+    "pdf_page": 332,
+    "caption_ocr": "Fig. 12.14. String displacement versus time for a bass note (top), a middle register note (middle), and a treble note (bottom). The period time is marked with T and the hammer-striking contact duration with to' (Askenfelt and Jansson, 1985).",
+    "box_pt": [
+      28.0,
+      161.8,
+      414.0,
+      367.5
+    ],
+    "method": "below",
+    "file": "fig-12-14.png"
+  },
+  {
+    "id": "fig-12-15",
+    "label": "12.15",
+    "pdf_page": 332,
+    "caption_ocr": "Fig. 12.15. Hammer-string contact time as a percentage of half-period for various notes on a grand piano (Askenfelt and Jansson, 1987).",
+    "box_pt": [
+      28.0,
+      399.2,
+      414.0,
+      602.7
+    ],
+    "method": "below",
+    "file": "fig-12-15.png"
+  },
+  {
+    "id": "fig-12-16",
+    "label": "12.16",
+    "pdf_page": 333,
+    "caption_ocr": "Fig. 12.16. String velocity and hammer-string contact time at various dynamic levels for the C4 note on a grand piano (Askenfelt and Jansson, 1987).",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      288.1
+    ],
+    "method": "below",
+    "file": "fig-12-16.png"
+  },
+  {
+    "id": "fig-12-17",
+    "label": "12.17",
+    "pdf_page": 334,
+    "caption_ocr": "Fig. 12.17. Hammer voicing: locations for loud, medium, and soft playing (Reblitz, 1976).",
+    "box_pt": [
+      28.0,
+      57.6,
+      414.0,
+      268.5
+    ],
+    "method": "below",
+    "file": "fig-12-17.png"
+  },
+  {
+    "id": "fig-12-18",
+    "label": "12.18",
+    "pdf_page": 334,
+    "caption_ocr": "Fig. 12.18. Piano sound spectra for C4 note on a grand pianQ with hammers of three different hardnesses (Askenfelt and Jansson, 1987).",
+    "box_pt": [
+      28.0,
+      290.1,
+      414.0,
+      434.3
+    ],
+    "method": "below",
+    "file": "fig-12-18.png"
+  },
+  {
+    "id": "fig-12-19",
+    "label": "12.19",
+    "pdf_page": 335,
+    "caption_ocr": "Fig. 12.19. (a) Sound board of an upright piano and (b) rectangular sound board without trimming rims (Nakamura, 1983).",
+    "box_pt": [
+      28.0,
+      465.8,
+      414.0,
+      589.2
+    ],
+    "method": "below",
+    "file": "fig-12-19.png"
+  },
+  {
+    "id": "fig-12-20",
+    "label": "12.20",
+    "pdf_page": 336,
+    "caption_ocr": "Fig. 12.20. Chladni figures of a rectangular piano sound board as shown in Fig. 12.19(b) (Nakamura, 1983).",
+    "box_pt": [
+      28.0,
+      57.1,
+      414.0,
+      242.7
+    ],
+    "method": "below",
+    "file": "fig-12-20.png"
+  },
+  {
+    "id": "fig-12-21",
+    "label": "12.21",
+    "pdf_page": 336,
+    "caption_ocr": "Fig. 12.21. Modal frequencies of a rectangular piano soundboard, as measured and calculated for two different boundary conditions (Nakamura, 1983).",
+    "box_pt": [
+      28.0,
+      405.2,
+      414.0,
+      602.3
+    ],
+    "method": "below",
+    "file": "fig-12-21.png"
+  },
+  {
+    "id": "fig-12-22",
+    "label": "12.22",
+    "pdf_page": 337,
+    "caption_ocr": "Fig. 12.22. (a) Locations of 14 measuring points and (b) fundamental frequencies of strings that drive the bridge at these points (Wogram, 1981).",
+    "box_pt": [
+      28.0,
+      56.9,
+      414.0,
+      231.2
+    ],
+    "method": "below",
+    "file": "fig-12-22.png"
+  },
+  {
+    "id": "fig-12-23",
+    "label": "12.23",
+    "pdf_page": 337,
+    "caption_ocr": "Fig. 12.23. Driving-point impedances measured at measuring points 1, 7, 11, and 14 (0 dB = 1 MO = 103 kg/s). Strings were muted with felt strips (Wogram, 1981).",
+    "box_pt": [
+      28.0,
+      338.3,
+      414.0,
+      601.3
+    ],
+    "method": "below",
+    "file": "fig-12-23.png"
+  },
+  {
+    "id": "fig-12-24",
+    "label": "12.24",
+    "pdf_page": 338,
+    "caption_ocr": "Fig. 12.24. (a) Driving-point impedance at measuring point 8. (b) Sound radiation when the soundboard is driven at this point. The frequencies of the first four harmonics for the corresponding string are indicated (Wogram, 1981).",
+    "box_pt": [
+      28.0,
+      282.1,
+      414.0,
+      579.6
+    ],
+    "method": "below",
+    "file": "fig-12-24.png"
+  },
+  {
+    "id": "fig-12-25",
+    "label": "12.25",
+    "pdf_page": 339,
+    "caption_ocr": "Fig. 12.25. Sound levels for all 88 notes on an upright piano with different playing forces (Lieber, 1979).",
+    "box_pt": [
+      28.0,
+      297.7,
+      414.0,
+      589.4
+    ],
+    "method": "below",
+    "file": "fig-12-25.png"
+  },
+  {
+    "id": "fig-12-26",
+    "label": "12.26",
+    "pdf_page": 340,
+    "caption_ocr": "Fig. 12.26. Frequency response functions for acceleration (a) and sound pressure (b) for a 6-foot grand piano sound board. The sound board was excited by impact at 10 different points (Suzuki, 1986).",
+    "box_pt": [
+      28.0,
+      250.8,
+      414.0,
+      579.6
+    ],
+    "method": "below",
+    "file": "fig-12-26.png"
+  },
+  {
+    "id": "fig-12-27",
+    "label": "12.27",
+    "pdf_page": 341,
+    "caption_ocr": "Fig. 12.27. Mode shapes for the first 6 resonances in a 6-foot grand piano soundboard: (1) 49.7 Hz; (2) 76.5 Hz; (3) 85.3 Hz; (4) 116.1 Hz; (5) 135.6 Hz; (6) 161.1 Hz (Suzuki, 1986).",
+    "box_pt": [
+      28.0,
+      56.7,
+      414.0,
+      267.4
+    ],
+    "method": "below",
+    "file": "fig-12-27.png"
+  },
+  {
+    "id": "fig-12-28",
+    "label": "12.28",
+    "pdf_page": 342,
+    "caption_ocr": "Fig. 12.28. Mode shapes on the soundboard of a 9-ft concert grand piano: (a) 52 Hz; (b) 63 Hz; (c) 91 Hz; (d) 106 Hz; (e) 141 Hz; (f) 152 Hz; (g) 165 Hz; (h) 179 Hz; (i) 184 Hz; (j) 188 Hz (Kindel, 1989).",
+    "box_pt": [
+      28.0,
+      57.6,
+      414.0,
+      328.0
+    ],
+    "method": "below",
+    "file": "fig-12-28.png"
+  },
+  {
+    "id": "fig-12-30",
+    "label": "12.30",
+    "pdf_page": 343,
+    "caption_ocr": "Fig. 12.30. Radiated power from a grand piano soundboard for three different drive points. Locations of the drive points and area of intensity integration are shown at the right (Suzuki, 1986).",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      299.5
+    ],
+    "method": "below",
+    "file": "fig-12-30.png"
+  },
+  {
+    "id": "fig-12-31",
+    "label": "12.31",
+    "pdf_page": 344,
+    "caption_ocr": "Fig. 12.31. Decay time for an upright and a baby grand piano. A T60 denotes the decay times calculated from the faster initial decay rates (Martin, 1946).",
+    "box_pt": [
+      28.0,
+      56.6,
+      414.0,
+      466.7
+    ],
+    "method": "below",
+    "file": "fig-12-31.png"
+  },
+  {
+    "id": "fig-12-32",
+    "label": "12.32",
+    "pdf_page": 345,
+    "caption_ocr": "Fig. 12.32. Decay curves for vibrations in a single Dt string (J = 311 Hz) of a grand piano: (a) perpendicular polarization and (b) parallel polarization (Weinreich, 1977).",
+    "box_pt": [
+      28.0,
+      59.0,
+      414.0,
+      219.8
+    ],
+    "method": "below",
+    "file": "fig-12-32.png"
+  },
+  {
+    "id": "fig-12-33",
+    "label": "12.33",
+    "pdf_page": 347,
+    "caption_ocr": "Fig. 12.33. Deviations from equal temperament in a small piano (Martin and Ward, 1961).",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      270.1
+    ],
+    "method": "below",
+    "file": "fig-12-33.png"
+  },
+  {
+    "id": "fig-12-34",
+    "label": "12.34",
+    "pdf_page": 348,
+    "caption_ocr": "Fig. 12.34. Dependence of inharmonicity on the square of mode number for five strings in a grand piano. Curves are displaced vertically for clarity (Schuck and Young, 1943).",
+    "box_pt": [
+      28.0,
+      57.5,
+      414.0,
+      236.7
+    ],
+    "method": "below",
+    "file": "fig-12-34.png"
+  },
+  {
+    "id": "fig-12-35",
+    "label": "12.35",
+    "pdf_page": 348,
+    "caption_ocr": "Fig. 12.35. Comparison of the inharmonicity of Fl for various pianos (Schuck and Young, 1943).",
+    "box_pt": [
+      28.0,
+      353.6,
+      414.0,
+      590.7
+    ],
+    "method": "below",
+    "file": "fig-12-35.png"
+  },
+  {
+    "id": "fig-12-36",
+    "label": "12.36",
+    "pdf_page": 350,
+    "caption_ocr": "Fig. 12.36. Attack and decay curves for partials 1,2,3,4,5, 10, 15,20, and 25 of C1 (f = 32.7 Hz) on a grand piano (Fletcher et aI., 1962).",
+    "box_pt": [
+      28.0,
+      394.3,
+      414.0,
+      590.7
+    ],
+    "method": "below",
+    "file": "fig-12-36.png"
+  },
+  {
+    "id": "fig-12-37",
+    "label": "12.37",
+    "pdf_page": 351,
+    "caption_ocr": "Fig. 12.37. Sound decay curves for low and high notes on a piano (Meyer and Melka, 1983).",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      324.8
+    ],
+    "method": "below",
+    "file": "fig-12-37.png"
+  },
+  {
+    "id": "fig-12-38",
+    "label": "12.38",
+    "pdf_page": 351,
+    "caption_ocr": "Fig. 12.38. Decay times for notes on two grand pianos (Meyer, 1978).",
+    "box_pt": [
+      28.0,
+      346.0,
+      414.0,
+      554.5
+    ],
+    "method": "below",
+    "file": "fig-12-38.png"
+  },
+  {
+    "id": "fig-12-39",
+    "label": "12.39",
+    "pdf_page": 352,
+    "caption_ocr": "Fig. 12.39. Decay times for different partials in five notes on a grand piano (Meyer, 1978).",
+    "box_pt": [
+      28.0,
+      57.6,
+      414.0,
+      275.5
+    ],
+    "method": "below",
+    "file": "fig-12-39.png"
+  },
+  {
+    "id": "fig-12-40",
+    "label": "12.40",
+    "pdf_page": 353,
+    "caption_ocr": "Fig. 12.40. Radiation pattern (vertical plane) for a grand piano in the low, middle, and high registers. Note the increase in radiation between 15 and 35° in the high register when the lid is open (Meyer, 1978).",
+    "box_pt": [
+      28.0,
+      57.1,
+      414.0,
+      571.3
+    ],
+    "method": "below",
+    "file": "fig-12-40.png"
+  }
+]

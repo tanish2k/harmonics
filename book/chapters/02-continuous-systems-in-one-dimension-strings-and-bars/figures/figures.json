@@ -1,0 +1,324 @@
+[
+  {
+    "id": "fig-2-01",
+    "label": "2.1",
+    "pdf_page": 49,
+    "caption_ocr": "Fig. 2.1. Normal modes of a three-mass oscillator. Transverse mode (a) has the lowest frequency and longitudinal mode (f) the highest.",
+    "box_pt": [
+      28.0,
+      59.1,
+      414.0,
+      328.3
+    ],
+    "method": "below",
+    "file": "fig-2-01.png"
+  },
+  {
+    "id": "fig-2-02",
+    "label": "2.2",
+    "pdf_page": 49,
+    "caption_ocr": "Fig. 2.2. Modes of transverse vibration for mass/spring systems with different numbers of masses. A system with N masses has N modes.",
+    "box_pt": [
+      28.0,
+      350.0,
+      414.0,
+      534.5
+    ],
+    "method": "below",
+    "file": "fig-2-02.png"
+  },
+  {
+    "id": "fig-2-03",
+    "label": "2.3",
+    "pdf_page": 50,
+    "caption_ocr": "Fig. 2.3. Segments of a string with tension T.",
+    "box_pt": [
+      28.0,
+      364.0,
+      414.0,
+      586.4
+    ],
+    "method": "below",
+    "file": "fig-2-03.png"
+  },
+  {
+    "id": "fig-2-04",
+    "label": "2.4",
+    "pdf_page": 52,
+    "caption_ocr": "Fig. 2.4. Reflection ofa pulse at a fixed end (a) and at a free end (b). In (a) the appropriate boundary condition can be met by having an imaginary pulse of opposite phase meet the real pulse at x = O. In (b) the imaginary pulse has the same phase.",
+    "box_pt": [
+      28.0,
+      60.7,
+      414.0,
+      239.4
+    ],
+    "method": "below",
+    "file": "fig-2-04.png"
+  },
+  {
+    "id": "fig-2-05",
+    "label": "2.5",
+    "pdf_page": 54,
+    "caption_ocr": "Fig. 2.5. Frequency analysis of a string plucked at its center. Odd-numbered modes of vibration add up in appropriate amplitude and phase to give the shape of the string.",
+    "box_pt": [
+      28.0,
+      465.5,
+      414.0,
+      600.7
+    ],
+    "method": "below",
+    "file": "fig-2-05.png"
+  },
+  {
+    "id": "fig-2-06",
+    "label": "2.6",
+    "pdf_page": 55,
+    "caption_ocr": "Fig. 2.6. Time analysis of the motion of a string plucked at its midpoint through one half cycle. Motion can be thought of as due to two pulses traveling in opposite directions.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      365.6
+    ],
+    "method": "below",
+    "file": "fig-2-06.png"
+  },
+  {
+    "id": "fig-2-07",
+    "label": "2.7",
+    "pdf_page": 56,
+    "caption_ocr": "Fig. 2.7. Spectrum of a string plucked one-fifth of the distance from one end.",
+    "box_pt": [
+      28.0,
+      62.0,
+      414.0,
+      173.3
+    ],
+    "method": "below",
+    "file": "fig-2-07.png"
+  },
+  {
+    "id": "fig-2-08",
+    "label": "2.8",
+    "pdf_page": 56,
+    "caption_ocr": "Fig. 2.8. Time analysis through one half cycle ofthe motion of a string plucked one-fifth of the distance from one end. The motion can be thought of as due to two pulses [representing the two terms in Eq. (2.5)] moving in opposite directions (dashed curves). The resultant motion consists of two bends, one moving clockwise and the other counterclockwise around a parallelogram. The normal force on the end support, as a function of time, is shown at the bottom.",
+    "box_pt": [
+      28.0,
+      183.2,
+      414.0,
+      555.6
+    ],
+    "method": "below",
+    "file": "fig-2-08.png"
+  },
+  {
+    "id": "fig-2-09",
+    "label": "2.9",
+    "pdf_page": 59,
+    "caption_ocr": "Fig. 2.9. Displacement and velocity of a long string at successive times after being struck by a hard narrow hammer having a velocity V.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      291.2
+    ],
+    "method": "below",
+    "file": "fig-2-09.png"
+  },
+  {
+    "id": "fig-2-10",
+    "label": "2.10",
+    "pdf_page": 59,
+    "caption_ocr": "Fig. 2.10. Spectrum envelopes for a string struck at a fraction P of its length: (a) hammer mass M « string mass Ms; (b) M = 0.4 PMs (from Hall, 1986).",
+    "box_pt": [
+      28.0,
+      413.0,
+      414.0,
+      599.8
+    ],
+    "method": "below",
+    "file": "fig-2-10.png"
+  },
+  {
+    "id": "fig-2-11",
+    "label": "2.11",
+    "pdf_page": 60,
+    "caption_ocr": "Fig. 2.11. Displacement and velocity of a bowed string at three positions along its length: (a) at x = Lj4, (b) at the center, and (c) at x = 3Lj4.",
+    "box_pt": [
+      28.0,
+      490.7,
+      414.0,
+      602.5
+    ],
+    "method": "below",
+    "file": "fig-2-11.png"
+  },
+  {
+    "id": "fig-2-12",
+    "label": "2.12",
+    "pdf_page": 61,
+    "caption_ocr": "Fig. 2.12. Motion of a bowed string. (A) Time analysis of the motion, showing the shape of the string at eight successive times during the cycle. (B) Displacement of the bow (dashed line) and the string at the point of contact (solid line) at successive times. The letters correspond to the letters in (A).",
+    "box_pt": [
+      28.0,
+      59.6,
+      414.0,
+      397.9
+    ],
+    "method": "below",
+    "file": "fig-2-12.png"
+  },
+  {
+    "id": "fig-2-13",
+    "label": "2.13",
+    "pdf_page": 62,
+    "caption_ocr": "Fig. 2.13. Forces at x = 0 on a string free to move in the y direction.",
+    "box_pt": [
+      28.0,
+      494.6,
+      414.0,
+      599.7
+    ],
+    "method": "below",
+    "file": "fig-2-13.png"
+  },
+  {
+    "id": "fig-2-14",
+    "label": "2.14",
+    "pdf_page": 64,
+    "caption_ocr": "Fig. 2.14. Graphical solution of cot kL = (m/ M)kL.",
+    "box_pt": [
+      28.0,
+      413.8,
+      414.0,
+      611.0
+    ],
+    "method": "below",
+    "file": "fig-2-14.png"
+  },
+  {
+    "id": "fig-2-15",
+    "label": "2.15",
+    "pdf_page": 67,
+    "caption_ocr": "Fig. 2.15. Schematic behavior of decay times '; caused by various mechanisms as functions of the fundamental frequency 11 of the string, which is assumed to be varied by changing only the string length. '1 is determined by air damping, '2 by internal damping, and, 3 by loss to the support. Arrows indicate the directions in which the curves would be shifted by an increase in the string radius r, the density tension T, and the imaginary part of the Young's modulus E2 and by the mechanical conductivity G",
+    "box_pt": [
+      28.0,
+      58.6,
+      414.0,
+      244.3
+    ],
+    "method": "below",
+    "file": "fig-2-15.png"
+  },
+  {
+    "id": "fig-2-16",
+    "label": "2.16",
+    "pdf_page": 68,
+    "caption_ocr": "Fig. 2.16. Forces and strains in a short segment of a bar (or string).",
+    "box_pt": [
+      28.0,
+      511.8,
+      414.0,
+      600.9
+    ],
+    "method": "below",
+    "file": "fig-2-16.png"
+  },
+  {
+    "id": "fig-2-17",
+    "label": "2.17",
+    "pdf_page": 69,
+    "caption_ocr": "Fig. 2.17. (a) Bending strains in a bar. (b) Bending moments and shear forces in a bar.",
+    "box_pt": [
+      28.0,
+      472.3,
+      414.0,
+      600.0
+    ],
+    "method": "below",
+    "file": "fig-2-17.png"
+  },
+  {
+    "id": "fig-2-18",
+    "label": "2.18",
+    "pdf_page": 70,
+    "caption_ocr": "Fig. 2.1S. Radii of gyration for some simple shapes.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      230.8
+    ],
+    "method": "below",
+    "file": "fig-2-18.png"
+  },
+  {
+    "id": "fig-2-19",
+    "label": "2.19",
+    "pdf_page": 72,
+    "caption_ocr": "Fig. 2.19. Three different end conditions for a bar.",
+    "box_pt": [
+      28.0,
+      430.5,
+      414.0,
+      599.4
+    ],
+    "method": "below",
+    "file": "fig-2-19.png"
+  },
+  {
+    "id": "fig-2-20",
+    "label": "2.20",
+    "pdf_page": 74,
+    "caption_ocr": "Fig. 2.20. Curves showing tangent, cotangent, and hyperbolic tangent functions (from Kinsler et aI., \"Fundamentals of Acoustics,\" 3rd ed., copyright © 1982, John Wiley & Sons, Inc. Reprinted by permission).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      289.1
+    ],
+    "method": "below",
+    "file": "fig-2-20.png"
+  },
+  {
+    "id": "fig-2-21",
+    "label": "2.21",
+    "pdf_page": 75,
+    "caption_ocr": "Fig. 2.21. Bending vibrations of (a) a bar with two free ends, (b) a bar with one clamped end and one free end, and (c) a bar with two supported (hinged) ends. The numbers are relative frequencies; to obtain actual frequencies, multiply by (nK/L2 )JEiP.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      221.6
+    ],
+    "method": "below",
+    "file": "fig-2-21.png"
+  },
+  {
+    "id": "fig-2-22",
+    "label": "2.22",
+    "pdf_page": 77,
+    "caption_ocr": "Fig. 2.22. Graphs of w versus k for (a) an ideal string, (b) a stiff string, and (c) a string loaded with masses spaced a distance a apart.",
+    "box_pt": [
+      28.0,
+      59.0,
+      414.0,
+      163.2
+    ],
+    "method": "below",
+    "file": "fig-2-22.png"
+  },
+  {
+    "id": "fig-2-23",
+    "label": "2.23",
+    "pdf_page": 78,
+    "caption_ocr": "Fig. 2.23. Torsional wave velocities for bars with different cross sections.",
+    "box_pt": [
+      28.0,
+      539.4,
+      414.0,
+      612.8
+    ],
+    "method": "below",
+    "file": "fig-2-23.png"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "fig-20-01",
+    "label": "20.1",
+    "pdf_page": 565,
+    "caption_ocr": "Fig. 20.1. Hologram interferograms offour of the modes of vibration in a IS-in. cymbal: (a) (3,0) mode; (b) (5,0) mode; (c) (6,0) mode; and (d) (13,0 + 2,2), a combination of two modes (Rossing and Peterson, 1982).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      269.7
+    ],
+    "method": "below",
+    "file": "fig-20-01.png"
+  },
+  {
+    "id": "fig-20-02",
+    "label": "20.2",
+    "pdf_page": 565,
+    "caption_ocr": "Fig. 20.2. Modes of vibration of a 38-cm cymbal. The first six modes resemble those of a flat plate, but after that the resonances tend to be combinations of two or more modes (Rossing and Peterson, 1982).",
+    "box_pt": [
+      28.0,
+      388.8,
+      414.0,
+      589.6
+    ],
+    "method": "below",
+    "file": "fig-20-02.png"
+  },
+  {
+    "id": "fig-20-03",
+    "label": "20.3",
+    "pdf_page": 566,
+    "caption_ocr": "Fig. 20.3. Modal frequencies of a 60-cm cymbal (Rossing, 1982).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      254.7
+    ],
+    "method": "below",
+    "file": "fig-20-03.png"
+  },
+  {
+    "id": "fig-20-04",
+    "label": "20.4",
+    "pdf_page": 567,
+    "caption_ocr": "Fig. 20.4. Modal frequencies of two small cymbals (Rossing and Shepherd, 1983).",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      245.5
+    ],
+    "method": "below",
+    "file": "fig-20-04.png"
+  },
+  {
+    "id": "fig-20-05",
+    "label": "20.5",
+    "pdf_page": 568,
+    "caption_ocr": "Fig. 20.5. Decay times of single modes of vibration and octave bands of sound in a 40-cm-diameter cymbal. Octave-band decays were measured for three different strokes (see text), designated as crash (C), ride (R), and soft (S) (Rossing and Shepherd, 1983),",
+    "box_pt": [
+      28.0,
+      57.6,
+      414.0,
+      320.1
+    ],
+    "method": "below",
+    "file": "fig-20-05.png"
+  },
+  {
+    "id": "fig-20-06",
+    "label": "20.6",
+    "pdf_page": 569,
+    "caption_ocr": "Fig. 20.6. Sound spectra of a 40-cm cymbal immediately after striking and after intervals of 0.05, 1.0, and 2.0 s (Rossing and Shepherd, 1983).",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      264.9
+    ],
+    "method": "below",
+    "file": "fig-20-06.png"
+  },
+  {
+    "id": "fig-20-07",
+    "label": "20.7",
+    "pdf_page": 571,
+    "caption_ocr": "Fig. 20.7. Buildup and decay of vibrations in different frequency bands during the first 0.4 s (Rossing and Fletcher, 1982).",
+    "box_pt": [
+      28.0,
+      350.1,
+      414.0,
+      590.3
+    ],
+    "method": "below",
+    "file": "fig-20-07.png"
+  },
+  {
+    "id": "fig-20-08",
+    "label": "20.8",
+    "pdf_page": 572,
+    "caption_ocr": "Fig. 20.S. Buildup and decay of radiated sound (upper curve at each frequency) and acceleration (lower curve at each frequency) in six different frequency bands (Rossing and Fletcher, 1982).",
+    "box_pt": [
+      28.0,
+      59.8,
+      414.0,
+      252.0
+    ],
+    "method": "below",
+    "file": "fig-20-08.png"
+  },
+  {
+    "id": "fig-20-09",
+    "label": "20.9",
+    "pdf_page": 573,
+    "caption_ocr": "Fig. 20.9. Gongs of various shapes. Note the protruding dome at the center.",
+    "box_pt": [
+      28.0,
+      467.7,
+      414.0,
+      600.7
+    ],
+    "method": "below",
+    "file": "fig-20-09.png"
+  },
+  {
+    "id": "fig-20-10",
+    "label": "20.10",
+    "pdf_page": 574,
+    "caption_ocr": "Fig. 20.10. Sound spectrum of a tawa tawa gong. The initial sound (t = 0) comes mainly from two prominent axisymmetric modes, but after 0.5 s many modes of vibration have been excited, which decay at varying rates. Some of the modes are identified at the peaks (Rossing and Shepherd, 1982).",
+    "box_pt": [
+      28.0,
+      59.5,
+      414.0,
+      325.4
+    ],
+    "method": "below",
+    "file": "fig-20-10.png"
+  },
+  {
+    "id": "fig-20-11",
+    "label": "20.11",
+    "pdf_page": 574,
+    "caption_ocr": "Fig. 20.11. Sound spectrum of a large gamelan gong. The principal modes of vibration have frequencies of 67 Hz and 135 Hz, and their corresponding partials are about an octave apart (Rossing and Shepherd, 1982).",
+    "box_pt": [
+      28.0,
+      369.4,
+      414.0,
+      540.9
+    ],
+    "method": "below",
+    "file": "fig-20-11.png"
+  },
+  {
+    "id": "fig-20-12",
+    "label": "20.12",
+    "pdf_page": 575,
+    "caption_ocr": "Fig. 20.12. Two Chinese opera gongs that show a marked pitch glide after being struck a substantial blow. The smaller gong at the left glides upward, while the larger gong at the right glides downward in pitch.",
+    "box_pt": [
+      28.0,
+      406.0,
+      414.0,
+      574.6
+    ],
+    "method": "below",
+    "file": "fig-20-12.png"
+  },
+  {
+    "id": "fig-20-13",
+    "label": "20.13",
+    "pdf_page": 576,
+    "caption_ocr": "Fig. 20.13. (a) A set of crotales tuned to notes on the diatonic scale from C6 through C7 • (b) Cross section of one of the crotales.",
+    "box_pt": [
+      28.0,
+      179.7,
+      414.0,
+      372.5
+    ],
+    "method": "below",
+    "file": "fig-20-13.png"
+  },
+  {
+    "id": "fig-20-14",
+    "label": "20.14",
+    "pdf_page": 577,
+    "caption_ocr": "Fig. 20.14. Chladni patterns showing two modes of vibration of a musical saw. Note that the handle is firmly held by the player's knees while the left hand applies the desired amount of stress by bending the blade (photographs courtesy of Arnold Tubis).",
+    "box_pt": [
+      28.0,
+      430.8,
+      414.0,
+      579.8
+    ],
+    "method": "below",
+    "file": "fig-20-14.png"
+  },
+  {
+    "id": "fig-20-15",
+    "label": "20.15",
+    "pdf_page": 578,
+    "caption_ocr": "Fig. 20.15. Flexatone.",
+    "box_pt": [
+      28.0,
+      57.8,
+      414.0,
+      156.3
+    ],
+    "method": "below",
+    "file": "fig-20-15.png"
+  },
+  {
+    "id": "fig-20-16",
+    "label": "20.16",
+    "pdf_page": 579,
+    "caption_ocr": "Fig. 20.16. Design of a typical steel drum set, showing locations of various notes: (a) lead pan (soprano), (b) double tenor (alto), (c) double second (tenor), (d) cello, and (e) bass (courtesy of Clifford Alexis).",
+    "box_pt": [
+      28.0,
+      202.6,
+      414.0,
+      565.9
+    ],
+    "method": "below",
+    "file": "fig-20-16.png"
+  },
+  {
+    "id": "fig-20-17",
+    "label": "20.17",
+    "pdf_page": 581,
+    "caption_ocr": "Fig. 20.17. Sound spectra from two notes on an alto steel drum. Note the large number of harmonics (Rossing et aI., 1986).",
+    "box_pt": [
+      28.0,
+      59.3,
+      414.0,
+      253.8
+    ],
+    "method": "below",
+    "file": "fig-20-17.png"
+  },
+  {
+    "id": "fig-20-18",
+    "label": "20.18",
+    "pdf_page": 581,
+    "caption_ocr": "Fig. 20.18. Modal shapes observed in three different BP notes in an alto steel drum (Rossing et aI., 1986).",
+    "box_pt": [
+      28.0,
+      274.8,
+      414.0,
+      418.3
+    ],
+    "method": "below",
+    "file": "fig-20-18.png"
+  },
+  {
+    "id": "fig-20-19",
+    "label": "20.19",
+    "pdf_page": 581,
+    "caption_ocr": "Fig. 20.19. Mode shapes observed in two BP notes in a double second steel drum (Hampton et aI., 1987).",
+    "box_pt": [
+      28.0,
+      439.4,
+      414.0,
+      577.1
+    ],
+    "method": "below",
+    "file": "fig-20-19.png"
+  },
+  {
+    "id": "fig-20-20",
+    "label": "20.20",
+    "pdf_page": 583,
+    "caption_ocr": "Fig. 20.20. Holographic interferograms illustrating the motion of an alto steel drum when the note is driven at various frequencies and amplitudes: (a) driven at the",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      500.4
+    ],
+    "method": "below",
+    "file": "fig-20-20.png"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "fig-13-01",
+    "label": "13.1",
+    "pdf_page": 359,
+    "caption_ocr": "Fig. 13.1. The two basic types of a pressure-controlled valve. In each case, the valve cap is held open or closed by a spring. In (a), the blowing pressure Po tends to blow the valve closed, while in (b) the blowing pressure tends to open the valve. The internal pressure p is the control variable and the coordinate x gives the position of the cap relative to its seat.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      242.1
+    ],
+    "method": "below",
+    "file": "fig-13-01.png"
+  },
+  {
+    "id": "fig-13-02",
+    "label": "13.2",
+    "pdf_page": 360,
+    "caption_ocr": "Fig. 13.2. The steady flow characteristic of a pressure-controlled valve of the type shown in Fig. 13.1(a) (solid line). The valve is blown completely closed at point C. The valve admittance is negative over the range AC. The broken line shows, to a different scale, the static flow behavior of a valve with a configuration as in Fig. 13.1 (b).",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      241.0
+    ],
+    "method": "below",
+    "file": "fig-13-02.png"
+  },
+  {
+    "id": "fig-13-03",
+    "label": "13.3",
+    "pdf_page": 361,
+    "caption_ocr": "Fig. 13.3. Typical reed generator configurations: (a) clarinet or saxophone, (b) oboe or bassoon, (c) organ reed pipe, and (d) lips.",
+    "box_pt": [
+      28.0,
+      441.5,
+      414.0,
+      590.2
+    ],
+    "method": "below",
+    "file": "fig-13-03.png"
+  },
+  {
+    "id": "fig-13-04",
+    "label": "13.4",
+    "pdf_page": 364,
+    "caption_ocr": "Fig. 13.4. The real part of the acoustic admittance Y.. for (a) a clarinetlike reed generator, and (b) a trumpetlike lip generator, each blown above the threshold pressure P6. The parameters on the curves give damping coefficients Ys, and OJr is the reed resonance frequency (Fletcher, 1979b).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      484.8
+    ],
+    "method": "below",
+    "file": "fig-13-04.png"
+  },
+  {
+    "id": "fig-13-05",
+    "label": "13.5",
+    "pdf_page": 365,
+    "caption_ocr": "Fig. 13.5. Complex admittance Y,. as a function of blowing pressure Po for reed generators in (a) a blown-closed and (b) a blown-open configuration. The threshold pressure and the closing pressure Po for case (a) are shown.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      229.3
+    ],
+    "method": "below",
+    "file": "fig-13-05.png"
+  },
+  {
+    "id": "fig-13-06",
+    "label": "13.6",
+    "pdf_page": 366,
+    "caption_ocr": "Fig. 13.6. Complex admittance Y, as a function of frequency for reed generators in (a) a blown-closed and (b) a blown-open configuration. Blowing pressure Po is shown as a param'eter in kilopascals for the particular reed calculated, which has ::::: 0.5 kPa",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      231.4
+    ],
+    "method": "below",
+    "file": "fig-13-06.png"
+  },
+  {
+    "id": "fig-13-07",
+    "label": "13.7",
+    "pdf_page": 368,
+    "caption_ocr": "Fig. 13.7. Pressure threshold for self-oscillation ofa blown-open reed supplied with air from a reservoir of specified volume. Details of the scales on each axis depend on the properties of the reed.",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      250.9
+    ],
+    "method": "below",
+    "file": "fig-13-07.png"
+  }
+]

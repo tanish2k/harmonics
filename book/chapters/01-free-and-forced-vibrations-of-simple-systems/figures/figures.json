@@ -1,0 +1,352 @@
+[
+  {
+    "id": "fig-1-01",
+    "label": "1.1",
+    "pdf_page": 19,
+    "caption_ocr": "Fig. 1.1. Simple mass-spring vibrating system.",
+    "box_pt": [
+      28.0,
+      490.1,
+      414.0,
+      601.9
+    ],
+    "method": "below",
+    "file": "fig-1-01.png"
+  },
+  {
+    "id": "fig-1-02",
+    "label": "1.2",
+    "pdf_page": 20,
+    "caption_ocr": "Fig. 1.2. Relative phase of displacement x, velocity v, and acceleration a of a simple vibrator.",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      186.4
+    ],
+    "method": "below",
+    "file": "fig-1-02.png"
+  },
+  {
+    "id": "fig-1-03",
+    "label": "1.3",
+    "pdf_page": 21,
+    "caption_ocr": "Fig. 1.3. Phasor representation of the complex displacement, velocity, and acceleration of a linear oscillator.",
+    "box_pt": [
+      28.0,
+      426.3,
+      414.0,
+      590.4
+    ],
+    "method": "below",
+    "file": "fig-1-03.png"
+  },
+  {
+    "id": "fig-1-04",
+    "label": "1.4",
+    "pdf_page": 22,
+    "caption_ocr": "Fig. 1.4. Phasor representation of two simple harmonic motions having the same frequency.",
+    "box_pt": [
+      28.0,
+      435.4,
+      414.0,
+      588.8
+    ],
+    "method": "below",
+    "file": "fig-1-04.png"
+  },
+  {
+    "id": "fig-1-05",
+    "label": "1.5",
+    "pdf_page": 24,
+    "caption_ocr": "Fig. 1.5. Waveform resulting from linear superposition of simple harmonic motions with angular frequencies WI and W 2 •",
+    "box_pt": [
+      28.0,
+      465.4,
+      414.0,
+      589.1
+    ],
+    "method": "below",
+    "file": "fig-1-05.png"
+  },
+  {
+    "id": "fig-1-06",
+    "label": "1.6",
+    "pdf_page": 26,
+    "caption_ocr": "Fig. 1.6. Displacement of a harmonic oscillator with Vo = 0 for different values of damping. The relaxation time is given by l/rx. Critical damping occurs when rx = Woo",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      190.9
+    ],
+    "method": "below",
+    "file": "fig-1-06.png"
+  },
+  {
+    "id": "fig-1-07",
+    "label": "1.7",
+    "pdf_page": 27,
+    "caption_ocr": "Fig. 1.7. Simple vibrating systems: (a) piston in a cylinder; (b) Helmholtz resonator with neck oflength L; (c) Helmholtz resonator without a neck; and (d) simple pendulum.",
+    "box_pt": [
+      28.0,
+      438.4,
+      414.0,
+      590.9
+    ],
+    "method": "below",
+    "file": "fig-1-07.png"
+  },
+  {
+    "id": "fig-1-08",
+    "label": "1.8",
+    "pdf_page": 29,
+    "caption_ocr": "Fig. 1.8. Simple electrical oscillator with inductance L, resistance R, and capacitance C.",
+    "box_pt": [
+      28.0,
+      470.6,
+      414.0,
+      589.3
+    ],
+    "method": "below",
+    "file": "fig-1-08.png"
+  },
+  {
+    "id": "fig-1-09",
+    "label": "1.9",
+    "pdf_page": 30,
+    "caption_ocr": "Fig. 1.9. MaSS]ring combinations that vibrate at single frequencies: (a) fo = (1/27t) K/2m; (b) fo = (1/27t)J2K/m; (c) fo = (1/27t)JK/2m; (d) fo = (1/27t)JK/4m; and (e) fo = (1/27t)JK/m.",
+    "box_pt": [
+      28.0,
+      184.6,
+      414.0,
+      371.3
+    ],
+    "method": "below",
+    "file": "fig-1-09.png"
+  },
+  {
+    "id": "fig-1-10",
+    "label": "1.10",
+    "pdf_page": 30,
+    "caption_ocr": "Fig. 1.10. Longitudinal (a) and transverse (b) oscillations of a mass-spring system.",
+    "box_pt": [
+      28.0,
+      489.2,
+      414.0,
+      587.7
+    ],
+    "method": "below",
+    "file": "fig-1-10.png"
+  },
+  {
+    "id": "fig-1-11",
+    "label": "1.11",
+    "pdf_page": 32,
+    "caption_ocr": "Fig. 1.11. A damped harmonic oscillator with driving force f(t).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      134.9
+    ],
+    "method": "below",
+    "file": "fig-1-11.png"
+  },
+  {
+    "id": "fig-1-12",
+    "label": "1.12",
+    "pdf_page": 33,
+    "caption_ocr": "Fig. 1.12. Frequency dependence of the magnitude x and phase ({fox - (foF) of the displacement of a linear harmonic oscillator.",
+    "box_pt": [
+      28.0,
+      169.1,
+      414.0,
+      589.4
+    ],
+    "method": "below",
+    "file": "fig-1-12.png"
+  },
+  {
+    "id": "fig-1-13",
+    "label": "1.13",
+    "pdf_page": 34,
+    "caption_ocr": "Fig. 1.13. Real and imaginary parts of the mechanical impedance and admittance for a harmonic oscillator of the same type as in Fig. 1.12: (a) mechanical impedance; (b) mechanical admittance or mobility; (c) Nyquist plot showing the imaginary part of admittance versus the real part, with frequency as a parameter.",
+    "box_pt": [
+      28.0,
+      263.5,
+      414.0,
+      565.4
+    ],
+    "method": "below",
+    "file": "fig-1-13.png"
+  },
+  {
+    "id": "fig-1-14",
+    "label": "1.14",
+    "pdf_page": 35,
+    "caption_ocr": "Fig. 1.14. Response of a damped oscillator (Q = 10) to impulsive excitation (by the application of a large force for a very short time, for example). The amplitude falls to 37% of its initial value in time T, which corresponds to Q/n cycles.",
+    "box_pt": [
+      28.0,
+      372.3,
+      414.0,
+      566.5
+    ],
+    "method": "below",
+    "file": "fig-1-14.png"
+  },
+  {
+    "id": "fig-1-15",
+    "label": "1.15",
+    "pdf_page": 36,
+    "caption_ocr": "Fig. 1.15. Response of a simple oscillator to a sinusoidal force applied suddenly. The ratio f ifo varies from 0.2 to 4.0, and Q = 10 in each case. Note that the scale of amplitude is different in each case (from Fletcher, 1982).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      304.3
+    ],
+    "method": "below",
+    "file": "fig-1-15.png"
+  },
+  {
+    "id": "fig-1-16",
+    "label": "1.16",
+    "pdf_page": 37,
+    "caption_ocr": "Fig. 1.16. Two-dimensional oscillator consisting of a mass m and two pairs of springs.",
+    "box_pt": [
+      28.0,
+      448.4,
+      414.0,
+      601.6
+    ],
+    "method": "below",
+    "file": "fig-1-16.png"
+  },
+  {
+    "id": "fig-1-17",
+    "label": "1.17",
+    "pdf_page": 38,
+    "caption_ocr": "Fig. 1.17. Two-dimensional oscillator of Fig. 1.16 rotated through an angle O. The normal modes remain unchanged, but the normal coordinates are no longer x and y.",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      255.7
+    ],
+    "method": "below",
+    "file": "fig-1-17.png"
+  },
+  {
+    "id": "fig-1-18",
+    "label": "1.18",
+    "pdf_page": 39,
+    "caption_ocr": "Fig. 1.18. Two useful displays of (a) force F(t) and (b) displacement x(t) from which the phase angle ¢i can be determined.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      180.0
+    ],
+    "method": "below",
+    "file": "fig-1-18.png"
+  },
+  {
+    "id": "fig-1-19",
+    "label": "1.19",
+    "pdf_page": 39,
+    "caption_ocr": "Fig. 1.19. Lissajous figures obtained by displaying cos W 2 t versus cos W 1 t, where mW1 = nW2 for different integers m, n.",
+    "box_pt": [
+      28.0,
+      504.3,
+      414.0,
+      601.7
+    ],
+    "method": "below",
+    "file": "fig-1-19.png"
+  },
+  {
+    "id": "fig-1-20",
+    "label": "1.20",
+    "pdf_page": 40,
+    "caption_ocr": "Fig. 1.20. Oscillating systems consisting of two masses and three springs. In (a) the masses move in a line; in (b) they move in a plane, so transverse oscillations are possible as well as longitudinal oscillations.",
+    "box_pt": [
+      28.0,
+      474.2,
+      414.0,
+      589.6
+    ],
+    "method": "below",
+    "file": "fig-1-20.png"
+  },
+  {
+    "id": "fig-1-21",
+    "label": "1.21",
+    "pdf_page": 43,
+    "caption_ocr": "Fig. 1.21. Amplitude versus frequency for a nonlinear oscillating system. The dashed curve represents free oscillations.",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      176.1
+    ],
+    "method": "below",
+    "file": "fig-1-21.png"
+  },
+  {
+    "id": "fig-1-22",
+    "label": "1.22",
+    "pdf_page": 43,
+    "caption_ocr": "Fig. 1.22. (a) Response curves for oscillating system with softening spring behavior at small and large amplitudes. (b) Response curve for hardening spring behavior. (c) Response curve illustrating amplitude jumps at certain frequencies that lead to hysteresis.",
+    "box_pt": [
+      28.0,
+      404.6,
+      414.0,
+      556.1
+    ],
+    "method": "below",
+    "file": "fig-1-22.png"
+  },
+  {
+    "id": "fig-1-a1-01",
+    "label": "A1.1",
+    "pdf_page": 45,
+    "caption_ocr": "Fig. ALl. (a) A simple mechanical oscillator. (b) Its equivalent electrical circuit. (c) Circuit of electrical analogs.",
+    "box_pt": [
+      28.0,
+      340.2,
+      414.0,
+      590.3
+    ],
+    "method": "below",
+    "file": "fig-1-a1-01.png"
+  },
+  {
+    "id": "fig-1-a1-02",
+    "label": "A1.2",
+    "pdf_page": 46,
+    "caption_ocr": "Fig. Al.2. Mechanical oscillating systems and their equivalent electrical circuits.",
+    "box_pt": [
+      28.0,
+      59.6,
+      414.0,
+      272.1
+    ],
+    "method": "below",
+    "file": "fig-1-a1-02.png"
+  },
+  {
+    "id": "fig-1-a1-03",
+    "label": "A1.3",
+    "pdf_page": 46,
+    "caption_ocr": "Fig. Al.3. Frequency response of the oscillating system shown in Fig. A1.2(a) as represented by the equivalent circuit in Fig. A1.2(b).",
+    "box_pt": [
+      28.0,
+      455.6,
+      414.0,
+      588.7
+    ],
+    "method": "below",
+    "file": "fig-1-a1-03.png"
+  }
+]

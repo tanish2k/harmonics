@@ -1,0 +1,310 @@
+[
+  {
+    "id": "fig-21-01",
+    "label": "21.1",
+    "pdf_page": 587,
+    "caption_ocr": "Fig. 21.1. The first five vibrational modes of a tuned church bell or carillon bell. Dashed lines indicate the nodes. Frequencies (Hz) relative to the prime and names of the corresponding partials are given below each diagram (Rossing, 1984b).",
+    "box_pt": [
+      28.0,
+      491.0,
+      414.0,
+      589.0
+    ],
+    "method": "below",
+    "file": "fig-21-01.png"
+  },
+  {
+    "id": "fig-21-02",
+    "label": "21.2",
+    "pdf_page": 588,
+    "caption_ocr": "Fig. 21.2. Motion of a bell for inextensional modes of small m. Modes with m = 0 and m = 1 require one or more nodal circles (n > 0).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      177.8
+    ],
+    "method": "below",
+    "file": "fig-21-02.png"
+  },
+  {
+    "id": "fig-21-03",
+    "label": "21.3",
+    "pdf_page": 588,
+    "caption_ocr": "Fig. 21.3. Periodic table of inextensional modes of vibration in a church bell. Below each drawing are the modal frequencies of a D5 church bell relative to the prime (which has essentially the same frequency as the strike note in a bell of high quality). At lower left, (m, n) gives the number of nodal meridians 2m and nodal circles n (Rossing and Perrin, 1987).",
+    "box_pt": [
+      28.0,
+      299.1,
+      414.0,
+      567.3
+    ],
+    "method": "below",
+    "file": "fig-21-03.png"
+  },
+  {
+    "id": "fig-21-04",
+    "label": "21.4",
+    "pdf_page": 589,
+    "caption_ocr": "Fig. 21.4. Vibrational frequencies of groups in a Ds church bell (Perrin et a!.,",
+    "box_pt": [
+      28.0,
+      237.3,
+      414.0,
+      575.7
+    ],
+    "method": "below",
+    "file": "fig-21-04.png"
+  },
+  {
+    "id": "fig-21-05",
+    "label": "21.5",
+    "pdf_page": 590,
+    "caption_ocr": "Fig. 21.5. Modal shapes in a church bell predicted by finite element calculation for the inextensional modes with m = 3: (a) (3,1), (b) (3, (c) (3, 2), (d) (3, 3), (e) (3, 4), (f) (3, 5),",
+    "box_pt": [
+      28.0,
+      57.8,
+      414.0,
+      310.4
+    ],
+    "method": "below",
+    "file": "fig-21-05.png"
+  },
+  {
+    "id": "fig-21-06",
+    "label": "21.6",
+    "pdf_page": 591,
+    "caption_ocr": "Fig. 21.6. Motion of a bell for extensional modes of small m.",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      185.8
+    ],
+    "method": "below",
+    "file": "fig-21-06.png"
+  },
+  {
+    "id": "fig-21-07",
+    "label": "21.7",
+    "pdf_page": 591,
+    "caption_ocr": "Fig. 21.7. Motion of a bell for the m = 3, ring axial mode (Rossing and Perrin, 1987).",
+    "box_pt": [
+      28.0,
+      375.3,
+      414.0,
+      587.8
+    ],
+    "method": "below",
+    "file": "fig-21-07.png"
+  },
+  {
+    "id": "fig-21-08",
+    "label": "21.8",
+    "pdf_page": 594,
+    "caption_ocr": "Fig. 21.8. Effect of nine different partials in determining the strike note of a bell. !!.P I P is the relative change in pitch resulting from a change in the relative frequency !!.JIJ of a partial. Note the great importance of the fifth and sixth partials (octave and twelfth) followed by the seventh partial (upper octave); other partials are relatively unimportant (Eggen, 1986).",
+    "box_pt": [
+      28.0,
+      165.7,
+      414.0,
+      551.7
+    ],
+    "method": "below",
+    "file": "fig-21-08.png"
+  },
+  {
+    "id": "fig-21-09",
+    "label": "21.9",
+    "pdf_page": 596,
+    "caption_ocr": "Fig. 21.9. Profiles of major-third bells (dashed curves) compared to a minor-third bell (solid curve) (from Lehr, 1987).",
+    "box_pt": [
+      28.0,
+      59.5,
+      414.0,
+      338.8
+    ],
+    "method": "below",
+    "file": "fig-21-09.png"
+  },
+  {
+    "id": "fig-21-10",
+    "label": "21.10",
+    "pdf_page": 597,
+    "caption_ocr": "Fig. 21.10. Relative frequencies of the first eight partials in two major-third bells compared to those in a traditional minor-third bell. Note that the hum, prime, fifth, and octave partials remain the same (adapted from Lehr, 1987).",
+    "box_pt": [
+      28.0,
+      57.9,
+      414.0,
+      375.9
+    ],
+    "method": "below",
+    "file": "fig-21-10.png"
+  },
+  {
+    "id": "fig-21-11",
+    "label": "21.11",
+    "pdf_page": 599,
+    "caption_ocr": "Fig. 21.11. Two new major-third bells (left) compared to conventional (minor-third) bells with the same pitches.",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      286.4
+    ],
+    "method": "below",
+    "file": "fig-21-11.png"
+  },
+  {
+    "id": "fig-21-12",
+    "label": "21.12",
+    "pdf_page": 599,
+    "caption_ocr": "Fig. 21.12. Two-octave carillon with 23 major-third bells, ranging from Ds · to D7 (courtesy of Royal Eijsbouts Foundry).",
+    "box_pt": [
+      28.0,
+      307.8,
+      414.0,
+      587.6
+    ],
+    "method": "below",
+    "file": "fig-21-12.png"
+  },
+  {
+    "id": "fig-21-13",
+    "label": "21.13",
+    "pdf_page": 601,
+    "caption_ocr": "Fig. 21.13. Measurements of the bells in three Hemony carillons: Oude Kerk, Amsterdam, FranlYois Hemony, 1658; Dom Toren, Utrecht, Frans and Pieter Hemony, 1663; and Heilige Sulpiciuskerk, Diest, Pieter Hemony, 1670. The solid lines represent a II! scaling law (from Bigelow, 1961).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      267.8
+    ],
+    "method": "below",
+    "file": "fig-21-13.png"
+  },
+  {
+    "id": "fig-21-14",
+    "label": "21.14",
+    "pdf_page": 603,
+    "caption_ocr": "Fig. 21.14. Vibrational frequencies of a Cs handbell (Rossing et aI., 1984).",
+    "box_pt": [
+      28.0,
+      336.2,
+      414.0,
+      611.6
+    ],
+    "method": "below",
+    "file": "fig-21-14.png"
+  },
+  {
+    "id": "fig-21-15",
+    "label": "21.15",
+    "pdf_page": 604,
+    "caption_ocr": "Fig. 21.15. Periodic table of vibrational modes in a handbell. Below each drawing are the relative modal frequencies in a Malmark Cs handbell. At lower left, (m, n) gives the number of nodal meridians 2m and nodal circles n (Rossing and Perrin, 1987).",
+    "box_pt": [
+      28.0,
+      56.6,
+      414.0,
+      305.6
+    ],
+    "method": "below",
+    "file": "fig-21-15.png"
+  },
+  {
+    "id": "fig-21-16",
+    "label": "21.16",
+    "pdf_page": 604,
+    "caption_ocr": "Fig. 21.16. Time-average hologram interferograms of vibrational modes in a Cs hand￾bell",
+    "box_pt": [
+      28.0,
+      338.4,
+      414.0,
+      599.7
+    ],
+    "method": "below",
+    "file": "fig-21-16.png"
+  },
+  {
+    "id": "fig-21-17",
+    "label": "21.17",
+    "pdf_page": 606,
+    "caption_ocr": "Fig. 21.17. Sound decay from two handbells. The first and second harmonics are radiated by the (2,0) mode, the third harmonic by the (3,0) mode. (a) G4 bell in positions that give maximum and minimum warble in the fundamental; decay times are 30,15, and 22 s for the three harmonics. (b) C6 bell in two different positions; decay times are 9.0, 4.4, and 7.4 s (Rossing and Sathoff, 1980).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      317.1
+    ],
+    "method": "below",
+    "file": "fig-21-17.png"
+  },
+  {
+    "id": "fig-21-18",
+    "label": "21.18",
+    "pdf_page": 607,
+    "caption_ocr": "Fig. 21.18. Scaling of a five-octave set of Malmark handbells (SathofT and Rossing, 1983).",
+    "box_pt": [
+      28.0,
+      57.0,
+      414.0,
+      253.5
+    ],
+    "method": "below",
+    "file": "fig-21-18.png"
+  },
+  {
+    "id": "fig-21-19",
+    "label": "21.19",
+    "pdf_page": 609,
+    "caption_ocr": "Fig. 21.19. Comparison of the principal partials of handbell sound radiated along the bell axis (a) and at right angles to the axis (b) with hard (--) and soft (-- -) clappers, respectively. Sound pressure levels were recorded 1 m from each handbell in an anechoic room (Rossing and Sathoff, 1980).",
+    "box_pt": [
+      28.0,
+      56.8,
+      414.0,
+      274.6
+    ],
+    "method": "below",
+    "file": "fig-21-19.png"
+  },
+  {
+    "id": "fig-21-20",
+    "label": "21.20",
+    "pdf_page": 610,
+    "caption_ocr": "Fig. 21.20. Modal frequencies in a Chinese two-tone bell. Note that most modes occur in pairs (Rossing et aI., 1988).",
+    "box_pt": [
+      28.0,
+      333.8,
+      414.0,
+      582.5
+    ],
+    "method": "below",
+    "file": "fig-21-20.png"
+  },
+  {
+    "id": "fig-21-21",
+    "label": "21.21",
+    "pdf_page": 611,
+    "caption_ocr": "Fig. 21.21. First six modes in (a) a Chinese two-tone bell; (b) a church bell; and (c) a handbe\\l. Dashed lines indicate locations of nodes (Rossing et al., 1988).",
+    "box_pt": [
+      28.0,
+      57.3,
+      414.0,
+      296.1
+    ],
+    "method": "below",
+    "file": "fig-21-21.png"
+  },
+  {
+    "id": "fig-21-22",
+    "label": "21.22",
+    "pdf_page": 612,
+    "caption_ocr": "Fig. 21.22. A Japanese temple bell 30.3 cm in diameter and a cross section showing the thickness (Obata and Tesima, 1933-1934).",
+    "box_pt": [
+      28.0,
+      274.2,
+      414.0,
+      574.2
+    ],
+    "method": "below",
+    "file": "fig-21-22.png"
+  }
+]

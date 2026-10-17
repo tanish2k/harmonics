@@ -1,0 +1,254 @@
+[
+  {
+    "id": "fig-8-01",
+    "label": "8.1",
+    "pdf_page": 186,
+    "caption_ocr": "Fig. 8.1. Pressure and transverse flow patterns for the lowest three transverse modes of a cylindrical pipe. The plane-wave mode is not shown.",
+    "box_pt": [
+      28.0,
+      414.8,
+      414.0,
+      600.9
+    ],
+    "method": "below",
+    "file": "fig-8-01.png"
+  },
+  {
+    "id": "fig-8-02",
+    "label": "8.2",
+    "pdf_page": 188,
+    "caption_ocr": "Fig. S.2. Acoustic flow patterns and pressure maxima and minima for higher modes in a cylindrical duct. (a)-(c) are modes propagating to the right at a frequency a little above cut-off; (d) and (e) are evanescent modes below cutoff.",
+    "box_pt": [
+      28.0,
+      57.9,
+      414.0,
+      284.4
+    ],
+    "method": "below",
+    "file": "fig-8-02.png"
+  },
+  {
+    "id": "fig-8-03",
+    "label": "8.3",
+    "pdf_page": 189,
+    "caption_ocr": "Fig. 8.3. Real part of the characteristic impedance Zo, in units of pelS, as a function of the parameter ry (after Benade, 1968).",
+    "box_pt": [
+      28.0,
+      434.8,
+      414.0,
+      590.2
+    ],
+    "method": "below",
+    "file": "fig-8-03.png"
+  },
+  {
+    "id": "fig-8-04",
+    "label": "8.4",
+    "pdf_page": 190,
+    "caption_ocr": "Fig. 8.4. Imaginary part of the characteristic impedance Zo, in units of pelS, as a function of the parameter rv (after Benade, 1968).",
+    "box_pt": [
+      28.0,
+      57.1,
+      414.0,
+      201.7
+    ],
+    "method": "below",
+    "file": "fig-8-04.png"
+  },
+  {
+    "id": "fig-8-05",
+    "label": "8.5",
+    "pdf_page": 190,
+    "caption_ocr": "Fig. 8.5. The phase velocity v, relative to the free-air sound velocity e, as a function of the parameter rv (after Benade, 1968).",
+    "box_pt": [
+      28.0,
+      438.0,
+      414.0,
+      588.8
+    ],
+    "method": "below",
+    "file": "fig-8-05.png"
+  },
+  {
+    "id": "fig-8-06",
+    "label": "8.6",
+    "pdf_page": 191,
+    "caption_ocr": "Fig. 8.6. The attenuation coefficient a in (metersfl at frequency f, plotted as a/j, as a function of the parameter r, (after Benade, 1968).",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      203.3
+    ],
+    "method": "below",
+    "file": "fig-8-06.png"
+  },
+  {
+    "id": "fig-8-07",
+    "label": "8.7",
+    "pdf_page": 194,
+    "caption_ocr": "Fig. 8.7. The acoustic resistance R and the acoustic reactance X, both in units of pc/na2, for a circular piston (or open pipe) of radius a set in an infinite plane baffle, as functions of the frequency parameter ka (after Beranek, 1954).",
+    "box_pt": [
+      28.0,
+      59.0,
+      414.0,
+      320.6
+    ],
+    "method": "below",
+    "file": "fig-8-07.png"
+  },
+  {
+    "id": "fig-8-08",
+    "label": "8.8",
+    "pdf_page": 195,
+    "caption_ocr": "Fig. 8.8. The acoustic resistance R and the acoustic reactance X, both in units of pc/na2, for the open end of a circular cylindrical pipe of radius a, as functions of the frequency parameter ka (after Beranek, 1954).",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      322.7
+    ],
+    "method": "below",
+    "file": "fig-8-08.png"
+  },
+  {
+    "id": "fig-8-09",
+    "label": "8.9",
+    "pdf_page": 195,
+    "caption_ocr": "Fig. 8.9. The calculated end correction A for a cylindrical pipe of radius a, plotted as A/a, as a function of the frequency parameter ka, (after Levine and Schwinger, 1948).",
+    "box_pt": [
+      28.0,
+      355.3,
+      414.0,
+      566.1
+    ],
+    "method": "below",
+    "file": "fig-8-09.png"
+  },
+  {
+    "id": "fig-8-10",
+    "label": "8.10",
+    "pdf_page": 197,
+    "caption_ocr": "Fig. 8.10. The directional patterns calculated by Levine and Schwinger for radiation from an unbaffied circular pipe of radius a. The radial scale is in each case 40 dB and the directional index has the calculated value shown (after Beranek, 1954).",
+    "box_pt": [
+      28.0,
+      58.9,
+      414.0,
+      565.2
+    ],
+    "method": "below",
+    "file": "fig-8-10.png"
+  },
+  {
+    "id": "fig-8-11",
+    "label": "8.11",
+    "pdf_page": 198,
+    "caption_ocr": "Fig. 8.11. Magnitude of the acoustic input impedance Z'N' in terms of the characteristic impedance Zo, for open cylindrical pipes of length 1 m and diameters of (a) 2 cm and (b) 10 cm.",
+    "box_pt": [
+      28.0,
+      214.1,
+      414.0,
+      578.6
+    ],
+    "method": "below",
+    "file": "fig-8-11.png"
+  },
+  {
+    "id": "fig-8-12",
+    "label": "8.12",
+    "pdf_page": 200,
+    "caption_ocr": "Fig. 8.12. The oblate spheroidal coordinate system in which the wave equation is separable. If the hyperboloid of revolution (shown in heavy outline) is taken as the horn, then the oblate spheroidal surfaces orthogonal to this and lying within it are the wave fronts. Note that such a hyperboloid horn can be smoothly joined to a cylindrical pipe of appropriate diameter, as shown.",
+    "box_pt": [
+      28.0,
+      357.5,
+      414.0,
+      554.5
+    ],
+    "method": "below",
+    "file": "fig-8-12.png"
+  },
+  {
+    "id": "fig-8-13",
+    "label": "8.13",
+    "pdf_page": 201,
+    "caption_ocr": "Fig. 8.13. In a horn, the wavefront has approximately the form of a spherical cap of area S and effective radius r based upon the local tangent cone and cutting the axis at a point with coordinate x.",
+    "box_pt": [
+      28.0,
+      395.7,
+      414.0,
+      578.6
+    ],
+    "method": "below",
+    "file": "fig-8-13.png"
+  },
+  {
+    "id": "fig-8-14",
+    "label": "8.14",
+    "pdf_page": 203,
+    "caption_ocr": "Fig. 8.14. The geometry of a horn at anyone place is characterized by the external longitudinal radius of curvature RL and the internal transverse radius of curvature RT",
+    "box_pt": [
+      28.0,
+      59.0,
+      414.0,
+      291.3
+    ],
+    "method": "below",
+    "file": "fig-8-14.png"
+  },
+  {
+    "id": "fig-8-15",
+    "label": "8.15",
+    "pdf_page": 206,
+    "caption_ocr": "Fig. S.15. The input impedance of a conical horn of length 1 m, throat diameter",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      250.4
+    ],
+    "method": "below",
+    "file": "fig-8-15.png"
+  },
+  {
+    "id": "fig-8-16",
+    "label": "8.16",
+    "pdf_page": 207,
+    "caption_ocr": "Fig. 8.16. The form of a Besssel horn with parameter e > o.",
+    "box_pt": [
+      28.0,
+      417.3,
+      414.0,
+      600.0
+    ],
+    "method": "below",
+    "file": "fig-8-16.png"
+  },
+  {
+    "id": "fig-8-17",
+    "label": "8.17",
+    "pdf_page": 208,
+    "caption_ocr": "Fig. 8.17. The horn function F for a Bessel horn calculated on the basis of (a) the plane wave approximation and (b) the spherical wave approximation. When k2 < F, the wave is attenuated instead of being propagated (after Benade and Jansson, 1974).",
+    "box_pt": [
+      28.0,
+      308.8,
+      414.0,
+      576.1
+    ],
+    "method": "below",
+    "file": "fig-8-17.png"
+  },
+  {
+    "id": "fig-8-18",
+    "label": "8.18",
+    "pdf_page": 210,
+    "caption_ocr": "Fig. 8.18. Frequencies of the input impedance maxima for a compound horn, of the shape shown, as a function of the fraction of horn length that is conical.",
+    "box_pt": [
+      28.0,
+      59.5,
+      414.0,
+      345.7
+    ],
+    "method": "below",
+    "file": "fig-8-18.png"
+  }
+]

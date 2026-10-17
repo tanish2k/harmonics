@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig-5-01",
+    "label": "5.1",
+    "pdf_page": 145,
+    "caption_ocr": "Fig. 5.1. The steady frequency response of a nonlinear oscillator of the Duffing type excited by an external sinusoidal force. The dotted curves show the response for a smaller exciting force, while the vertical broken lines show transitions as the frequency is swept with a constant exciting force.",
+    "box_pt": [
+      28.0,
+      58.4,
+      414.0,
+      380.4
+    ],
+    "method": "below",
+    "file": "fig-5-01.png"
+  }
+]

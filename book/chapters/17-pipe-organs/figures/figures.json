@@ -1,0 +1,170 @@
+[
+  {
+    "id": "fig-17-01",
+    "label": "17.1",
+    "pdf_page": 479,
+    "caption_ocr": "Fig. 17.1. The pipes of an organ are laid out as a matrix. Each row of the matrix contains the pipes of a single rank; each column of the matrix contains all the pipes for a single note. Drawstops control the admission of air to the pipes of a rank and keys of a keyboard control the admission of air to the pipes of a note. Pipes on all active intersections produce sound (Fletcher and Thwaites, 1983). (Copyright © Scientific American.)",
+    "box_pt": [
+      28.0,
+      337.5,
+      414.0,
+      560.1
+    ],
+    "method": "below",
+    "file": "fig-17-01.png"
+  },
+  {
+    "id": "fig-17-02",
+    "label": "17.2",
+    "pdf_page": 480,
+    "caption_ocr": "Fig. 17.2. Pipe ranks in the Swell division of the organ of the Sydney Opera House. Each rank is split and arranged symmetrically (Fletcher and Thwaites, 1983). (Copy￾right",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      301.0
+    ],
+    "method": "below",
+    "file": "fig-17-02.png"
+  },
+  {
+    "id": "fig-17-03",
+    "label": "17.3",
+    "pdf_page": 481,
+    "caption_ocr": "Fig. 17.3. Display pipes ofthe organ at the Sydney Opera House. Pipes of appropriate size are borrowed from various ranks of the organ and moved to positions at the front of the case. Display pipes are linked to their normal positions by wind trunks and produce sound in the normal way (Fletcher and Thwaites, 1983). (Copyright © Scientific American.)",
+    "box_pt": [
+      28.0,
+      58.5,
+      414.0,
+      369.0
+    ],
+    "method": "below",
+    "file": "fig-17-03.png"
+  },
+  {
+    "id": "fig-17-04",
+    "label": "17.4",
+    "pdf_page": 482,
+    "caption_ocr": "Fig. 17.4. A typical organ tracker action and slider chest. Two independent manuals with slightly different action are shown (Bonavia-Hunt, 1950).",
+    "box_pt": [
+      28.0,
+      59.2,
+      414.0,
+      337.8
+    ],
+    "method": "below",
+    "file": "fig-17-04.png"
+  },
+  {
+    "id": "fig-17-05",
+    "label": "17.5",
+    "pdf_page": 483,
+    "caption_ocr": "Fig. 17.5. The console of a large organ. The drawstops are mounted on the wings, buttons under each keyboard control groups of stops, usually in an adjustable manner, and their functions are duplicated by toe studs. The inclined flat pedals control the opening of the various swell shutters (Aeolian-Skinner).",
+    "box_pt": [
+      28.0,
+      58.7,
+      414.0,
+      306.2
+    ],
+    "method": "below",
+    "file": "fig-17-05.png"
+  },
+  {
+    "id": "fig-17-06",
+    "label": "17.6",
+    "pdf_page": 484,
+    "caption_ocr": "Fig. 17.6. Sectional views of a stopped wooden flue pipe and an open metal flue pipe. Details of construction vary from one builder to another.",
+    "box_pt": [
+      28.0,
+      393.7,
+      414.0,
+      587.6
+    ],
+    "method": "below",
+    "file": "fig-17-06.png"
+  },
+  {
+    "id": "fig-17-07",
+    "label": "17.7",
+    "pdf_page": 490,
+    "caption_ocr": "Fig. 17.7. Varieties of flue pipes. From left to right: a stopped wooden flute; a string￾toned",
+    "box_pt": [
+      28.0,
+      57.2,
+      414.0,
+      439.9
+    ],
+    "method": "below",
+    "file": "fig-17-07.png"
+  },
+  {
+    "id": "fig-17-08",
+    "label": "17.8",
+    "pdf_page": 494,
+    "caption_ocr": "Fig. 17.8. Typical radiation patterns for three harmonics of an open flue pipe, standing vertically. The total end correction is assumed to be 20% of the pipe length.",
+    "box_pt": [
+      28.0,
+      59.0,
+      414.0,
+      189.3
+    ],
+    "method": "below",
+    "file": "fig-17-08.png"
+  },
+  {
+    "id": "fig-17-09",
+    "label": "17.9",
+    "pdf_page": 496,
+    "caption_ocr": "Fig. 17.9. The mouth of a metal open diapason pipe after voicing with unusually heavy nicking of the languid. Note the ears to either side of the mouth and the characteristic surface pattern of the tin-rich spotted metal pipe alloy (Fletcher and Thwaites, 1983). (Copyright © Scientific American.)",
+    "box_pt": [
+      28.0,
+      58.8,
+      414.0,
+      292.7
+    ],
+    "method": "below",
+    "file": "fig-17-09.png"
+  },
+  {
+    "id": "fig-17-10",
+    "label": "17.10",
+    "pdf_page": 498,
+    "caption_ocr": "Fig. 17.10. The reed assembly in a typical oboe or trumpet stop, with shallots for ranks producing other different tone qualities (Bonavia-Hunt, 1950).",
+    "box_pt": [
+      28.0,
+      371.4,
+      414.0,
+      588.0
+    ],
+    "method": "below",
+    "file": "fig-17-10.png"
+  },
+  {
+    "id": "fig-17-11",
+    "label": "17.11",
+    "pdf_page": 500,
+    "caption_ocr": "Fig. 17.11. L T AS analysis of the tone of three typical organ pipe ranks (after Sundberg and Jansson, 1976).",
+    "box_pt": [
+      28.0,
+      430.0,
+      414.0,
+      599.9
+    ],
+    "method": "below",
+    "file": "fig-17-11.png"
+  },
+  {
+    "id": "fig-17-12",
+    "label": "17.12",
+    "pdf_page": 501,
+    "caption_ocr": "Fig. 17.12. (a) Tristimulus diagram for the representation of musical timbre. (b) The initial transient and steady-state representation of principal, flute (gedackt) and imita￾tive",
+    "box_pt": [
+      28.0,
+      58.3,
+      414.0,
+      284.2
+    ],
+    "method": "below",
+    "file": "fig-17-12.png"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "fig-7-01",
+    "label": "7.1",
+    "pdf_page": 170,
+    "caption_ocr": "Fig. 7.1. A dipole source. In the limit dz -+ 0, Q -+ 00, the dipole moment is JI. = Q dz.",
+    "box_pt": [
+      28.0,
+      444.1,
+      414.0,
+      599.4
+    ],
+    "method": "below",
+    "file": "fig-7-01.png"
+  },
+  {
+    "id": "fig-7-02",
+    "label": "7.2",
+    "pdf_page": 171,
+    "caption_ocr": "Fig. 7.2. Generation of two possible configurations of a quadrupole by successive reflection of a monopole, with a sign change on each reflection: (a) monopole, (b) dipole, (c) axial quadrupole, and (d) planar quadrupole.",
+    "box_pt": [
+      28.0,
+      481.4,
+      414.0,
+      578.9
+    ],
+    "method": "below",
+    "file": "fig-7-02.png"
+  },
+  {
+    "id": "fig-7-03",
+    "label": "7.3",
+    "pdf_page": 172,
+    "caption_ocr": "Fig. 7.3. Radiation from a pair of separated monopoles.",
+    "box_pt": [
+      28.0,
+      444.4,
+      414.0,
+      599.9
+    ],
+    "method": "below",
+    "file": "fig-7-03.png"
+  },
+  {
+    "id": "fig-7-04",
+    "label": "7.4",
+    "pdf_page": 173,
+    "caption_ocr": "Fig. 7.4. Total power P radiated from a pair of monopoles of the same (+ +) or opposite ( + - ) phase and separation d, as functions of the frequency parameter kd. The power radiated from an isolated monopole is Po.",
+    "box_pt": [
+      28.0,
+      374.0,
+      414.0,
+      578.4
+    ],
+    "method": "below",
+    "file": "fig-7-04.png"
+  },
+  {
+    "id": "fig-7-05",
+    "label": "7.5",
+    "pdf_page": 175,
+    "caption_ocr": "Fig. 7.5. Radiation intensity patterns for (a) a linear co-phase array of sources of separation d for kd < 2n or A > d; (b) a co-phase array for kd > 2n, A < d; and (c) an antiphase array for kd > n, A < 2d. There is very little radiation from an antiphase array with kd < n, A > 2d.",
+    "box_pt": [
+      28.0,
+      324.4,
+      414.0,
+      567.7
+    ],
+    "method": "below",
+    "file": "fig-7-05.png"
+  },
+  {
+    "id": "fig-7-06",
+    "label": "7.6",
+    "pdf_page": 177,
+    "caption_ocr": "Fig. 7.6. Real and imaginary parts of the mechanical load Rm + jXm on the surface of a sphere of radius a pulsating with frequency wand velocity amplitude u. Rm and Xm are given in units of peS, where S = 4na2• R and X are corresponding acoustic quantities in units of pelS (after Beranek, 1954).",
+    "box_pt": [
+      28.0,
+      300.6,
+      414.0,
+      566.8
+    ],
+    "method": "below",
+    "file": "fig-7-06.png"
+  },
+  {
+    "id": "fig-7-07",
+    "label": "7.7",
+    "pdf_page": 179,
+    "caption_ocr": "Fig. 7.7. A vibrating plane source set in an infinite plane baffle. Radiation pressure is evaluated at a point at a large distance r in the direction shown.",
+    "box_pt": [
+      28.0,
+      372.4,
+      414.0,
+      577.4
+    ],
+    "method": "below",
+    "file": "fig-7-07.png"
+  }
+]

@@ -1,0 +1,4678 @@
+{
+  "source": {
+    "title": "The Physics of Musical Instruments",
+    "authors": [
+      "Neville H. Fletcher",
+      "Thomas D. Rossing"
+    ],
+    "publisher": "Springer-Verlag",
+    "isbn": "978-0-387-94151-6",
+    "doi": "10.1007/978-1-4612-2980-3",
+    "file": "book/source/fletcher-rossing-physics-of-musical-instruments.pdf",
+    "sha256": "b784c3251102bead11f39a30a506441eb8833bd00c4e4b3628c22d60d9833675",
+    "pdf_pages": 628
+  },
+  "parts": [
+    {
+      "number": 1,
+      "title": "Vibrating Systems",
+      "book_page": 1
+    },
+    {
+      "number": 2,
+      "title": "Sound Waves",
+      "book_page": 137
+    },
+    {
+      "number": 3,
+      "title": "String Instruments",
+      "book_page": 205
+    },
+    {
+      "number": 4,
+      "title": "Wind Instruments",
+      "book_page": 345
+    },
+    {
+      "number": 5,
+      "title": "Percussion Instruments",
+      "book_page": 495
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Free and Forced Vibrations of Simple Systems",
+      "slug": "01-free-and-forced-vibrations-of-simple-systems",
+      "part": 1,
+      "book_start": 3,
+      "book_end": 32,
+      "pdf_start": 18,
+      "pdf_end": 47,
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "Simple Harmonic Motion in One Dimension",
+          "book_page": 4
+        },
+        {
+          "id": "1.2",
+          "title": "Complex Amplitudes",
+          "book_page": 6
+        },
+        {
+          "id": "1.3",
+          "title": "Superposition of Two Harmonic Motions in One Dimension",
+          "book_page": 7
+        },
+        {
+          "id": "1.4",
+          "title": "Energy",
+          "book_page": 10
+        },
+        {
+          "id": "1.5",
+          "title": "Damped Oscillations",
+          "book_page": 10
+        },
+        {
+          "id": "1.6",
+          "title": "Other Simple Vibrating Systems",
+          "book_page": 12
+        },
+        {
+          "id": "1.7",
+          "title": "Forced Oscillations",
+          "book_page": 16
+        },
+        {
+          "id": "1.8",
+          "title": "Transient Response of an Oscillator",
+          "book_page": 20
+        },
+        {
+          "id": "1.9",
+          "title": "Two-Dimensional Harmonic Oscillator",
+          "book_page": 22
+        },
+        {
+          "id": "1.10",
+          "title": "Graphical Representations of Vibrations: Lissajous Figures",
+          "book_page": 23
+        },
+        {
+          "id": "1.11",
+          "title": "Normal Modes of Two-Mass Systems",
+          "book_page": 25
+        },
+        {
+          "id": "1.12",
+          "title": "Nonlinear Vibrations of a Simple System",
+          "book_page": 26
+        },
+        {
+          "id": "1.A1",
+          "title": "Alternative Ways of Expressing Harmonic Motion",
+          "book_page": 29
+        },
+        {
+          "id": "1.A2",
+          "title": "Equivalent Electrical Circuit for a Simple Oscillator",
+          "book_page": 30
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Continuous Systems in One Dimension: Strings and Bars",
+      "slug": "02-continuous-systems-in-one-dimension-strings-and-bars",
+      "part": 1,
+      "book_start": 33,
+      "book_end": 64,
+      "pdf_start": 48,
+      "pdf_end": 79,
+      "sections": [
+        {
+          "id": "2.1",
+          "title": "Linear Array of Oscillators",
+          "book_page": 33
+        },
+        {
+          "id": "2.2",
+          "title": "Transverse Wave Equation for a String",
+          "book_page": 35
+        },
+        {
+          "id": "2.3",
+          "title": "General Solution of the Wave Equation: Traveling Waves",
+          "book_page": 36
+        },
+        {
+          "id": "2.4",
+          "title": "Reflection at Fixed and Free Ends",
+          "book_page": 36
+        },
+        {
+          "id": "2.5",
+          "title": "Simple Harmonic Solutions to the Wave Equation",
+          "book_page": 37
+        },
+        {
+          "id": "2.6",
+          "title": "Standing Waves",
+          "book_page": 38
+        },
+        {
+          "id": "2.7",
+          "title": "Energy of a Vibrating String",
+          "book_page": 39
+        },
+        {
+          "id": "2.8",
+          "title": "Plucked String: Time and Frequency Analyses",
+          "book_page": 39
+        },
+        {
+          "id": "2.9",
+          "title": "Struck String",
+          "book_page": 42
+        },
+        {
+          "id": "2.10",
+          "title": "Bowed String",
+          "book_page": 45
+        },
+        {
+          "id": "2.11",
+          "title": "Driven String: Impedance",
+          "book_page": 47
+        },
+        {
+          "id": "2.12",
+          "title": "Motion of the End Supports",
+          "book_page": 48
+        },
+        {
+          "id": "2.13",
+          "title": "Damping",
+          "book_page": 50
+        },
+        {
+          "id": "2.14",
+          "title": "Longitudinal Vibrations of a String or Thin Bar",
+          "book_page": 53
+        },
+        {
+          "id": "2.15",
+          "title": "Bending Waves in a Bar",
+          "book_page": 54
+        },
+        {
+          "id": "2.16",
+          "title": "Bars with Fixed and Free Ends",
+          "book_page": 57
+        },
+        {
+          "id": "2.17",
+          "title": "Vibrations of Thick Bars: Rotary Inertia and Shear Deformation",
+          "book_page": 60
+        },
+        {
+          "id": "2.18",
+          "title": "Vibrations of a Stiff String",
+          "book_page": 61
+        },
+        {
+          "id": "2.19",
+          "title": "Dispersion in Stiff and Loaded Strings: Cutoff Frequency",
+          "book_page": 61
+        },
+        {
+          "id": "2.20",
+          "title": "Torsional Vibrations of a Bar",
+          "book_page": 63
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Two-Dimensional Systems: Membranes and Plates",
+      "slug": "03-two-dimensional-systems-membranes-and-plates",
+      "part": 1,
+      "book_start": 65,
+      "book_end": 94,
+      "pdf_start": 80,
+      "pdf_end": 109,
+      "sections": [
+        {
+          "id": "3.1",
+          "title": "Wave Equation for a Rectangular Membrane",
+          "book_page": 65
+        },
+        {
+          "id": "3.2",
+          "title": "Square Membranes: Degeneracy",
+          "book_page": 68
+        },
+        {
+          "id": "3.3",
+          "title": "Circular Membranes",
+          "book_page": 69
+        },
+        {
+          "id": "3.4",
+          "title": "Real Membranes: Stiffness and Air Loading",
+          "book_page": 70
+        },
+        {
+          "id": "3.5",
+          "title": "Waves in a Thin Plate",
+          "book_page": 71
+        },
+        {
+          "id": "3.6",
+          "title": "Circular Plates",
+          "book_page": 72
+        },
+        {
+          "id": "3.7",
+          "title": "Elliptical Plates",
+          "book_page": 74
+        },
+        {
+          "id": "3.8",
+          "title": "Rectangular Plates",
+          "book_page": 75
+        },
+        {
+          "id": "3.9",
+          "title": "Square Plates",
+          "book_page": 78
+        },
+        {
+          "id": "3.10",
+          "title": "Square and Rectangular Plates with Clamped Edges",
+          "book_page": 81
+        },
+        {
+          "id": "3.11",
+          "title": "Rectangular Wood Plates",
+          "book_page": 82
+        },
+        {
+          "id": "3.12",
+          "title": "Bending Stiffness in a Membrane",
+          "book_page": 85
+        },
+        {
+          "id": "3.13",
+          "title": "Shallow Spherical Shells",
+          "book_page": 86
+        },
+        {
+          "id": "3.14",
+          "title": "Nonlinear Vibrations in Plates and Shallow Shells",
+          "book_page": 88
+        },
+        {
+          "id": "3.15",
+          "title": "Driving Point Impedance",
+          "book_page": 89
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Coupled Vibrating Systems",
+      "slug": "04-coupled-vibrating-systems",
+      "part": 1,
+      "book_start": 95,
+      "book_end": 124,
+      "pdf_start": 110,
+      "pdf_end": 139,
+      "sections": [
+        {
+          "id": "4.1",
+          "title": "Coupling Between Two Identical Vibrators",
+          "book_page": 95
+        },
+        {
+          "id": "4.2",
+          "title": "Normal Modes",
+          "book_page": 96
+        },
+        {
+          "id": "4.3",
+          "title": "Weak and Strong Coupling",
+          "book_page": 98
+        },
+        {
+          "id": "4.4",
+          "title": "Forced Vibrations",
+          "book_page": 100
+        },
+        {
+          "id": "4.5",
+          "title": "Coupled Electrical Circuits",
+          "book_page": 103
+        },
+        {
+          "id": "4.6",
+          "title": "Forced Vibration of a Two-Mass System",
+          "book_page": 107
+        },
+        {
+          "id": "4.7",
+          "title": "Systems with Many Masses",
+          "book_page": 109
+        },
+        {
+          "id": "4.8",
+          "title": "Graphical Representation of Frequency Response Functions",
+          "book_page": 110
+        },
+        {
+          "id": "4.9",
+          "title": "Vibrating String Coupled to a Soundboard",
+          "book_page": 112
+        },
+        {
+          "id": "4.10",
+          "title": "Two Strings Coupled by a Bridge",
+          "book_page": 114
+        },
+        {
+          "id": "4.A1",
+          "title": "Structural Dynamics and Frequency Response Functions",
+          "book_page": 117
+        },
+        {
+          "id": "4.A2",
+          "title": "Modal Analysis",
+          "book_page": 121
+        },
+        {
+          "id": "4.A3",
+          "title": "Finite Element Analysis",
+          "book_page": 122
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Nonlinear Systems",
+      "slug": "05-nonlinear-systems",
+      "part": 1,
+      "book_start": 125,
+      "book_end": 136,
+      "pdf_start": 140,
+      "pdf_end": 151,
+      "sections": [
+        {
+          "id": "5.1",
+          "title": "A General Method of Solution",
+          "book_page": 126
+        },
+        {
+          "id": "5.2",
+          "title": "Illustrative Examples",
+          "book_page": 128
+        },
+        {
+          "id": "5.3",
+          "title": "The Self-Excited Oscillator",
+          "book_page": 130
+        },
+        {
+          "id": "5.4",
+          "title": "Multimode Systems",
+          "book_page": 131
+        },
+        {
+          "id": "5.5",
+          "title": "Mode Locking in Self-Excited Systems",
+          "book_page": 133
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Sound Waves in Air",
+      "slug": "06-sound-waves-in-air",
+      "part": 2,
+      "book_start": 139,
+      "book_end": 155,
+      "pdf_start": 152,
+      "pdf_end": 168,
+      "sections": [
+        {
+          "id": "6.1",
+          "title": "Plane Waves",
+          "book_page": 139
+        },
+        {
+          "id": "6.2",
+          "title": "Spherical Waves",
+          "book_page": 143
+        },
+        {
+          "id": "6.3",
+          "title": "Sound Pressure Level and Intensity",
+          "book_page": 145
+        },
+        {
+          "id": "6.4",
+          "title": "Reflection, Diffraction, and Absorption",
+          "book_page": 147
+        },
+        {
+          "id": "6.5",
+          "title": "Acoustic Components at Low Frequencies",
+          "book_page": 150
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Sound Radiation",
+      "slug": "07-sound-radiation",
+      "part": 2,
+      "book_start": 156,
+      "book_end": 171,
+      "pdf_start": 169,
+      "pdf_end": 184,
+      "sections": [
+        {
+          "id": "7.1",
+          "title": "Simple Multipole Sources",
+          "book_page": 156
+        },
+        {
+          "id": "7.2",
+          "title": "Pairs of Point Sources",
+          "book_page": 159
+        },
+        {
+          "id": "7.3",
+          "title": "Arrays of Point Sources",
+          "book_page": 161
+        },
+        {
+          "id": "7.4",
+          "title": "Radiation from a Spherical Source",
+          "book_page": 163
+        },
+        {
+          "id": "7.5",
+          "title": "Line Sources",
+          "book_page": 165
+        },
+        {
+          "id": "7.6",
+          "title": "Radiation from a Plane Source in a Baffle",
+          "book_page": 166
+        },
+        {
+          "id": "7.7",
+          "title": "Unbaffled Radiators",
+          "book_page": 169
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Pipes and Horns",
+      "slug": "08-pipes-and-horns",
+      "part": 2,
+      "book_start": 172,
+      "book_end": 204,
+      "pdf_start": 185,
+      "pdf_end": 217,
+      "sections": [
+        {
+          "id": "8.1",
+          "title": "Infinite Cylindrical Pipes",
+          "book_page": 172
+        },
+        {
+          "id": "8.2",
+          "title": "Wall Losses",
+          "book_page": 175
+        },
+        {
+          "id": "8.3",
+          "title": "Finite Cylindrical Pipes",
+          "book_page": 178
+        },
+        {
+          "id": "8.4",
+          "title": "Radiation from a Pipe",
+          "book_page": 183
+        },
+        {
+          "id": "8.5",
+          "title": "Impedance Curves",
+          "book_page": 183
+        },
+        {
+          "id": "8.6",
+          "title": "Horns",
+          "book_page": 186
+        },
+        {
+          "id": "8.7",
+          "title": "Finite Conical and Exponential Horns",
+          "book_page": 191
+        },
+        {
+          "id": "8.8",
+          "title": "Bessel Horns",
+          "book_page": 194
+        },
+        {
+          "id": "8.9",
+          "title": "Compound Horns",
+          "book_page": 196
+        },
+        {
+          "id": "8.10",
+          "title": "Perturbations",
+          "book_page": 198
+        },
+        {
+          "id": "8.11",
+          "title": "Numerical Calculations",
+          "book_page": 200
+        },
+        {
+          "id": "8.12",
+          "title": "The Time Domain",
+          "book_page": 200
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Guitars and Lutes",
+      "slug": "09-guitars-and-lutes",
+      "part": 3,
+      "book_start": 207,
+      "book_end": 234,
+      "pdf_start": 219,
+      "pdf_end": 246,
+      "sections": [
+        {
+          "id": "9.1",
+          "title": "Design and Construction of Guitars",
+          "book_page": 207
+        },
+        {
+          "id": "9.2",
+          "title": "The Guitar as a System of Coupled Vibrators",
+          "book_page": 208
+        },
+        {
+          "id": "9.3",
+          "title": "Force Exerted by the String",
+          "book_page": 209
+        },
+        {
+          "id": "9.4",
+          "title": "Modes of Vibration of Component Parts",
+          "book_page": 212
+        },
+        {
+          "id": "9.5",
+          "title": "Coupling of the Top Plate to the Air Cavity: Two-Oscillator Model",
+          "book_page": 216
+        },
+        {
+          "id": "9.6",
+          "title": "Coupling to the Back Plate: Three-Oscillator Model",
+          "book_page": 217
+        },
+        {
+          "id": "9.7",
+          "title": "Resonances of a Guitar Body",
+          "book_page": 218
+        },
+        {
+          "id": "9.8",
+          "title": "Response to String Forces",
+          "book_page": 221
+        },
+        {
+          "id": "9.9",
+          "title": "Sound Radiation",
+          "book_page": 223
+        },
+        {
+          "id": "9.10",
+          "title": "Resonances, Radiated Sound, and Quality",
+          "book_page": 224
+        },
+        {
+          "id": "9.11",
+          "title": "Electric Guitars",
+          "book_page": 226
+        },
+        {
+          "id": "9.12",
+          "title": "Frets and Compensation",
+          "book_page": 228
+        },
+        {
+          "id": "9.13",
+          "title": "Lutes",
+          "book_page": 228
+        },
+        {
+          "id": "9.14",
+          "title": "Other Plucked String Instruments",
+          "book_page": 230
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Bowed String Instruments",
+      "slug": "10-bowed-string-instruments",
+      "part": 3,
+      "book_start": 235,
+      "book_end": 286,
+      "pdf_start": 247,
+      "pdf_end": 298,
+      "sections": [
+        {
+          "id": "10.1",
+          "title": "A Brief History",
+          "book_page": 235
+        },
+        {
+          "id": "10.2",
+          "title": "Research on Violin Acoustics",
+          "book_page": 236
+        },
+        {
+          "id": "10.3",
+          "title": "Construction of the Violin",
+          "book_page": 237
+        },
+        {
+          "id": "10.4",
+          "title": "Motion of Bowed Strings",
+          "book_page": 238
+        },
+        {
+          "id": "10.5",
+          "title": "Violin Body Vibrations",
+          "book_page": 247
+        },
+        {
+          "id": "10.6",
+          "title": "The Bridge",
+          "book_page": 255
+        },
+        {
+          "id": "10.7",
+          "title": "Sound Radiation",
+          "book_page": 258
+        },
+        {
+          "id": "10.8",
+          "title": "The Bow",
+          "book_page": 270
+        },
+        {
+          "id": "10.9",
+          "title": "The Wolf Tone",
+          "book_page": 271
+        },
+        {
+          "id": "10.10",
+          "title": "Tonal Quality of Violins",
+          "book_page": 272
+        },
+        {
+          "id": "10.11",
+          "title": "Viola, Cello, and Double Bass",
+          "book_page": 275
+        },
+        {
+          "id": "10.12",
+          "title": "Viols",
+          "book_page": 278
+        },
+        {
+          "id": "10.13",
+          "title": "A New Violin Family",
+          "book_page": 279
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Harps, Harpsichords, and Clavichords",
+      "slug": "11-harps-harpsichords-and-clavichords",
+      "part": 3,
+      "book_start": 287,
+      "book_end": 304,
+      "pdf_start": 299,
+      "pdf_end": 316,
+      "sections": [
+        {
+          "id": "11.1",
+          "title": "The Koto",
+          "book_page": 287
+        },
+        {
+          "id": "11.2",
+          "title": "The Harp",
+          "book_page": 290
+        },
+        {
+          "id": "11.3",
+          "title": "The Harpsichord",
+          "book_page": 293
+        },
+        {
+          "id": "11.4",
+          "title": "Harpsichord Design Considerations",
+          "book_page": 296
+        },
+        {
+          "id": "11.5",
+          "title": "Harpsichord Characteristics",
+          "book_page": 299
+        },
+        {
+          "id": "11.6",
+          "title": "The Clavichord",
+          "book_page": 300
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "The Piano",
+      "slug": "12-the-piano",
+      "part": 3,
+      "book_start": 305,
+      "book_end": 344,
+      "pdf_start": 317,
+      "pdf_end": 356,
+      "sections": [
+        {
+          "id": "12.1",
+          "title": "General Design of Pianos",
+          "book_page": 306
+        },
+        {
+          "id": "12.2",
+          "title": "Piano Action",
+          "book_page": 308
+        },
+        {
+          "id": "12.3",
+          "title": "Piano Strings",
+          "book_page": 315
+        },
+        {
+          "id": "12.4",
+          "title": "String Excitation by the Hammer",
+          "book_page": 319
+        },
+        {
+          "id": "12.5",
+          "title": "The Soundboard",
+          "book_page": 322
+        },
+        {
+          "id": "12.6",
+          "title": "Sound Decay: Interaction of Strings, Bridge, and Soundboard",
+          "book_page": 331
+        },
+        {
+          "id": "12.7",
+          "title": "Tuning and Inharmonicity",
+          "book_page": 334
+        },
+        {
+          "id": "12.8",
+          "title": "Timbre",
+          "book_page": 337
+        },
+        {
+          "id": "12.9",
+          "title": "Electric Pianos",
+          "book_page": 342
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Sound Generation by Reed and Lip Vibrations",
+      "slug": "13-sound-generation-by-reed-and-lip-vibrations",
+      "part": 4,
+      "book_start": 347,
+      "book_end": 364,
+      "pdf_start": 358,
+      "pdf_end": 375,
+      "sections": [
+        {
+          "id": "13.1",
+          "title": "Basic Reed Generators",
+          "book_page": 347
+        },
+        {
+          "id": "13.2",
+          "title": "Detailed Discussion of a Reed Generator",
+          "book_page": 350
+        },
+        {
+          "id": "13.3",
+          "title": "Effect of Reservoir Impedance",
+          "book_page": 355
+        },
+        {
+          "id": "13.4",
+          "title": "Reed Generators Coupled to Horns",
+          "book_page": 357
+        },
+        {
+          "id": "13.5",
+          "title": "Nonlinearity",
+          "book_page": 360
+        },
+        {
+          "id": "13.6",
+          "title": "Time-Domain Approach",
+          "book_page": 362
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Lip-Driven Brass Instruments",
+      "slug": "14-lip-driven-brass-instruments",
+      "part": 4,
+      "book_start": 365,
+      "book_end": 393,
+      "pdf_start": 376,
+      "pdf_end": 404,
+      "sections": [
+        {
+          "id": "14.1",
+          "title": "Historical Development of Brass Instruments",
+          "book_page": 365
+        },
+        {
+          "id": "14.2",
+          "title": "Horn Profiles",
+          "book_page": 367
+        },
+        {
+          "id": "14.3",
+          "title": "Mouthpieces",
+          "book_page": 369
+        },
+        {
+          "id": "14.4",
+          "title": "Radiation",
+          "book_page": 373
+        },
+        {
+          "id": "14.5",
+          "title": "Slides and Valves",
+          "book_page": 375
+        },
+        {
+          "id": "14.6",
+          "title": "Small-Amplitude Nonlinearity",
+          "book_page": 378
+        },
+        {
+          "id": "14.7",
+          "title": "Large-Amplitude Nonlinearity",
+          "book_page": 381
+        },
+        {
+          "id": "14.8",
+          "title": "Input Impedance Curves",
+          "book_page": 384
+        },
+        {
+          "id": "14.9",
+          "title": "Transients",
+          "book_page": 385
+        },
+        {
+          "id": "14.10",
+          "title": "Acoustic Spectra",
+          "book_page": 387
+        },
+        {
+          "id": "14.11",
+          "title": "Mutes",
+          "book_page": 388
+        },
+        {
+          "id": "14.12",
+          "title": "Performance Technique",
+          "book_page": 390
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Woodwind Reed Instruments",
+      "slug": "15-woodwind-reed-instruments",
+      "part": 4,
+      "book_start": 394,
+      "book_end": 425,
+      "pdf_start": 405,
+      "pdf_end": 436,
+      "sections": [
+        {
+          "id": "15.1",
+          "title": "Woodwind Bore Shapes",
+          "book_page": 394
+        },
+        {
+          "id": "15.2",
+          "title": "Finger Holes",
+          "book_page": 397
+        },
+        {
+          "id": "15.3",
+          "title": "Impedance Curves",
+          "book_page": 401
+        },
+        {
+          "id": "15.4",
+          "title": "Reed and Air Column Interaction",
+          "book_page": 407
+        },
+        {
+          "id": "15.5",
+          "title": "Directionality",
+          "book_page": 411
+        },
+        {
+          "id": "15.6",
+          "title": "Performance Technique",
+          "book_page": 412
+        },
+        {
+          "id": "15.7",
+          "title": "The Clarinet",
+          "book_page": 414
+        },
+        {
+          "id": "15.8",
+          "title": "The Oboe",
+          "book_page": 418
+        },
+        {
+          "id": "15.9",
+          "title": "The Bassoon",
+          "book_page": 420
+        },
+        {
+          "id": "15.10",
+          "title": "The Saxophone",
+          "book_page": 420
+        },
+        {
+          "id": "15.11",
+          "title": "Construction Materials",
+          "book_page": 421
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Flutes and Flue Organ Pipes",
+      "slug": "16-flutes-and-flue-organ-pipes",
+      "part": 4,
+      "book_start": 426,
+      "book_end": 466,
+      "pdf_start": 437,
+      "pdf_end": 477,
+      "sections": [
+        {
+          "id": "16.1",
+          "title": "Dynamics of an Air Jet",
+          "book_page": 426
+        },
+        {
+          "id": "16.2",
+          "title": "Disturbance of an Air Jet",
+          "book_page": 431
+        },
+        {
+          "id": "16.3",
+          "title": "Jet-Resonator Interaction",
+          "book_page": 433
+        },
+        {
+          "id": "16.4",
+          "title": "The Regenerative Excitation Mechanism",
+          "book_page": 436
+        },
+        {
+          "id": "16.5",
+          "title": "Jet Drive Nonlinearity",
+          "book_page": 442
+        },
+        {
+          "id": "16.6",
+          "title": "Transients and Mode Transitions",
+          "book_page": 444
+        },
+        {
+          "id": "16.7",
+          "title": "Simple Flute-Type Instruments",
+          "book_page": 447
+        },
+        {
+          "id": "16.8",
+          "title": "The Recorder",
+          "book_page": 449
+        },
+        {
+          "id": "16.9",
+          "title": "The Flute",
+          "book_page": 454
+        },
+        {
+          "id": "16.10",
+          "title": "Materials",
+          "book_page": 460
+        },
+        {
+          "id": "16.11",
+          "title": "Directional Characteristics",
+          "book_page": 461
+        },
+        {
+          "id": "16.12",
+          "title": "Performance Technique",
+          "book_page": 461
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "Pipe Organs",
+      "slug": "17-pipe-organs",
+      "part": 4,
+      "book_start": 467,
+      "book_end": 494,
+      "pdf_start": 478,
+      "pdf_end": 505,
+      "sections": [
+        {
+          "id": "17.1",
+          "title": "General Design Principles",
+          "book_page": 468
+        },
+        {
+          "id": "17.2",
+          "title": "Organ Pipe Ranks",
+          "book_page": 472
+        },
+        {
+          "id": "17.3",
+          "title": "Flue Pipe Ranks",
+          "book_page": 474
+        },
+        {
+          "id": "17.4",
+          "title": "Characteristic Flue Pipes",
+          "book_page": 477
+        },
+        {
+          "id": "17.5",
+          "title": "Mixtures and Mutations",
+          "book_page": 479
+        },
+        {
+          "id": "17.6",
+          "title": "Tuning and Temperament",
+          "book_page": 481
+        },
+        {
+          "id": "17.7",
+          "title": "Sound Radiation from Flue Pipes",
+          "book_page": 482
+        },
+        {
+          "id": "17.8",
+          "title": "Transients in Flue Pipes",
+          "book_page": 483
+        },
+        {
+          "id": "17.9",
+          "title": "Flue Pipe Voicing",
+          "book_page": 484
+        },
+        {
+          "id": "17.10",
+          "title": "Effect of Pipe Material",
+          "book_page": 485
+        },
+        {
+          "id": "17.11",
+          "title": "Reed Pipe Ranks",
+          "book_page": 487
+        },
+        {
+          "id": "17.12",
+          "title": "Analysis of Timbre",
+          "book_page": 489
+        },
+        {
+          "id": "17.13",
+          "title": "Tonal Architecture",
+          "book_page": 490
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Drums",
+      "slug": "18-drums",
+      "part": 5,
+      "book_start": 497,
+      "book_end": 532,
+      "pdf_start": 506,
+      "pdf_end": 541,
+      "sections": [
+        {
+          "id": "18.1",
+          "title": "Kettledrums",
+          "book_page": 498
+        },
+        {
+          "id": "18.2",
+          "title": "Bending Stiffness",
+          "book_page": 499
+        },
+        {
+          "id": "18.3",
+          "title": "Piston Approximation for Air Loading",
+          "book_page": 500
+        },
+        {
+          "id": "18.4",
+          "title": "Green Function Method for Calculating Air Loading",
+          "book_page": 502
+        },
+        {
+          "id": "18.5",
+          "title": "Comparison of Calculated and Measured Modes for a Timpani Membrane",
+          "book_page": 504
+        },
+        {
+          "id": "18.6",
+          "title": "Timpani Sound",
+          "book_page": 507
+        },
+        {
+          "id": "18.7",
+          "title": "Radiation and Sound Decay",
+          "book_page": 509
+        },
+        {
+          "id": "18.8",
+          "title": "The Kettle",
+          "book_page": 510
+        },
+        {
+          "id": "18.9",
+          "title": "Bass Drums",
+          "book_page": 512
+        },
+        {
+          "id": "18.10",
+          "title": "Side Drums",
+          "book_page": 514
+        },
+        {
+          "id": "18.11",
+          "title": "Tom-Toms",
+          "book_page": 515
+        },
+        {
+          "id": "18.12",
+          "title": "Onset and Decay of Drum Sound",
+          "book_page": 517
+        },
+        {
+          "id": "18.13",
+          "title": "Snare Action",
+          "book_page": 518
+        },
+        {
+          "id": "18.14",
+          "title": "Indian Drums",
+          "book_page": 520
+        },
+        {
+          "id": "18.15",
+          "title": "Japanese Drums",
+          "book_page": 525
+        },
+        {
+          "id": "18.16",
+          "title": "Indonesian Drums",
+          "book_page": 527
+        },
+        {
+          "id": "18.17",
+          "title": "Latin American Drums",
+          "book_page": 528
+        },
+        {
+          "id": "18.18",
+          "title": "Tambourines",
+          "book_page": 530
+        },
+        {
+          "id": "18.19",
+          "title": "Friction Drums",
+          "book_page": 530
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Mallet Percussion Instruments",
+      "slug": "19-mallet-percussion-instruments",
+      "part": 5,
+      "book_start": 533,
+      "book_end": 554,
+      "pdf_start": 542,
+      "pdf_end": 563,
+      "sections": [
+        {
+          "id": "19.1",
+          "title": "Glockenspiel",
+          "book_page": 533
+        },
+        {
+          "id": "19.2",
+          "title": "The Marimba",
+          "book_page": 535
+        },
+        {
+          "id": "19.3",
+          "title": "Tuning the Bars",
+          "book_page": 539
+        },
+        {
+          "id": "19.4",
+          "title": "Resonators",
+          "book_page": 542
+        },
+        {
+          "id": "19.5",
+          "title": "The Xylophone",
+          "book_page": 544
+        },
+        {
+          "id": "19.6",
+          "title": "Vibes",
+          "book_page": 546
+        },
+        {
+          "id": "19.7",
+          "title": "Mallets",
+          "book_page": 547
+        },
+        {
+          "id": "19.8",
+          "title": "Chimes",
+          "book_page": 549
+        },
+        {
+          "id": "19.9",
+          "title": "Triangles",
+          "book_page": 551
+        },
+        {
+          "id": "19.10",
+          "title": "Gamelan Instruments",
+          "book_page": 552
+        },
+        {
+          "id": "19.11",
+          "title": "Tubaphones and Gamelan Chimes",
+          "book_page": 553
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Cymbals, Gongs, Plates, and Steel Drums",
+      "slug": "20-cymbals-gongs-plates-and-steel-drums",
+      "part": 5,
+      "book_start": 555,
+      "book_end": 576,
+      "pdf_start": 564,
+      "pdf_end": 585,
+      "sections": [
+        {
+          "id": "20.1",
+          "title": "Cymbals",
+          "book_page": 555
+        },
+        {
+          "id": "20.2",
+          "title": "Modes of Vibration of Cymbals",
+          "book_page": 555
+        },
+        {
+          "id": "20.3",
+          "title": "Transient Behavior",
+          "book_page": 558
+        },
+        {
+          "id": "20.4",
+          "title": "Tam-Tams",
+          "book_page": 560
+        },
+        {
+          "id": "20.5",
+          "title": "Modes of Vibration of a Tam-Tam",
+          "book_page": 561
+        },
+        {
+          "id": "20.6",
+          "title": "Nonlinear Mode Coupling in Tam-Tams",
+          "book_page": 561
+        },
+        {
+          "id": "20.7",
+          "title": "Sound Buildup and Decay in Tam-Tams",
+          "book_page": 562
+        },
+        {
+          "id": "20.8",
+          "title": "Gongs",
+          "book_page": 564
+        },
+        {
+          "id": "20.9",
+          "title": "Nonlinear Effects in Gongs",
+          "book_page": 566
+        },
+        {
+          "id": "20.10",
+          "title": "Crotales",
+          "book_page": 567
+        },
+        {
+          "id": "20.11",
+          "title": "Rectangular Plates: Bell Plates",
+          "book_page": 568
+        },
+        {
+          "id": "20.12",
+          "title": "Stressed Plates: Musical Saw and Flexatone",
+          "book_page": 568
+        },
+        {
+          "id": "20.13",
+          "title": "Other Plate Percussion Instruments",
+          "book_page": 569
+        },
+        {
+          "id": "20.14",
+          "title": "Steel Drums",
+          "book_page": 569
+        },
+        {
+          "id": "20.15",
+          "title": "Sound Spectra and Modes of Vibration",
+          "book_page": 571
+        },
+        {
+          "id": "20.16",
+          "title": "Mechanical Coupling Between Note Areas",
+          "book_page": 573
+        },
+        {
+          "id": "20.17",
+          "title": "Tuning Steel Drums",
+          "book_page": 575
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Bells",
+      "slug": "21-bells",
+      "part": 5,
+      "book_start": 577,
+      "book_end": 606,
+      "pdf_start": 586,
+      "pdf_end": 614,
+      "sections": [
+        {
+          "id": "21.1",
+          "title": "Modes of Vibration of Church Bells",
+          "book_page": 578
+        },
+        {
+          "id": "21.2",
+          "title": "Tuning and Temperament",
+          "book_page": 583
+        },
+        {
+          "id": "21.3",
+          "title": "The Strike Note",
+          "book_page": 584
+        },
+        {
+          "id": "21.4",
+          "title": "Major-Third Bells",
+          "book_page": 586
+        },
+        {
+          "id": "21.5",
+          "title": "Sound Decay and Warble",
+          "book_page": 588
+        },
+        {
+          "id": "21.6",
+          "title": "Scaling of Bells",
+          "book_page": 591
+        },
+        {
+          "id": "21.7",
+          "title": "Modes of Vibration of Handbells",
+          "book_page": 594
+        },
+        {
+          "id": "21.8",
+          "title": "Timbre and Tuning of Handbells",
+          "book_page": 596
+        },
+        {
+          "id": "21.9",
+          "title": "Sound Decay and Warble in Handbells",
+          "book_page": 596
+        },
+        {
+          "id": "21.10",
+          "title": "Scaling of Handbells",
+          "book_page": 597
+        },
+        {
+          "id": "21.11",
+          "title": "Sound Radiation",
+          "book_page": 598
+        },
+        {
+          "id": "21.12",
+          "title": "Clappers",
+          "book_page": 599
+        },
+        {
+          "id": "21.13",
+          "title": "Ancient Chinese Two-Tone Bells",
+          "book_page": 600
+        },
+        {
+          "id": "21.14",
+          "title": "Japanese Temple Bells",
+          "book_page": 603
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "pdf": 1,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 2,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 3,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 4,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 5,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 6,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 7,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 8,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 9,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 10,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 11,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 12,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 13,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 14,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 15,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 16,
+      "book": null,
+      "source": "front-matter"
+    },
+    {
+      "pdf": 17,
+      "book": 1,
+      "source": "opener"
+    },
+    {
+      "pdf": 18,
+      "book": 3,
+      "source": "opener"
+    },
+    {
+      "pdf": 19,
+      "book": 4,
+      "source": "header"
+    },
+    {
+      "pdf": 20,
+      "book": 5,
+      "source": "header"
+    },
+    {
+      "pdf": 21,
+      "book": 6,
+      "source": "header"
+    },
+    {
+      "pdf": 22,
+      "book": 7,
+      "source": "header"
+    },
+    {
+      "pdf": 23,
+      "book": 8,
+      "source": "header"
+    },
+    {
+      "pdf": 24,
+      "book": 9,
+      "source": "header"
+    },
+    {
+      "pdf": 25,
+      "book": 10,
+      "source": "header"
+    },
+    {
+      "pdf": 26,
+      "book": 11,
+      "source": "header"
+    },
+    {
+      "pdf": 27,
+      "book": 12,
+      "source": "header"
+    },
+    {
+      "pdf": 28,
+      "book": 13,
+      "source": "header"
+    },
+    {
+      "pdf": 29,
+      "book": 14,
+      "source": "header"
+    },
+    {
+      "pdf": 30,
+      "book": 15,
+      "source": "header"
+    },
+    {
+      "pdf": 31,
+      "book": 16,
+      "source": "header"
+    },
+    {
+      "pdf": 32,
+      "book": 17,
+      "source": "header"
+    },
+    {
+      "pdf": 33,
+      "book": 18,
+      "source": "header"
+    },
+    {
+      "pdf": 34,
+      "book": 19,
+      "source": "header"
+    },
+    {
+      "pdf": 35,
+      "book": 20,
+      "source": "header"
+    },
+    {
+      "pdf": 36,
+      "book": 21,
+      "source": "header"
+    },
+    {
+      "pdf": 37,
+      "book": 22,
+      "source": "header"
+    },
+    {
+      "pdf": 38,
+      "book": 23,
+      "source": "header"
+    },
+    {
+      "pdf": 39,
+      "book": 24,
+      "source": "header"
+    },
+    {
+      "pdf": 40,
+      "book": 25,
+      "source": "header"
+    },
+    {
+      "pdf": 41,
+      "book": 26,
+      "source": "header"
+    },
+    {
+      "pdf": 42,
+      "book": 27,
+      "source": "header"
+    },
+    {
+      "pdf": 43,
+      "book": 28,
+      "source": "header"
+    },
+    {
+      "pdf": 44,
+      "book": 29,
+      "source": "header"
+    },
+    {
+      "pdf": 45,
+      "book": 30,
+      "source": "header"
+    },
+    {
+      "pdf": 46,
+      "book": 31,
+      "source": "header"
+    },
+    {
+      "pdf": 47,
+      "book": 32,
+      "source": "header"
+    },
+    {
+      "pdf": 48,
+      "book": 33,
+      "source": "opener"
+    },
+    {
+      "pdf": 49,
+      "book": 34,
+      "source": "header"
+    },
+    {
+      "pdf": 50,
+      "book": 35,
+      "source": "header"
+    },
+    {
+      "pdf": 51,
+      "book": 36,
+      "source": "header"
+    },
+    {
+      "pdf": 52,
+      "book": 37,
+      "source": "header"
+    },
+    {
+      "pdf": 53,
+      "book": 38,
+      "source": "header"
+    },
+    {
+      "pdf": 54,
+      "book": 39,
+      "source": "header"
+    },
+    {
+      "pdf": 55,
+      "book": 40,
+      "source": "header"
+    },
+    {
+      "pdf": 56,
+      "book": 41,
+      "source": "inferred"
+    },
+    {
+      "pdf": 57,
+      "book": 42,
+      "source": "header"
+    },
+    {
+      "pdf": 58,
+      "book": 43,
+      "source": "header"
+    },
+    {
+      "pdf": 59,
+      "book": 44,
+      "source": "header"
+    },
+    {
+      "pdf": 60,
+      "book": 45,
+      "source": "header"
+    },
+    {
+      "pdf": 61,
+      "book": 46,
+      "source": "header"
+    },
+    {
+      "pdf": 62,
+      "book": 47,
+      "source": "header"
+    },
+    {
+      "pdf": 63,
+      "book": 48,
+      "source": "header"
+    },
+    {
+      "pdf": 64,
+      "book": 49,
+      "source": "header"
+    },
+    {
+      "pdf": 65,
+      "book": 50,
+      "source": "header"
+    },
+    {
+      "pdf": 66,
+      "book": 51,
+      "source": "header"
+    },
+    {
+      "pdf": 67,
+      "book": 52,
+      "source": "header"
+    },
+    {
+      "pdf": 68,
+      "book": 53,
+      "source": "header"
+    },
+    {
+      "pdf": 69,
+      "book": 54,
+      "source": "header"
+    },
+    {
+      "pdf": 70,
+      "book": 55,
+      "source": "header"
+    },
+    {
+      "pdf": 71,
+      "book": 56,
+      "source": "header"
+    },
+    {
+      "pdf": 72,
+      "book": 57,
+      "source": "header"
+    },
+    {
+      "pdf": 73,
+      "book": 58,
+      "source": "header"
+    },
+    {
+      "pdf": 74,
+      "book": 59,
+      "source": "header"
+    },
+    {
+      "pdf": 75,
+      "book": 60,
+      "source": "header"
+    },
+    {
+      "pdf": 76,
+      "book": 61,
+      "source": "header"
+    },
+    {
+      "pdf": 77,
+      "book": 62,
+      "source": "header"
+    },
+    {
+      "pdf": 78,
+      "book": 63,
+      "source": "header"
+    },
+    {
+      "pdf": 79,
+      "book": 64,
+      "source": "header"
+    },
+    {
+      "pdf": 80,
+      "book": 65,
+      "source": "opener"
+    },
+    {
+      "pdf": 81,
+      "book": 66,
+      "source": "header"
+    },
+    {
+      "pdf": 82,
+      "book": 67,
+      "source": "header"
+    },
+    {
+      "pdf": 83,
+      "book": 68,
+      "source": "header"
+    },
+    {
+      "pdf": 84,
+      "book": 69,
+      "source": "header"
+    },
+    {
+      "pdf": 85,
+      "book": 70,
+      "source": "header"
+    },
+    {
+      "pdf": 86,
+      "book": 71,
+      "source": "header"
+    },
+    {
+      "pdf": 87,
+      "book": 72,
+      "source": "header"
+    },
+    {
+      "pdf": 88,
+      "book": 73,
+      "source": "header"
+    },
+    {
+      "pdf": 89,
+      "book": 74,
+      "source": "header"
+    },
+    {
+      "pdf": 90,
+      "book": 75,
+      "source": "header"
+    },
+    {
+      "pdf": 91,
+      "book": 76,
+      "source": "header"
+    },
+    {
+      "pdf": 92,
+      "book": 77,
+      "source": "header"
+    },
+    {
+      "pdf": 93,
+      "book": 78,
+      "source": "header"
+    },
+    {
+      "pdf": 94,
+      "book": 79,
+      "source": "header"
+    },
+    {
+      "pdf": 95,
+      "book": 80,
+      "source": "header"
+    },
+    {
+      "pdf": 96,
+      "book": 81,
+      "source": "header"
+    },
+    {
+      "pdf": 97,
+      "book": 82,
+      "source": "header"
+    },
+    {
+      "pdf": 98,
+      "book": 83,
+      "source": "header"
+    },
+    {
+      "pdf": 99,
+      "book": 84,
+      "source": "header"
+    },
+    {
+      "pdf": 100,
+      "book": 85,
+      "source": "header"
+    },
+    {
+      "pdf": 101,
+      "book": 86,
+      "source": "header"
+    },
+    {
+      "pdf": 102,
+      "book": 87,
+      "source": "header"
+    },
+    {
+      "pdf": 103,
+      "book": 88,
+      "source": "header"
+    },
+    {
+      "pdf": 104,
+      "book": 89,
+      "source": "header"
+    },
+    {
+      "pdf": 105,
+      "book": 90,
+      "source": "header"
+    },
+    {
+      "pdf": 106,
+      "book": 91,
+      "source": "header"
+    },
+    {
+      "pdf": 107,
+      "book": 92,
+      "source": "header"
+    },
+    {
+      "pdf": 108,
+      "book": 93,
+      "source": "header"
+    },
+    {
+      "pdf": 109,
+      "book": 94,
+      "source": "header"
+    },
+    {
+      "pdf": 110,
+      "book": 95,
+      "source": "opener"
+    },
+    {
+      "pdf": 111,
+      "book": 96,
+      "source": "header"
+    },
+    {
+      "pdf": 112,
+      "book": 97,
+      "source": "header"
+    },
+    {
+      "pdf": 113,
+      "book": 98,
+      "source": "header"
+    },
+    {
+      "pdf": 114,
+      "book": 99,
+      "source": "header"
+    },
+    {
+      "pdf": 115,
+      "book": 100,
+      "source": "header"
+    },
+    {
+      "pdf": 116,
+      "book": 101,
+      "source": "header"
+    },
+    {
+      "pdf": 117,
+      "book": 102,
+      "source": "header"
+    },
+    {
+      "pdf": 118,
+      "book": 103,
+      "source": "header"
+    },
+    {
+      "pdf": 119,
+      "book": 104,
+      "source": "header"
+    },
+    {
+      "pdf": 120,
+      "book": 105,
+      "source": "header"
+    },
+    {
+      "pdf": 121,
+      "book": 106,
+      "source": "header"
+    },
+    {
+      "pdf": 122,
+      "book": 107,
+      "source": "header"
+    },
+    {
+      "pdf": 123,
+      "book": 108,
+      "source": "header"
+    },
+    {
+      "pdf": 124,
+      "book": 109,
+      "source": "header"
+    },
+    {
+      "pdf": 125,
+      "book": 110,
+      "source": "header"
+    },
+    {
+      "pdf": 126,
+      "book": 111,
+      "source": "header"
+    },
+    {
+      "pdf": 127,
+      "book": 112,
+      "source": "header"
+    },
+    {
+      "pdf": 128,
+      "book": 113,
+      "source": "inferred"
+    },
+    {
+      "pdf": 129,
+      "book": 114,
+      "source": "header"
+    },
+    {
+      "pdf": 130,
+      "book": 115,
+      "source": "inferred"
+    },
+    {
+      "pdf": 131,
+      "book": 116,
+      "source": "header"
+    },
+    {
+      "pdf": 132,
+      "book": 117,
+      "source": "header"
+    },
+    {
+      "pdf": 133,
+      "book": 118,
+      "source": "inferred"
+    },
+    {
+      "pdf": 134,
+      "book": 119,
+      "source": "header"
+    },
+    {
+      "pdf": 135,
+      "book": 120,
+      "source": "inferred"
+    },
+    {
+      "pdf": 136,
+      "book": 121,
+      "source": "header"
+    },
+    {
+      "pdf": 137,
+      "book": 122,
+      "source": "header"
+    },
+    {
+      "pdf": 138,
+      "book": 123,
+      "source": "header"
+    },
+    {
+      "pdf": 139,
+      "book": 124,
+      "source": "header"
+    },
+    {
+      "pdf": 140,
+      "book": 125,
+      "source": "opener"
+    },
+    {
+      "pdf": 141,
+      "book": 126,
+      "source": "header"
+    },
+    {
+      "pdf": 142,
+      "book": 127,
+      "source": "header"
+    },
+    {
+      "pdf": 143,
+      "book": 128,
+      "source": "header"
+    },
+    {
+      "pdf": 144,
+      "book": 129,
+      "source": "header"
+    },
+    {
+      "pdf": 145,
+      "book": 130,
+      "source": "header"
+    },
+    {
+      "pdf": 146,
+      "book": 131,
+      "source": "header"
+    },
+    {
+      "pdf": 147,
+      "book": 132,
+      "source": "header"
+    },
+    {
+      "pdf": 148,
+      "book": 133,
+      "source": "header"
+    },
+    {
+      "pdf": 149,
+      "book": 134,
+      "source": "header"
+    },
+    {
+      "pdf": 150,
+      "book": 135,
+      "source": "header"
+    },
+    {
+      "pdf": 151,
+      "book": 136,
+      "source": "inferred"
+    },
+    {
+      "pdf": 152,
+      "book": 139,
+      "source": "opener"
+    },
+    {
+      "pdf": 153,
+      "book": 140,
+      "source": "header"
+    },
+    {
+      "pdf": 154,
+      "book": 141,
+      "source": "header"
+    },
+    {
+      "pdf": 155,
+      "book": 142,
+      "source": "header"
+    },
+    {
+      "pdf": 156,
+      "book": 143,
+      "source": "header"
+    },
+    {
+      "pdf": 157,
+      "book": 144,
+      "source": "header"
+    },
+    {
+      "pdf": 158,
+      "book": 145,
+      "source": "header"
+    },
+    {
+      "pdf": 159,
+      "book": 146,
+      "source": "header"
+    },
+    {
+      "pdf": 160,
+      "book": 147,
+      "source": "header"
+    },
+    {
+      "pdf": 161,
+      "book": 148,
+      "source": "header"
+    },
+    {
+      "pdf": 162,
+      "book": 149,
+      "source": "header"
+    },
+    {
+      "pdf": 163,
+      "book": 150,
+      "source": "header"
+    },
+    {
+      "pdf": 164,
+      "book": 151,
+      "source": "header"
+    },
+    {
+      "pdf": 165,
+      "book": 152,
+      "source": "inferred"
+    },
+    {
+      "pdf": 166,
+      "book": 153,
+      "source": "inferred"
+    },
+    {
+      "pdf": 167,
+      "book": 154,
+      "source": "header"
+    },
+    {
+      "pdf": 168,
+      "book": 155,
+      "source": "header"
+    },
+    {
+      "pdf": 169,
+      "book": 156,
+      "source": "opener"
+    },
+    {
+      "pdf": 170,
+      "book": 157,
+      "source": "header"
+    },
+    {
+      "pdf": 171,
+      "book": 158,
+      "source": "header"
+    },
+    {
+      "pdf": 172,
+      "book": 159,
+      "source": "header"
+    },
+    {
+      "pdf": 173,
+      "book": 160,
+      "source": "header"
+    },
+    {
+      "pdf": 174,
+      "book": 161,
+      "source": "header"
+    },
+    {
+      "pdf": 175,
+      "book": 162,
+      "source": "header"
+    },
+    {
+      "pdf": 176,
+      "book": 163,
+      "source": "header"
+    },
+    {
+      "pdf": 177,
+      "book": 164,
+      "source": "header"
+    },
+    {
+      "pdf": 178,
+      "book": 165,
+      "source": "header"
+    },
+    {
+      "pdf": 179,
+      "book": 166,
+      "source": "header"
+    },
+    {
+      "pdf": 180,
+      "book": 167,
+      "source": "header"
+    },
+    {
+      "pdf": 181,
+      "book": 168,
+      "source": "header"
+    },
+    {
+      "pdf": 182,
+      "book": 169,
+      "source": "header"
+    },
+    {
+      "pdf": 183,
+      "book": 170,
+      "source": "header"
+    },
+    {
+      "pdf": 184,
+      "book": 171,
+      "source": "header"
+    },
+    {
+      "pdf": 185,
+      "book": 172,
+      "source": "opener"
+    },
+    {
+      "pdf": 186,
+      "book": 173,
+      "source": "header"
+    },
+    {
+      "pdf": 187,
+      "book": 174,
+      "source": "header"
+    },
+    {
+      "pdf": 188,
+      "book": 175,
+      "source": "header"
+    },
+    {
+      "pdf": 189,
+      "book": 176,
+      "source": "header"
+    },
+    {
+      "pdf": 190,
+      "book": 177,
+      "source": "header"
+    },
+    {
+      "pdf": 191,
+      "book": 178,
+      "source": "header"
+    },
+    {
+      "pdf": 192,
+      "book": 179,
+      "source": "header"
+    },
+    {
+      "pdf": 193,
+      "book": 180,
+      "source": "header"
+    },
+    {
+      "pdf": 194,
+      "book": 181,
+      "source": "header"
+    },
+    {
+      "pdf": 195,
+      "book": 182,
+      "source": "header"
+    },
+    {
+      "pdf": 196,
+      "book": 183,
+      "source": "header"
+    },
+    {
+      "pdf": 197,
+      "book": 184,
+      "source": "header"
+    },
+    {
+      "pdf": 198,
+      "book": 185,
+      "source": "header"
+    },
+    {
+      "pdf": 199,
+      "book": 186,
+      "source": "header"
+    },
+    {
+      "pdf": 200,
+      "book": 187,
+      "source": "header"
+    },
+    {
+      "pdf": 201,
+      "book": 188,
+      "source": "header"
+    },
+    {
+      "pdf": 202,
+      "book": 189,
+      "source": "header"
+    },
+    {
+      "pdf": 203,
+      "book": 190,
+      "source": "header"
+    },
+    {
+      "pdf": 204,
+      "book": 191,
+      "source": "header"
+    },
+    {
+      "pdf": 205,
+      "book": 192,
+      "source": "header"
+    },
+    {
+      "pdf": 206,
+      "book": 193,
+      "source": "header"
+    },
+    {
+      "pdf": 207,
+      "book": 194,
+      "source": "header"
+    },
+    {
+      "pdf": 208,
+      "book": 195,
+      "source": "header"
+    },
+    {
+      "pdf": 209,
+      "book": 196,
+      "source": "header"
+    },
+    {
+      "pdf": 210,
+      "book": 197,
+      "source": "header"
+    },
+    {
+      "pdf": 211,
+      "book": 198,
+      "source": "header"
+    },
+    {
+      "pdf": 212,
+      "book": 199,
+      "source": "header"
+    },
+    {
+      "pdf": 213,
+      "book": 200,
+      "source": "header"
+    },
+    {
+      "pdf": 214,
+      "book": 201,
+      "source": "header"
+    },
+    {
+      "pdf": 215,
+      "book": 202,
+      "source": "header"
+    },
+    {
+      "pdf": 216,
+      "book": 203,
+      "source": "header"
+    },
+    {
+      "pdf": 217,
+      "book": 204,
+      "source": "header"
+    },
+    {
+      "pdf": 218,
+      "book": 205,
+      "source": "inferred"
+    },
+    {
+      "pdf": 219,
+      "book": 207,
+      "source": "opener"
+    },
+    {
+      "pdf": 220,
+      "book": 208,
+      "source": "header"
+    },
+    {
+      "pdf": 221,
+      "book": 209,
+      "source": "header"
+    },
+    {
+      "pdf": 222,
+      "book": 210,
+      "source": "header"
+    },
+    {
+      "pdf": 223,
+      "book": 211,
+      "source": "header"
+    },
+    {
+      "pdf": 224,
+      "book": 212,
+      "source": "header"
+    },
+    {
+      "pdf": 225,
+      "book": 213,
+      "source": "header"
+    },
+    {
+      "pdf": 226,
+      "book": 214,
+      "source": "header"
+    },
+    {
+      "pdf": 227,
+      "book": 215,
+      "source": "header"
+    },
+    {
+      "pdf": 228,
+      "book": 216,
+      "source": "header"
+    },
+    {
+      "pdf": 229,
+      "book": 217,
+      "source": "header"
+    },
+    {
+      "pdf": 230,
+      "book": 218,
+      "source": "header"
+    },
+    {
+      "pdf": 231,
+      "book": 219,
+      "source": "header"
+    },
+    {
+      "pdf": 232,
+      "book": 220,
+      "source": "header"
+    },
+    {
+      "pdf": 233,
+      "book": 221,
+      "source": "header"
+    },
+    {
+      "pdf": 234,
+      "book": 222,
+      "source": "header"
+    },
+    {
+      "pdf": 235,
+      "book": 223,
+      "source": "header"
+    },
+    {
+      "pdf": 236,
+      "book": 224,
+      "source": "header"
+    },
+    {
+      "pdf": 237,
+      "book": 225,
+      "source": "header"
+    },
+    {
+      "pdf": 238,
+      "book": 226,
+      "source": "header"
+    },
+    {
+      "pdf": 239,
+      "book": 227,
+      "source": "header"
+    },
+    {
+      "pdf": 240,
+      "book": 228,
+      "source": "header"
+    },
+    {
+      "pdf": 241,
+      "book": 229,
+      "source": "header"
+    },
+    {
+      "pdf": 242,
+      "book": 230,
+      "source": "header"
+    },
+    {
+      "pdf": 243,
+      "book": 231,
+      "source": "header"
+    },
+    {
+      "pdf": 244,
+      "book": 232,
+      "source": "header"
+    },
+    {
+      "pdf": 245,
+      "book": 233,
+      "source": "header"
+    },
+    {
+      "pdf": 246,
+      "book": 234,
+      "source": "header"
+    },
+    {
+      "pdf": 247,
+      "book": 235,
+      "source": "opener"
+    },
+    {
+      "pdf": 248,
+      "book": 236,
+      "source": "header"
+    },
+    {
+      "pdf": 249,
+      "book": 237,
+      "source": "header"
+    },
+    {
+      "pdf": 250,
+      "book": 238,
+      "source": "header"
+    },
+    {
+      "pdf": 251,
+      "book": 239,
+      "source": "header"
+    },
+    {
+      "pdf": 252,
+      "book": 240,
+      "source": "header"
+    },
+    {
+      "pdf": 253,
+      "book": 241,
+      "source": "header"
+    },
+    {
+      "pdf": 254,
+      "book": 242,
+      "source": "header"
+    },
+    {
+      "pdf": 255,
+      "book": 243,
+      "source": "inferred"
+    },
+    {
+      "pdf": 256,
+      "book": 244,
+      "source": "header"
+    },
+    {
+      "pdf": 257,
+      "book": 245,
+      "source": "header"
+    },
+    {
+      "pdf": 258,
+      "book": 246,
+      "source": "header"
+    },
+    {
+      "pdf": 259,
+      "book": 247,
+      "source": "header"
+    },
+    {
+      "pdf": 260,
+      "book": 248,
+      "source": "header"
+    },
+    {
+      "pdf": 261,
+      "book": 249,
+      "source": "header"
+    },
+    {
+      "pdf": 262,
+      "book": 250,
+      "source": "header"
+    },
+    {
+      "pdf": 263,
+      "book": 251,
+      "source": "header"
+    },
+    {
+      "pdf": 264,
+      "book": 252,
+      "source": "header"
+    },
+    {
+      "pdf": 265,
+      "book": 253,
+      "source": "header"
+    },
+    {
+      "pdf": 266,
+      "book": 254,
+      "source": "header"
+    },
+    {
+      "pdf": 267,
+      "book": 255,
+      "source": "header"
+    },
+    {
+      "pdf": 268,
+      "book": 256,
+      "source": "header"
+    },
+    {
+      "pdf": 269,
+      "book": 257,
+      "source": "header"
+    },
+    {
+      "pdf": 270,
+      "book": 258,
+      "source": "header"
+    },
+    {
+      "pdf": 271,
+      "book": 259,
+      "source": "header"
+    },
+    {
+      "pdf": 272,
+      "book": 260,
+      "source": "header"
+    },
+    {
+      "pdf": 273,
+      "book": 261,
+      "source": "header"
+    },
+    {
+      "pdf": 274,
+      "book": 262,
+      "source": "header"
+    },
+    {
+      "pdf": 275,
+      "book": 263,
+      "source": "header"
+    },
+    {
+      "pdf": 276,
+      "book": 264,
+      "source": "header"
+    },
+    {
+      "pdf": 277,
+      "book": 265,
+      "source": "header"
+    },
+    {
+      "pdf": 278,
+      "book": 266,
+      "source": "inferred"
+    },
+    {
+      "pdf": 279,
+      "book": 267,
+      "source": "header"
+    },
+    {
+      "pdf": 280,
+      "book": 268,
+      "source": "header"
+    },
+    {
+      "pdf": 281,
+      "book": 269,
+      "source": "header"
+    },
+    {
+      "pdf": 282,
+      "book": 270,
+      "source": "header"
+    },
+    {
+      "pdf": 283,
+      "book": 271,
+      "source": "header"
+    },
+    {
+      "pdf": 284,
+      "book": 272,
+      "source": "header"
+    },
+    {
+      "pdf": 285,
+      "book": 273,
+      "source": "inferred"
+    },
+    {
+      "pdf": 286,
+      "book": 274,
+      "source": "header"
+    },
+    {
+      "pdf": 287,
+      "book": 275,
+      "source": "header"
+    },
+    {
+      "pdf": 288,
+      "book": 276,
+      "source": "header"
+    },
+    {
+      "pdf": 289,
+      "book": 277,
+      "source": "header"
+    },
+    {
+      "pdf": 290,
+      "book": 278,
+      "source": "header"
+    },
+    {
+      "pdf": 291,
+      "book": 279,
+      "source": "header"
+    },
+    {
+      "pdf": 292,
+      "book": 280,
+      "source": "header"
+    },
+    {
+      "pdf": 293,
+      "book": 281,
+      "source": "header"
+    },
+    {
+      "pdf": 294,
+      "book": 282,
+      "source": "inferred"
+    },
+    {
+      "pdf": 295,
+      "book": 283,
+      "source": "header"
+    },
+    {
+      "pdf": 296,
+      "book": 284,
+      "source": "header"
+    },
+    {
+      "pdf": 297,
+      "book": 285,
+      "source": "header"
+    },
+    {
+      "pdf": 298,
+      "book": 286,
+      "source": "header"
+    },
+    {
+      "pdf": 299,
+      "book": 287,
+      "source": "opener"
+    },
+    {
+      "pdf": 300,
+      "book": 288,
+      "source": "header"
+    },
+    {
+      "pdf": 301,
+      "book": 289,
+      "source": "header"
+    },
+    {
+      "pdf": 302,
+      "book": 290,
+      "source": "header"
+    },
+    {
+      "pdf": 303,
+      "book": 291,
+      "source": "header"
+    },
+    {
+      "pdf": 304,
+      "book": 292,
+      "source": "header"
+    },
+    {
+      "pdf": 305,
+      "book": 293,
+      "source": "header"
+    },
+    {
+      "pdf": 306,
+      "book": 294,
+      "source": "header"
+    },
+    {
+      "pdf": 307,
+      "book": 295,
+      "source": "header"
+    },
+    {
+      "pdf": 308,
+      "book": 296,
+      "source": "header"
+    },
+    {
+      "pdf": 309,
+      "book": 297,
+      "source": "header"
+    },
+    {
+      "pdf": 310,
+      "book": 298,
+      "source": "header"
+    },
+    {
+      "pdf": 311,
+      "book": 299,
+      "source": "header"
+    },
+    {
+      "pdf": 312,
+      "book": 300,
+      "source": "header"
+    },
+    {
+      "pdf": 313,
+      "book": 301,
+      "source": "header"
+    },
+    {
+      "pdf": 314,
+      "book": 302,
+      "source": "header"
+    },
+    {
+      "pdf": 315,
+      "book": 303,
+      "source": "header"
+    },
+    {
+      "pdf": 316,
+      "book": 304,
+      "source": "header"
+    },
+    {
+      "pdf": 317,
+      "book": 305,
+      "source": "opener"
+    },
+    {
+      "pdf": 318,
+      "book": 306,
+      "source": "header"
+    },
+    {
+      "pdf": 319,
+      "book": 307,
+      "source": "header"
+    },
+    {
+      "pdf": 320,
+      "book": 308,
+      "source": "header"
+    },
+    {
+      "pdf": 321,
+      "book": 309,
+      "source": "header"
+    },
+    {
+      "pdf": 322,
+      "book": 310,
+      "source": "inferred"
+    },
+    {
+      "pdf": 323,
+      "book": 311,
+      "source": "header"
+    },
+    {
+      "pdf": 324,
+      "book": 312,
+      "source": "header"
+    },
+    {
+      "pdf": 325,
+      "book": 313,
+      "source": "header"
+    },
+    {
+      "pdf": 326,
+      "book": 314,
+      "source": "header"
+    },
+    {
+      "pdf": 327,
+      "book": 315,
+      "source": "header"
+    },
+    {
+      "pdf": 328,
+      "book": 316,
+      "source": "header"
+    },
+    {
+      "pdf": 329,
+      "book": 317,
+      "source": "inferred"
+    },
+    {
+      "pdf": 330,
+      "book": 318,
+      "source": "header"
+    },
+    {
+      "pdf": 331,
+      "book": 319,
+      "source": "header"
+    },
+    {
+      "pdf": 332,
+      "book": 320,
+      "source": "inferred"
+    },
+    {
+      "pdf": 333,
+      "book": 321,
+      "source": "header"
+    },
+    {
+      "pdf": 334,
+      "book": 322,
+      "source": "header"
+    },
+    {
+      "pdf": 335,
+      "book": 323,
+      "source": "header"
+    },
+    {
+      "pdf": 336,
+      "book": 324,
+      "source": "header"
+    },
+    {
+      "pdf": 337,
+      "book": 325,
+      "source": "header"
+    },
+    {
+      "pdf": 338,
+      "book": 326,
+      "source": "header"
+    },
+    {
+      "pdf": 339,
+      "book": 327,
+      "source": "header"
+    },
+    {
+      "pdf": 340,
+      "book": 328,
+      "source": "header"
+    },
+    {
+      "pdf": 341,
+      "book": 329,
+      "source": "header"
+    },
+    {
+      "pdf": 342,
+      "book": 330,
+      "source": "header"
+    },
+    {
+      "pdf": 343,
+      "book": 331,
+      "source": "header"
+    },
+    {
+      "pdf": 344,
+      "book": 332,
+      "source": "header"
+    },
+    {
+      "pdf": 345,
+      "book": 333,
+      "source": "header"
+    },
+    {
+      "pdf": 346,
+      "book": 334,
+      "source": "header"
+    },
+    {
+      "pdf": 347,
+      "book": 335,
+      "source": "header"
+    },
+    {
+      "pdf": 348,
+      "book": 336,
+      "source": "header"
+    },
+    {
+      "pdf": 349,
+      "book": 337,
+      "source": "header"
+    },
+    {
+      "pdf": 350,
+      "book": 338,
+      "source": "header"
+    },
+    {
+      "pdf": 351,
+      "book": 339,
+      "source": "header"
+    },
+    {
+      "pdf": 352,
+      "book": 340,
+      "source": "header"
+    },
+    {
+      "pdf": 353,
+      "book": 341,
+      "source": "header"
+    },
+    {
+      "pdf": 354,
+      "book": 342,
+      "source": "header"
+    },
+    {
+      "pdf": 355,
+      "book": 343,
+      "source": "header"
+    },
+    {
+      "pdf": 356,
+      "book": 344,
+      "source": "header"
+    },
+    {
+      "pdf": 357,
+      "book": 345,
+      "source": "inferred"
+    },
+    {
+      "pdf": 358,
+      "book": 347,
+      "source": "opener"
+    },
+    {
+      "pdf": 359,
+      "book": 348,
+      "source": "header"
+    },
+    {
+      "pdf": 360,
+      "book": 349,
+      "source": "header"
+    },
+    {
+      "pdf": 361,
+      "book": 350,
+      "source": "header"
+    },
+    {
+      "pdf": 362,
+      "book": 351,
+      "source": "header"
+    },
+    {
+      "pdf": 363,
+      "book": 352,
+      "source": "header"
+    },
+    {
+      "pdf": 364,
+      "book": 353,
+      "source": "header"
+    },
+    {
+      "pdf": 365,
+      "book": 354,
+      "source": "header"
+    },
+    {
+      "pdf": 366,
+      "book": 355,
+      "source": "header"
+    },
+    {
+      "pdf": 367,
+      "book": 356,
+      "source": "header"
+    },
+    {
+      "pdf": 368,
+      "book": 357,
+      "source": "header"
+    },
+    {
+      "pdf": 369,
+      "book": 358,
+      "source": "header"
+    },
+    {
+      "pdf": 370,
+      "book": 359,
+      "source": "header"
+    },
+    {
+      "pdf": 371,
+      "book": 360,
+      "source": "header"
+    },
+    {
+      "pdf": 372,
+      "book": 361,
+      "source": "header"
+    },
+    {
+      "pdf": 373,
+      "book": 362,
+      "source": "header"
+    },
+    {
+      "pdf": 374,
+      "book": 363,
+      "source": "header"
+    },
+    {
+      "pdf": 375,
+      "book": 364,
+      "source": "header"
+    },
+    {
+      "pdf": 376,
+      "book": 365,
+      "source": "opener"
+    },
+    {
+      "pdf": 377,
+      "book": 366,
+      "source": "header"
+    },
+    {
+      "pdf": 378,
+      "book": 367,
+      "source": "header"
+    },
+    {
+      "pdf": 379,
+      "book": 368,
+      "source": "header"
+    },
+    {
+      "pdf": 380,
+      "book": 369,
+      "source": "header"
+    },
+    {
+      "pdf": 381,
+      "book": 370,
+      "source": "header"
+    },
+    {
+      "pdf": 382,
+      "book": 371,
+      "source": "header"
+    },
+    {
+      "pdf": 383,
+      "book": 372,
+      "source": "header"
+    },
+    {
+      "pdf": 384,
+      "book": 373,
+      "source": "header"
+    },
+    {
+      "pdf": 385,
+      "book": 374,
+      "source": "header"
+    },
+    {
+      "pdf": 386,
+      "book": 375,
+      "source": "header"
+    },
+    {
+      "pdf": 387,
+      "book": 376,
+      "source": "header"
+    },
+    {
+      "pdf": 388,
+      "book": 377,
+      "source": "header"
+    },
+    {
+      "pdf": 389,
+      "book": 378,
+      "source": "header"
+    },
+    {
+      "pdf": 390,
+      "book": 379,
+      "source": "header"
+    },
+    {
+      "pdf": 391,
+      "book": 380,
+      "source": "header"
+    },
+    {
+      "pdf": 392,
+      "book": 381,
+      "source": "header"
+    },
+    {
+      "pdf": 393,
+      "book": 382,
+      "source": "header"
+    },
+    {
+      "pdf": 394,
+      "book": 383,
+      "source": "header"
+    },
+    {
+      "pdf": 395,
+      "book": 384,
+      "source": "header"
+    },
+    {
+      "pdf": 396,
+      "book": 385,
+      "source": "header"
+    },
+    {
+      "pdf": 397,
+      "book": 386,
+      "source": "header"
+    },
+    {
+      "pdf": 398,
+      "book": 387,
+      "source": "header"
+    },
+    {
+      "pdf": 399,
+      "book": 388,
+      "source": "header"
+    },
+    {
+      "pdf": 400,
+      "book": 389,
+      "source": "header"
+    },
+    {
+      "pdf": 401,
+      "book": 390,
+      "source": "header"
+    },
+    {
+      "pdf": 402,
+      "book": 391,
+      "source": "header"
+    },
+    {
+      "pdf": 403,
+      "book": 392,
+      "source": "header"
+    },
+    {
+      "pdf": 404,
+      "book": 393,
+      "source": "header"
+    },
+    {
+      "pdf": 405,
+      "book": 394,
+      "source": "opener"
+    },
+    {
+      "pdf": 406,
+      "book": 395,
+      "source": "header"
+    },
+    {
+      "pdf": 407,
+      "book": 396,
+      "source": "header"
+    },
+    {
+      "pdf": 408,
+      "book": 397,
+      "source": "header"
+    },
+    {
+      "pdf": 409,
+      "book": 398,
+      "source": "header"
+    },
+    {
+      "pdf": 410,
+      "book": 399,
+      "source": "header"
+    },
+    {
+      "pdf": 411,
+      "book": 400,
+      "source": "header"
+    },
+    {
+      "pdf": 412,
+      "book": 401,
+      "source": "header"
+    },
+    {
+      "pdf": 413,
+      "book": 402,
+      "source": "header"
+    },
+    {
+      "pdf": 414,
+      "book": 403,
+      "source": "header"
+    },
+    {
+      "pdf": 415,
+      "book": 404,
+      "source": "header"
+    },
+    {
+      "pdf": 416,
+      "book": 405,
+      "source": "header"
+    },
+    {
+      "pdf": 417,
+      "book": 406,
+      "source": "header"
+    },
+    {
+      "pdf": 418,
+      "book": 407,
+      "source": "header"
+    },
+    {
+      "pdf": 419,
+      "book": 408,
+      "source": "header"
+    },
+    {
+      "pdf": 420,
+      "book": 409,
+      "source": "header"
+    },
+    {
+      "pdf": 421,
+      "book": 410,
+      "source": "header"
+    },
+    {
+      "pdf": 422,
+      "book": 411,
+      "source": "header"
+    },
+    {
+      "pdf": 423,
+      "book": 412,
+      "source": "header"
+    },
+    {
+      "pdf": 424,
+      "book": 413,
+      "source": "header"
+    },
+    {
+      "pdf": 425,
+      "book": 414,
+      "source": "header"
+    },
+    {
+      "pdf": 426,
+      "book": 415,
+      "source": "inferred"
+    },
+    {
+      "pdf": 427,
+      "book": 416,
+      "source": "header"
+    },
+    {
+      "pdf": 428,
+      "book": 417,
+      "source": "header"
+    },
+    {
+      "pdf": 429,
+      "book": 418,
+      "source": "header"
+    },
+    {
+      "pdf": 430,
+      "book": 419,
+      "source": "header"
+    },
+    {
+      "pdf": 431,
+      "book": 420,
+      "source": "header"
+    },
+    {
+      "pdf": 432,
+      "book": 421,
+      "source": "header"
+    },
+    {
+      "pdf": 433,
+      "book": 422,
+      "source": "header"
+    },
+    {
+      "pdf": 434,
+      "book": 423,
+      "source": "header"
+    },
+    {
+      "pdf": 435,
+      "book": 424,
+      "source": "header"
+    },
+    {
+      "pdf": 436,
+      "book": 425,
+      "source": "header"
+    },
+    {
+      "pdf": 437,
+      "book": 426,
+      "source": "opener"
+    },
+    {
+      "pdf": 438,
+      "book": 427,
+      "source": "header"
+    },
+    {
+      "pdf": 439,
+      "book": 428,
+      "source": "header"
+    },
+    {
+      "pdf": 440,
+      "book": 429,
+      "source": "header"
+    },
+    {
+      "pdf": 441,
+      "book": 430,
+      "source": "header"
+    },
+    {
+      "pdf": 442,
+      "book": 431,
+      "source": "header"
+    },
+    {
+      "pdf": 443,
+      "book": 432,
+      "source": "header"
+    },
+    {
+      "pdf": 444,
+      "book": 433,
+      "source": "header"
+    },
+    {
+      "pdf": 445,
+      "book": 434,
+      "source": "header"
+    },
+    {
+      "pdf": 446,
+      "book": 435,
+      "source": "header"
+    },
+    {
+      "pdf": 447,
+      "book": 436,
+      "source": "header"
+    },
+    {
+      "pdf": 448,
+      "book": 437,
+      "source": "header"
+    },
+    {
+      "pdf": 449,
+      "book": 438,
+      "source": "header"
+    },
+    {
+      "pdf": 450,
+      "book": 439,
+      "source": "header"
+    },
+    {
+      "pdf": 451,
+      "book": 440,
+      "source": "header"
+    },
+    {
+      "pdf": 452,
+      "book": 441,
+      "source": "header"
+    },
+    {
+      "pdf": 453,
+      "book": 442,
+      "source": "header"
+    },
+    {
+      "pdf": 454,
+      "book": 443,
+      "source": "header"
+    },
+    {
+      "pdf": 455,
+      "book": 444,
+      "source": "header"
+    },
+    {
+      "pdf": 456,
+      "book": 445,
+      "source": "inferred"
+    },
+    {
+      "pdf": 457,
+      "book": 446,
+      "source": "header"
+    },
+    {
+      "pdf": 458,
+      "book": 447,
+      "source": "header"
+    },
+    {
+      "pdf": 459,
+      "book": 448,
+      "source": "header"
+    },
+    {
+      "pdf": 460,
+      "book": 449,
+      "source": "header"
+    },
+    {
+      "pdf": 461,
+      "book": 450,
+      "source": "header"
+    },
+    {
+      "pdf": 462,
+      "book": 451,
+      "source": "header"
+    },
+    {
+      "pdf": 463,
+      "book": 452,
+      "source": "header"
+    },
+    {
+      "pdf": 464,
+      "book": 453,
+      "source": "header"
+    },
+    {
+      "pdf": 465,
+      "book": 454,
+      "source": "header"
+    },
+    {
+      "pdf": 466,
+      "book": 455,
+      "source": "header"
+    },
+    {
+      "pdf": 467,
+      "book": 456,
+      "source": "header"
+    },
+    {
+      "pdf": 468,
+      "book": 457,
+      "source": "header"
+    },
+    {
+      "pdf": 469,
+      "book": 458,
+      "source": "header"
+    },
+    {
+      "pdf": 470,
+      "book": 459,
+      "source": "header"
+    },
+    {
+      "pdf": 471,
+      "book": 460,
+      "source": "header"
+    },
+    {
+      "pdf": 472,
+      "book": 461,
+      "source": "header"
+    },
+    {
+      "pdf": 473,
+      "book": 462,
+      "source": "header"
+    },
+    {
+      "pdf": 474,
+      "book": 463,
+      "source": "header"
+    },
+    {
+      "pdf": 475,
+      "book": 464,
+      "source": "header"
+    },
+    {
+      "pdf": 476,
+      "book": 465,
+      "source": "header"
+    },
+    {
+      "pdf": 477,
+      "book": 466,
+      "source": "header"
+    },
+    {
+      "pdf": 478,
+      "book": 467,
+      "source": "opener"
+    },
+    {
+      "pdf": 479,
+      "book": 468,
+      "source": "header"
+    },
+    {
+      "pdf": 480,
+      "book": 469,
+      "source": "header"
+    },
+    {
+      "pdf": 481,
+      "book": 470,
+      "source": "header"
+    },
+    {
+      "pdf": 482,
+      "book": 471,
+      "source": "header"
+    },
+    {
+      "pdf": 483,
+      "book": 472,
+      "source": "header"
+    },
+    {
+      "pdf": 484,
+      "book": 473,
+      "source": "header"
+    },
+    {
+      "pdf": 485,
+      "book": 474,
+      "source": "header"
+    },
+    {
+      "pdf": 486,
+      "book": 475,
+      "source": "header"
+    },
+    {
+      "pdf": 487,
+      "book": 476,
+      "source": "header"
+    },
+    {
+      "pdf": 488,
+      "book": 477,
+      "source": "header"
+    },
+    {
+      "pdf": 489,
+      "book": 478,
+      "source": "header"
+    },
+    {
+      "pdf": 490,
+      "book": 479,
+      "source": "header"
+    },
+    {
+      "pdf": 491,
+      "book": 480,
+      "source": "header"
+    },
+    {
+      "pdf": 492,
+      "book": 481,
+      "source": "header"
+    },
+    {
+      "pdf": 493,
+      "book": 482,
+      "source": "header"
+    },
+    {
+      "pdf": 494,
+      "book": 483,
+      "source": "header"
+    },
+    {
+      "pdf": 495,
+      "book": 484,
+      "source": "header"
+    },
+    {
+      "pdf": 496,
+      "book": 485,
+      "source": "header"
+    },
+    {
+      "pdf": 497,
+      "book": 486,
+      "source": "header"
+    },
+    {
+      "pdf": 498,
+      "book": 487,
+      "source": "header"
+    },
+    {
+      "pdf": 499,
+      "book": 488,
+      "source": "header"
+    },
+    {
+      "pdf": 500,
+      "book": 489,
+      "source": "header"
+    },
+    {
+      "pdf": 501,
+      "book": 490,
+      "source": "header"
+    },
+    {
+      "pdf": 502,
+      "book": 491,
+      "source": "header"
+    },
+    {
+      "pdf": 503,
+      "book": 492,
+      "source": "header"
+    },
+    {
+      "pdf": 504,
+      "book": 493,
+      "source": "header"
+    },
+    {
+      "pdf": 505,
+      "book": 494,
+      "source": "inferred"
+    },
+    {
+      "pdf": 506,
+      "book": 497,
+      "source": "opener"
+    },
+    {
+      "pdf": 507,
+      "book": 498,
+      "source": "header"
+    },
+    {
+      "pdf": 508,
+      "book": 499,
+      "source": "header"
+    },
+    {
+      "pdf": 509,
+      "book": 500,
+      "source": "header"
+    },
+    {
+      "pdf": 510,
+      "book": 501,
+      "source": "header"
+    },
+    {
+      "pdf": 511,
+      "book": 502,
+      "source": "header"
+    },
+    {
+      "pdf": 512,
+      "book": 503,
+      "source": "header"
+    },
+    {
+      "pdf": 513,
+      "book": 504,
+      "source": "header"
+    },
+    {
+      "pdf": 514,
+      "book": 505,
+      "source": "inferred"
+    },
+    {
+      "pdf": 515,
+      "book": 506,
+      "source": "inferred"
+    },
+    {
+      "pdf": 516,
+      "book": 507,
+      "source": "header"
+    },
+    {
+      "pdf": 517,
+      "book": 508,
+      "source": "header"
+    },
+    {
+      "pdf": 518,
+      "book": 509,
+      "source": "header"
+    },
+    {
+      "pdf": 519,
+      "book": 510,
+      "source": "header"
+    },
+    {
+      "pdf": 520,
+      "book": 511,
+      "source": "header"
+    },
+    {
+      "pdf": 521,
+      "book": 512,
+      "source": "header"
+    },
+    {
+      "pdf": 522,
+      "book": 513,
+      "source": "header"
+    },
+    {
+      "pdf": 523,
+      "book": 514,
+      "source": "header"
+    },
+    {
+      "pdf": 524,
+      "book": 515,
+      "source": "header"
+    },
+    {
+      "pdf": 525,
+      "book": 516,
+      "source": "header"
+    },
+    {
+      "pdf": 526,
+      "book": 517,
+      "source": "header"
+    },
+    {
+      "pdf": 527,
+      "book": 518,
+      "source": "header"
+    },
+    {
+      "pdf": 528,
+      "book": 519,
+      "source": "inferred"
+    },
+    {
+      "pdf": 529,
+      "book": 520,
+      "source": "header"
+    },
+    {
+      "pdf": 530,
+      "book": 521,
+      "source": "header"
+    },
+    {
+      "pdf": 531,
+      "book": 522,
+      "source": "header"
+    },
+    {
+      "pdf": 532,
+      "book": 523,
+      "source": "header"
+    },
+    {
+      "pdf": 533,
+      "book": 524,
+      "source": "header"
+    },
+    {
+      "pdf": 534,
+      "book": 525,
+      "source": "header"
+    },
+    {
+      "pdf": 535,
+      "book": 526,
+      "source": "header"
+    },
+    {
+      "pdf": 536,
+      "book": 527,
+      "source": "header"
+    },
+    {
+      "pdf": 537,
+      "book": 528,
+      "source": "header"
+    },
+    {
+      "pdf": 538,
+      "book": 529,
+      "source": "header"
+    },
+    {
+      "pdf": 539,
+      "book": 530,
+      "source": "header"
+    },
+    {
+      "pdf": 540,
+      "book": 531,
+      "source": "header"
+    },
+    {
+      "pdf": 541,
+      "book": 532,
+      "source": "header"
+    },
+    {
+      "pdf": 542,
+      "book": 533,
+      "source": "opener"
+    },
+    {
+      "pdf": 543,
+      "book": 534,
+      "source": "header"
+    },
+    {
+      "pdf": 544,
+      "book": 535,
+      "source": "header"
+    },
+    {
+      "pdf": 545,
+      "book": 536,
+      "source": "header"
+    },
+    {
+      "pdf": 546,
+      "book": 537,
+      "source": "inferred"
+    },
+    {
+      "pdf": 547,
+      "book": 538,
+      "source": "inferred"
+    },
+    {
+      "pdf": 548,
+      "book": 539,
+      "source": "header"
+    },
+    {
+      "pdf": 549,
+      "book": 540,
+      "source": "inferred"
+    },
+    {
+      "pdf": 550,
+      "book": 541,
+      "source": "header"
+    },
+    {
+      "pdf": 551,
+      "book": 542,
+      "source": "header"
+    },
+    {
+      "pdf": 552,
+      "book": 543,
+      "source": "header"
+    },
+    {
+      "pdf": 553,
+      "book": 544,
+      "source": "header"
+    },
+    {
+      "pdf": 554,
+      "book": 545,
+      "source": "header"
+    },
+    {
+      "pdf": 555,
+      "book": 546,
+      "source": "header"
+    },
+    {
+      "pdf": 556,
+      "book": 547,
+      "source": "header"
+    },
+    {
+      "pdf": 557,
+      "book": 548,
+      "source": "header"
+    },
+    {
+      "pdf": 558,
+      "book": 549,
+      "source": "header"
+    },
+    {
+      "pdf": 559,
+      "book": 550,
+      "source": "header"
+    },
+    {
+      "pdf": 560,
+      "book": 551,
+      "source": "header"
+    },
+    {
+      "pdf": 561,
+      "book": 552,
+      "source": "header"
+    },
+    {
+      "pdf": 562,
+      "book": 553,
+      "source": "header"
+    },
+    {
+      "pdf": 563,
+      "book": 554,
+      "source": "header"
+    },
+    {
+      "pdf": 564,
+      "book": 555,
+      "source": "opener"
+    },
+    {
+      "pdf": 565,
+      "book": 556,
+      "source": "header"
+    },
+    {
+      "pdf": 566,
+      "book": 557,
+      "source": "header"
+    },
+    {
+      "pdf": 567,
+      "book": 558,
+      "source": "header"
+    },
+    {
+      "pdf": 568,
+      "book": 559,
+      "source": "header"
+    },
+    {
+      "pdf": 569,
+      "book": 560,
+      "source": "header"
+    },
+    {
+      "pdf": 570,
+      "book": 561,
+      "source": "header"
+    },
+    {
+      "pdf": 571,
+      "book": 562,
+      "source": "header"
+    },
+    {
+      "pdf": 572,
+      "book": 563,
+      "source": "header"
+    },
+    {
+      "pdf": 573,
+      "book": 564,
+      "source": "header"
+    },
+    {
+      "pdf": 574,
+      "book": 565,
+      "source": "header"
+    },
+    {
+      "pdf": 575,
+      "book": 566,
+      "source": "header"
+    },
+    {
+      "pdf": 576,
+      "book": 567,
+      "source": "header"
+    },
+    {
+      "pdf": 577,
+      "book": 568,
+      "source": "header"
+    },
+    {
+      "pdf": 578,
+      "book": 569,
+      "source": "header"
+    },
+    {
+      "pdf": 579,
+      "book": 570,
+      "source": "header"
+    },
+    {
+      "pdf": 580,
+      "book": 571,
+      "source": "header"
+    },
+    {
+      "pdf": 581,
+      "book": 572,
+      "source": "header"
+    },
+    {
+      "pdf": 582,
+      "book": 573,
+      "source": "header"
+    },
+    {
+      "pdf": 583,
+      "book": 574,
+      "source": "header"
+    },
+    {
+      "pdf": 584,
+      "book": 575,
+      "source": "header"
+    },
+    {
+      "pdf": 585,
+      "book": 576,
+      "source": "header"
+    },
+    {
+      "pdf": 586,
+      "book": 577,
+      "source": "opener"
+    },
+    {
+      "pdf": 587,
+      "book": 578,
+      "source": "header"
+    },
+    {
+      "pdf": 588,
+      "book": 579,
+      "source": "header"
+    },
+    {
+      "pdf": 589,
+      "book": 580,
+      "source": "header"
+    },
+    {
+      "pdf": 590,
+      "book": 581,
+      "source": "header"
+    },
+    {
+      "pdf": 591,
+      "book": 582,
+      "source": "header"
+    },
+    {
+      "pdf": 592,
+      "book": 583,
+      "source": "header"
+    },
+    {
+      "pdf": 593,
+      "book": 584,
+      "source": "header"
+    },
+    {
+      "pdf": 594,
+      "book": 585,
+      "source": "header"
+    },
+    {
+      "pdf": 595,
+      "book": 586,
+      "source": "header"
+    },
+    {
+      "pdf": 596,
+      "book": 587,
+      "source": "header"
+    },
+    {
+      "pdf": 597,
+      "book": 588,
+      "source": "header"
+    },
+    {
+      "pdf": 598,
+      "book": 589,
+      "source": "inferred"
+    },
+    {
+      "pdf": 599,
+      "book": 590,
+      "source": "header"
+    },
+    {
+      "pdf": 600,
+      "book": 591,
+      "source": "header"
+    },
+    {
+      "pdf": 601,
+      "book": 592,
+      "source": "header"
+    },
+    {
+      "pdf": 602,
+      "book": 593,
+      "source": "inferred"
+    },
+    {
+      "pdf": 603,
+      "book": 594,
+      "source": "header"
+    },
+    {
+      "pdf": 604,
+      "book": 595,
+      "source": "header"
+    },
+    {
+      "pdf": 605,
+      "book": 596,
+      "source": "header"
+    },
+    {
+      "pdf": 606,
+      "book": 597,
+      "source": "header"
+    },
+    {
+      "pdf": 607,
+      "book": 598,
+      "source": "header"
+    },
+    {
+      "pdf": 608,
+      "book": 599,
+      "source": "header"
+    },
+    {
+      "pdf": 609,
+      "book": 600,
+      "source": "header"
+    },
+    {
+      "pdf": 610,
+      "book": 601,
+      "source": "header"
+    },
+    {
+      "pdf": 611,
+      "book": 602,
+      "source": "header"
+    },
+    {
+      "pdf": 612,
+      "book": 603,
+      "source": "header"
+    },
+    {
+      "pdf": 613,
+      "book": 604,
+      "source": "header"
+    },
+    {
+      "pdf": 614,
+      "book": 605,
+      "source": "header"
+    },
+    {
+      "pdf": 615,
+      "book": 607,
+      "source": "opener"
+    },
+    {
+      "pdf": 616,
+      "book": 608,
+      "source": "header"
+    },
+    {
+      "pdf": 617,
+      "book": 609,
+      "source": "header"
+    },
+    {
+      "pdf": 618,
+      "book": 610,
+      "source": "header"
+    },
+    {
+      "pdf": 619,
+      "book": 611,
+      "source": "header"
+    },
+    {
+      "pdf": 620,
+      "book": 612,
+      "source": "header"
+    },
+    {
+      "pdf": 621,
+      "book": 613,
+      "source": "opener"
+    },
+    {
+      "pdf": 622,
+      "book": 614,
+      "source": "header"
+    },
+    {
+      "pdf": 623,
+      "book": 615,
+      "source": "header"
+    },
+    {
+      "pdf": 624,
+      "book": 616,
+      "source": "header"
+    },
+    {
+      "pdf": 625,
+      "book": 617,
+      "source": "header"
+    },
+    {
+      "pdf": 626,
+      "book": 618,
+      "source": "header"
+    },
+    {
+      "pdf": 627,
+      "book": 619,
+      "source": "header"
+    },
+    {
+      "pdf": 628,
+      "book": 620,
+      "source": "header"
+    }
+  ]
+}
