@@ -30,13 +30,15 @@ See [docs/roadmap.md](docs/roadmap.md) for the plan, chapter by chapter.
 book/                     the book as data (see book/README.md)
   source/                 the PDF (not in git) and how to get it
   manifest.json           chapters, sections, PDF page <-> printed page map
-  TRANSCRIBE.md           procedure for stage-2 transcription
+  STAGE2.md               procedure for stage 2 (MinerU + checks + summary)
   chapters/<NN-slug>/     ocr.md, chapter.md, summary.md, figures/, pages/
 docs/
   roadmap.md              phases and the per-chapter plan
   research/               technology research
   decisions/              architecture decision records (ADRs)
-tools/ingest/             Python package: PDF -> page map, OCR text, figures, chapters
+tools/ingest/             Python package: PDF -> page map, OCR text, figures, chapters, search
+tools/mineru/             isolated MinerU environment and converter (stage 2)
+tools/eval/               benchmark for PDF-to-LaTeX tools
 pyproject.toml            uv workspace root
 ```
 
@@ -55,9 +57,14 @@ uv sync
 # 2. Stage 1 for the whole book (about 2 minutes)
 uv run harmonics-ingest all
 
-# 3. Stage 2 for one chapter: render page images, transcribe (see book/TRANSCRIBE.md), assemble
-uv run harmonics-ingest render -c 1
+# 3. Stage 2 (see book/STAGE2.md): convert with MinerU (local), import, assemble
+(cd tools/mineru && uv sync && uv run python convert.py 1)
+uv run harmonics-ingest import-mineru -c 1
 uv run harmonics-ingest assemble -c 1
+
+# 4. Search the book
+uv run harmonics-ingest index
+uv run harmonics-ingest search "helmholtz resonator"
 ```
 
 ## Copyright

@@ -1,0 +1,12 @@
+[project]
+name = "harmonics-docling"
+version = "0.1.0"
+description = "Isolated environment for Docling (PDF to Markdown + LaTeX), evaluated for book stage 2."
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "docling[vlm]>=2.140.0",
+    "mlx-vlm>=0.7.8",
+]
+
+[tool.uv]
+package = false

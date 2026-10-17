@@ -1,6 +1,6 @@
 """Stage 2: join pages/pdf-NNNN.md into chapter.md and index its equations.
 
-Page files are the source of truth (see book/TRANSCRIBE.md). This step adds
+Page files are the source of truth (see book/STAGE2.md). This step adds
 front matter and page markers, joins paragraphs split across pages, checks
 equation numbers and figures, and writes equations.json for search and tests.
 """
@@ -84,7 +84,10 @@ def assemble_chapter(ch: Chapter, meta: dict, pages_by_pdf: dict[int, dict]) -> 
     (d / "equations.json").write_text(json.dumps(equations, indent=2, ensure_ascii=False) + "\n")
 
     # Checks: equation numbers unique and in order; every figure used once.
-    tags = [e["tag"] for e in equations]
+    # An appendix may print earlier equations again with their old numbers
+    # (F&R ch. 1 appendix shows (1.2) and (1.3)); check the main text only.
+    tags = [e["tag"] for e in equations
+            if e["tag"].startswith("A") or not (e["section"] or "").startswith("Appendix")]
     dups = sorted({t for t in tags if tags.count(t) > 1})
     if dups:
         warnings.append(f"duplicate equation tags: {dups}")

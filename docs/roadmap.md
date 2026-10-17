@@ -23,7 +23,7 @@ chapters at once: each run teaches us how to improve the procedure.
 
 Each chapter is done when all five steps are done (see `AGENTS.md`):
 
-1. **Book**: `chapter.md` + `summary.md` (procedure: `book/TRANSCRIBE.md`).
+1. **Book**: `chapter.md` + `summary.md` (procedure: `book/STAGE2.md`).
 2. **Notebook**: derivations and numerical copies of the key figures.
 3. **Engine**: components with a reference version and tests.
 4. **Playground**: change parameters, see and hear the result.

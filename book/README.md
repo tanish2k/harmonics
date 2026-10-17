@@ -7,7 +7,7 @@ This folder holds the book as data for reading, search and tests.
 | Stage | Output | How | Quality |
 |---|---|---|---|
 | 1 | `manifest.json`, `chapters/*/ocr.md`, `chapters/*/figures/` | `uv run harmonics-ingest all` (about 2 minutes, deterministic) | Prose good, equations damaged |
-| 2 | `chapters/*/pages/*.md` -> `chapter.md`, `equations.json`, `summary.md` | A vision model reads page images and follows `TRANSCRIBE.md`; then `uv run harmonics-ingest assemble -c N` | Exact text, LaTeX equations, checked figures |
+| 2 | `chapters/*/pages/*.md` -> `chapter.md`, `equations.json`, `summary.md` | MinerU (local) converts each chapter; `import-mineru` and `assemble` build the chapter; an agent checks equations and figures and writes the summary (`STAGE2.md`) | Clean text, LaTeX equations with numbers, checked figures |
 
 ## Commands
 
@@ -17,7 +17,10 @@ uv run harmonics-ingest figures -c 3      # crop figures of chapter 3
 uv run harmonics-ingest ocr               # stage-1 text for all chapters
 uv run harmonics-ingest render -c 3       # page images for stage 2 -> .cache/pages/
 uv run harmonics-ingest sheet -c 3        # contact sheet of figure crops -> .cache/sheets/
+uv run harmonics-ingest import-mineru -c 3  # MinerU output -> stage-2 pages
 uv run harmonics-ingest assemble -c 3     # stage-2 pages -> chapter.md + equations.json
+uv run harmonics-ingest index             # rebuild the search index
+uv run harmonics-ingest search "bessel"   # search pages, figure captions and equations
 ```
 
 ## Figure crops

@@ -6,6 +6,7 @@ Commands
   ocr       write stage-1 text to book/chapters/<slug>/ocr.md
   render    render page images for stage-2 transcription into book/.cache/pages/
   sheet     write a contact sheet of a chapter's figures (for visual checks)
+  import-mineru  write stage-2 pages/*.md from MinerU output (book/.cache/mineru/chNN)
   assemble  join stage-2 pages/*.md into chapter.md and equations.json
   index     build the full-text search index (book/.cache/search.sqlite)
   search    search the book: harmonics-ingest search "helmholtz resonator" [-n 10] [--kind figure]
@@ -22,6 +23,7 @@ from .assemble import assemble_chapter
 from .book import CACHE_DIR, CHAPTERS, PDF_PATH, PDF_SHA256, chapter_dir, get_chapter
 from .figures import contact_sheet, extract_chapter_figures
 from .manifest import load_manifest, write_manifest
+from .mineru_import import import_chapter
 from .ocr import write_chapter_ocr
 from .pdf import Page, open_pdf
 from .search import build_index, format_hit, search
@@ -40,7 +42,7 @@ def _check_source() -> None:
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="harmonics-ingest", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["manifest", "figures", "ocr", "render", "sheet", "assemble", "index", "search", "all"])
+    ap.add_argument("command", choices=["manifest", "figures", "ocr", "render", "sheet", "import-mineru", "assemble", "index", "search", "all"])
     ap.add_argument("query", nargs="?", help="search query (FTS5 syntax: AND, OR, NEAR, \"phrase\")")
     ap.add_argument("-n", type=int, default=10, help="number of search results")
     ap.add_argument("--kind", choices=["page", "figure", "equation"], help="limit search results")
@@ -86,6 +88,9 @@ def main(argv: list[str] | None = None) -> None:
                 if not path.exists():
                     Page(doc, pdf_page - 1).render(RENDER_DPI).save(path, optimize=True)
             print(f"ch{n:02d} pages rendered to {out}")
+        if args.command == "import-mineru":
+            warnings = import_chapter(ch, cm)
+            print(f"ch{n:02d} pages imported from MinerU" + "".join(f"\n  WARNING: {w}" for w in warnings))
         if args.command == "assemble":
             if not (chapter_dir(ch) / "pages").is_dir():
                 continue

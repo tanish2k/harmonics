@@ -13,3 +13,5 @@ harmonics-ingest = { workspace = true }
 
 [tool.uv.workspace]
 members = ["tools/ingest"]
+# OCR tools pull in PyTorch and large models; each has its own environment and lock.
+exclude = ["tools/mineru", "tools/docling"]
