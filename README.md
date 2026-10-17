@@ -17,9 +17,9 @@ A long-term study of the physics of musical instruments. The guide is Fletcher &
 | Area | Status |
 |---|---|
 | Book ingestion, stage 1 (OCR text, figures, page map), all 21 chapters | Done |
-| Book ingestion, stage 2 (Markdown + LaTeX, summaries) | Chapter 1 pilot |
+| Book ingestion, stage 2 (Markdown + LaTeX, summaries) | Redesign: local OCR tool (MinerU), see ADR 0003 |
 | Technology research | Done: [docs/research/tech-stack-research.md](docs/research/tech-stack-research.md) |
-| Stack decision | Proposed: [docs/decisions/0002-technology-stack.md](docs/decisions/0002-technology-stack.md) |
+| Stack decision | Accepted, Rust core: [docs/decisions/0002-technology-stack.md](docs/decisions/0002-technology-stack.md) |
 | Engine, notebooks, site | Not started |
 
 See [docs/roadmap.md](docs/roadmap.md) for the plan, chapter by chapter.
