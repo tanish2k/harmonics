@@ -185,7 +185,7 @@ The sound spectrum of a small Balinese tawa tawa gong is shown in Fig. 20.10. No
 
 Figure 20.11 shows the spectrum of a large (59-cm-diameter) gamelan gong struck at its center. The modal frequencies are 67 Hz and 135 Hz, and the resulting pitch is identified as $C_2$ . If the gong is struck off center, a peak appears at 115 Hz, which is due to a mode with one nodal diameter. In this large gong, too, many modes develop a short time after the initial strike.
 
-A common feature in both the large gamelan gong and the smaller tawa tawa is the octave interval between the initial partials. The mass of the central dome compared to the rest of the gong is apparently an important factor in
+A common feature in both the large gamelan gong and the smaller tawa tawa is the octave interval between the initial partials. The mass of the central dome compared to the rest of the gong is apparently an important factor in <!-- page: book 566 / pdf 575 --> determining the frequency ratio of these two axisymmetric modes. Our best estimates indicate that the dome in the large gamelan gong has about 10% of the total mass of the gong, whereas in the smaller tawa tawa gong the dome mass is 7% of the total. Further experiments with a 66-cm Turkish gong showed that loading the center with 600 g (about 10% of the total mass) also brought the first two partials into an octave relationship (Rossing and Shepherd, 1982).
 
 ![Fig. 20.9](figures/fig-20-09.png)
 
@@ -200,10 +200,6 @@ A common feature in both the large gamelan gong and the smaller tawa tawa is the
 ![Fig. 20.11](figures/fig-20-11.png)
 
 **Fig. 20.11.** Sound spectrum of a large gamelan gong. The principal modes of vibration have frequencies of 67 Hz and 135 Hz, and their corresponding partials are about an octave apart (Rossing and Shepherd, 1982).
-
-<!-- page: book 566 / pdf 575 -->
-
-determining the frequency ratio of these two axisymmetric modes. Our best estimates indicate that the dome in the large gamelan gong has about 10% of the total mass of the gong, whereas in the smaller tawa tawa gong the dome mass is 7% of the total. Further experiments with a 66-cm Turkish gong showed that loading the center with 600 g (about 10% of the total mass) also brought the first two partials into an octave relationship (Rossing and Shepherd, 1982).
 
 ## 20.9. Nonlinear Effects in Gongs
 
@@ -309,7 +305,7 @@ The sound spectra of steel drums are surprisingly rich in harmonic overtones. Th
 
 Sound spectra of two steel drums are shown in Fig. 20.17.
 
-Modal shapes of various modes in three different B$^b$ note areas in an alto drum (same playing range as the double tenor in Fig. 20.16) are shown in Fig. 20.18. Note that in all three of these notes, the two modes having a single nodal diameter (similar to (1, 1) modes in a circular plate) have been tuned to
+Modal shapes of various modes in three different B$^b$ note areas in an alto drum (same playing range as the double tenor in Fig. 20.16) are shown in Fig. 20.18. Note that in all three of these notes, the two modes having a single nodal diameter (similar to (1, 1) modes in a circular plate) have been tuned to <!-- page: book 573 / pdf 582 --> the second and third harmonics of the fundamental note. In the $B_3^b$ and $B_4^b$ notes in the outer ring, the mode with the nodal line parallel to the circumference supplies the second harmonic, and the one with its node along a diameter of the drum is tuned to the third harmonic. In the circular $B_3^b$ note in the inner ring, however, the opposite is true.
 
 <!-- page: book 572 / pdf 581 -->
 
@@ -324,10 +320,6 @@ Modal shapes of various modes in three different B$^b$ note areas in an alto dru
 ![Fig. 20.19](figures/fig-20-19.png)
 
 **Fig. 20.19.** Mode shapes observed in two $\mathbf{B}^{\flat}$ notes in a double second steel drum (Hampton et al., 1987).
-
-<!-- page: book 573 / pdf 582 -->
-
-the second and third harmonics of the fundamental note. In the $B_3^b$ and $B_4^b$ notes in the outer ring, the mode with the nodal line parallel to the circumference supplies the second harmonic, and the one with its node along a diameter of the drum is tuned to the third harmonic. In the circular $B_3^b$ note in the inner ring, however, the opposite is true.
 
 The modes of vibration of the $B_3^b$ and $B_4^b$ note areas in a double second drum of the type illustrated in Fig. 20.16, as observed by means of holographic interferometry, are shown in Fig. 20.19. Note that again the modes bisected by a single nodal line are tuned to the second and third harmonics of the fundamental mode (again the frequencies are not exact because of the mass of the driver).
 

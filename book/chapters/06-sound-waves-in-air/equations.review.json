@@ -1,0 +1,18 @@
+{
+  "6.14": {
+    "latex": "c \\approx 332 (1 + 0.00166 \\Delta T) \\mathrm{m} \\, \\mathrm{s}^{- 1},",
+    "note": "unit ms^-1 -> m s^-1 (metre per second, not per millisecond)"
+  },
+  "6.15": {
+    "latex": "p = A e^{- j k x} e^{j \\omega t} + B e^{j k x} e^{j \\omega t},",
+    "note": "o -> \\omega in both exponents"
+  },
+  "6.31": {
+    "latex": "L_{\\mathrm{I}} = 10 \\log_{10} \\left(\\frac{I}{I_0}\\right)",
+    "note": "subscript 1 -> I (intensity level L_I)"
+  },
+  "6.46": {
+    "latex": "Z_0 = \\frac{\\rho c}{S}.",
+    "note": "spurious \\left| \\right| bars removed (no bars in print)"
+  }
+}

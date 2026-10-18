@@ -25,20 +25,20 @@
     "latex": "\\omega_j \\approx n \\omega_i,",
     "book_page": 562,
     "pdf_page": 571,
-    "section": "20.7. Sound Buildup and Decay in Tam-Tams"
+    "section": "20.6. Nonlinear Mode Coupling in Tam-Tams"
   },
   {
     "tag": "20.5",
     "latex": "a_j (t) = \\frac{A_{i j} a_i^n \\tau_j (e^{- n t / \\tau_i} - e^{- t / \\tau_j})}{1 - n \\tau_j / \\tau_i},",
     "book_page": 562,
     "pdf_page": 571,
-    "section": "20.7. Sound Buildup and Decay in Tam-Tams"
+    "section": "20.6. Nonlinear Mode Coupling in Tam-Tams"
   },
   {
     "tag": "20.6",
     "latex": "t^{*} = \\frac{\\tau_i \\tau_j \\ln(\\tau_i / n \\tau_j)}{(\\tau_i - n \\tau_j)},",
     "book_page": 562,
     "pdf_page": 571,
-    "section": "20.7. Sound Buildup and Decay in Tam-Tams"
+    "section": "20.6. Nonlinear Mode Coupling in Tam-Tams"
   }
 ]

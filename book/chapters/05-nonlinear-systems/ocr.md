@@ -2,7 +2,7 @@
 chapter: 5
 title: "Nonlinear Systems"
 book_pages: 125-136
-pdf_pages: 140-151
+pdf_pages: 140-150
 stage: 1-ocr
 note: Raw OCR text layer. Prose is reliable; equations and symbols are not.
 ---
@@ -430,8 +430,3 @@ Ueda, Y. (1979). Randomly transitional phenomena in the system governed by Dulli
 equation. J. Statistical Phys. 20, 181-196.
 Van der Pol, B. (1934). The nonlinear theory of electric oscillations. Proc. 1.R.E. 22,
 1051-1086.
-
-<!-- page: book 136 / pdf 151 -->
-
-Part II
-Sound Waves

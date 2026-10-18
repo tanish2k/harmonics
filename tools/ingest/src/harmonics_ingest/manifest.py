@@ -41,10 +41,12 @@ def _opener_number(page: Page) -> int | None:
     if m:
         num = int(m.group(1))
         return next(c.book_start for c in CHAPTERS if c.number == num)
-    m = re.match(r"^Part\s+(\d+)", top, re.IGNORECASE)
+    m = re.match(r"^Part\s+([0-9]+|[IVX]+)\b", top, re.IGNORECASE)
     if m:
-        num = int(m.group(1))
-        return next(p.book_page for p in PARTS if p.number == num)
+        token = m.group(1).upper()
+        num = int(token) if token.isdigit() else {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}.get(token)
+        if num is not None:
+            return next(p.book_page for p in PARTS if p.number == num)
     if top.startswith("Name Index"):
         return NAME_INDEX_PAGE
     if top.startswith("Subject Index"):

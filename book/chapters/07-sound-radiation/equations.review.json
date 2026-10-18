@@ -1,0 +1,24 @@
+{
+  "p0174.e2": {
+    "drop": true,
+    "note": "first line of Eq. (7.16); MinerU split the two-line display, the full equation is under key 7.16"
+  },
+  "7.16": {
+    "latex": "p_{\\pm} \\approx \\left(\\frac{j \\omega \\rho Q}{4 \\pi r}\\right) e^{- j k r} \\sum_{n = 1}^N (\\pm 1)^n \\left\\{2 \\cos \\left[ \\left(n - \\frac{1}{2}\\right) k d \\cos \\theta \\right]; \\; 2 j \\sin \\left[ \\left(n - \\frac{1}{2}\\right) k d \\cos \\theta \\right] \\right\\},",
+    "note": "first line (p0174.e2) joined back; MinerU split the display at the line break"
+  },
+  "7.18": {
+    "note": "as printed: summing Eq. (7.16) gives an extra factor j in p_-; phase only, |p_-| is unchanged"
+  },
+  "7.26": {
+    "note": "as printed: cos phi should be cos^2 phi (dipole line source); only cos^2 phi integrates to Eq. (7.27)"
+  },
+  "7.29": {
+    "latex": "p (r, \\theta , \\phi) = \\frac{j \\omega \\rho}{2 \\pi r} e^{- j k r} \\int_S \\int e^{j k r^{\\prime} \\sin \\theta \\cos(\\phi - \\phi^{\\prime})} u (\\mathbf{r}^{\\prime}) r^{\\prime} d \\phi^{\\prime} d r^{\\prime}.",
+    "note": "u(I') -> u(r') with bold r prime"
+  },
+  "7.35": {
+    "latex": "\\begin{array}{c} R_{\\mathrm{m}} \\approx 3 \\times 10^{- 2} \\rho c S (k a)^4, \\qquad k a < 2, \\\\ \\approx \\rho c S, \\qquad k a > 3. \\end{array}",
+    "note": "spurious \\left| \\right| bars removed (no bars in print)"
+  }
+}

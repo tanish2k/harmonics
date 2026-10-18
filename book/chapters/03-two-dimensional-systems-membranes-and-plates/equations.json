@@ -39,7 +39,7 @@
     "latex": "z = \\frac{2 F}{T} \\ln \\frac{a}{r},",
     "book_page": 69,
     "pdf_page": 84,
-    "section": "3.3. Circular Membranes"
+    "section": "3.2. Square Membranes: Degeneracy"
   },
   {
     "tag": "3.7",
@@ -74,28 +74,28 @@
     "latex": "\\frac{\\partial^2 z}{\\partial t^2} + \\frac{E h^2}{1 2 \\rho(1 - \\nu^2)} \\nabla^4 z = 0,",
     "book_page": 72,
     "pdf_page": 87,
-    "section": "3.6. Circular Plates"
+    "section": "3.5. Waves in a Thin Plate"
   },
   {
     "tag": "3.12",
     "latex": "\\nabla^4 Z - \\frac{1 2 \\rho(1 - \\nu^2) \\omega^2}{E h^2} Z = \\nabla^4 Z - k^4 Z = 0,",
     "book_page": 72,
     "pdf_page": 87,
-    "section": "3.6. Circular Plates"
+    "section": "3.5. Waves in a Thin Plate"
   },
   {
     "tag": "3.13",
-    "latex": "v (f) = \\omega / k = \\sqrt{\\omega h c_{\\mathrm{L}} / \\sqrt{12}} = \\sqrt{1 . 8 f h c_{\\mathrm{L}}}.",
+    "latex": "v (f) = \\omega / k = \\sqrt{\\omega h c_{\\mathrm{L}} / \\sqrt{12}} = \\sqrt{1.8 f h c_{\\mathrm{L}}}.",
     "book_page": 72,
     "pdf_page": 87,
-    "section": "3.6. Circular Plates"
+    "section": "3.5. Waves in a Thin Plate"
   },
   {
     "tag": "3.14",
     "latex": "f = \\omega / 2 \\pi = 0.0459 h c_{\\mathrm{L}} k^2.",
     "book_page": 72,
     "pdf_page": 87,
-    "section": "3.6. Circular Plates"
+    "section": "3.5. Waves in a Thin Plate"
   },
   {
     "tag": "3.15",
@@ -106,7 +106,7 @@
   },
   {
     "tag": "3.16",
-    "latex": "f \\approx \\frac{0 . 291 c_{\\mathrm{L}} h}{a^2} \\sqrt{1 + \\frac{2}{3} \\left(\\frac{a}{b}\\right)^2 + \\left(\\frac{a}{b}\\right)^4},",
+    "latex": "f \\approx \\frac{0.291 c_{\\mathrm{L}} h}{a^2} \\sqrt{1 + \\frac{2}{3} \\left(\\frac{a}{b}\\right)^2 + \\left(\\frac{a}{b}\\right)^4},",
     "book_page": 74,
     "pdf_page": 89,
     "section": "3.7. Elliptical Plates"
@@ -116,18 +116,18 @@
     "latex": "Z = A \\sin \\frac{(m + 1) \\pi x}{L_{\\mathrm{x}}} \\sin \\frac{(n + 1) \\pi y}{L_{\\mathrm{y}}},",
     "book_page": 75,
     "pdf_page": 90,
-    "section": "3.8.2. Free Edges"
+    "section": "3.8.1. Simply Supported Edges"
   },
   {
     "tag": "3.18",
     "latex": "f_{m n} = 0.453 c_{\\mathrm{L}} h \\left[ \\left(\\frac{m + 1}{L_{\\mathrm{x}}}\\right)^2 + \\left(\\frac{n + 1}{L_{\\mathrm{y}}}\\right)^2 \\right].",
     "book_page": 75,
     "pdf_page": 90,
-    "section": "3.8.2. Free Edges"
+    "section": "3.8.1. Simply Supported Edges"
   },
   {
     "tag": "3.19",
-    "latex": "f_n = \\frac{0 . 113 h}{L^2} \\sqrt{\\frac{E}{\\rho}} [ 3.0112^2, 5^2, \\dots , (2 n + 1)^2 ].",
+    "latex": "f_n = \\frac{0.113 h}{L^2} \\sqrt{\\frac{E}{\\rho}} [ 3.0112^2, 5^2, \\dots , (2 n + 1)^2 ].",
     "book_page": 76,
     "pdf_page": 91,
     "section": "3.8.2. Free Edges"
@@ -155,7 +155,7 @@
   },
   {
     "tag": "3.19'",
-    "latex": "f_n = \\frac{0 . 113 h}{L^2} c_{\\mathrm{x}}, c_{\\mathrm{y}} [ (3.0112)^2, 5^2, \\dots , (2 n + 1)^2 ].",
+    "latex": "f_n = \\frac{0.113 h}{L^2} c_{\\mathrm{x}}, c_{\\mathrm{y}} [ (3.0112)^2, 5^2, \\dots , (2 n + 1)^2 ].",
     "book_page": 84,
     "pdf_page": 99,
     "section": "3.11. Rectangular Wood Plates"
@@ -165,14 +165,14 @@
     "latex": "f_{1 1} = \\frac{h}{L_{\\mathrm{x}} L_{\\mathrm{y}}} \\sqrt{\\frac{G}{p}} \\approx \\frac{h c_{\\mathrm{y}} c_{\\mathrm{x}}}{L_{\\mathrm{y}} L_{\\mathrm{x}}} \\sqrt{\\frac{1 - \\sqrt{V_{\\mathrm{yx}} V_{\\mathrm{xy}}}}{2}}.",
     "book_page": 85,
     "pdf_page": 100,
-    "section": "3.12. Bending Stiffness in a Membrane"
+    "section": "3.11. Rectangular Wood Plates"
   },
   {
     "tag": "2.73'",
     "latex": "G = \\frac{\\sqrt{E_{\\mathrm{x}} E_{\\mathrm{y}}}}{2 (1 + \\sqrt{\\nu_{\\mathrm{x}} \\nu_{\\mathrm{y}}})}.",
     "book_page": 85,
     "pdf_page": 100,
-    "section": "3.12. Bending Stiffness in a Membrane"
+    "section": "3.11. Rectangular Wood Plates"
   },
   {
     "tag": "3.22",
@@ -193,7 +193,7 @@
     "latex": "f = \\frac{\\omega}{2 \\pi} = \\frac{c k}{2 \\pi} \\sqrt{1 + \\frac{k^2 S^4}{c^2}}.",
     "book_page": 86,
     "pdf_page": 101,
-    "section": "3.13. Shallow Spherical Shells"
+    "section": "3.12. Bending Stiffness in a Membrane"
   },
   {
     "tag": "3.25",
@@ -221,7 +221,7 @@
     "latex": "Z_1^{\\prime} = Z_1 + j \\omega m.",
     "book_page": 90,
     "pdf_page": 105,
-    "section": "3.15.1. Impedance of Infinite Bars and Thin Plates"
+    "section": "3.15. Driving Point Impedance"
   },
   {
     "tag": "3.29",
@@ -235,6 +235,6 @@
     "latex": "Z = 8 \\sqrt{B \\sigma} = 8 \\sqrt{\\frac{E \\sigma}{1 - \\nu^2} \\frac{h^3}{1 2}},",
     "book_page": 91,
     "pdf_page": 106,
-    "section": "3.15.2. Impedance of Finite Bars and Plates"
+    "section": "3.15.1. Impedance of Infinite Bars and Thin Plates"
   }
 ]

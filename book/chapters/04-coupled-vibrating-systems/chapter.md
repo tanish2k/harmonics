@@ -320,8 +320,9 @@ $$
 Differentiating and dividing by $L_{\mathrm{a}}$ and $L_{\mathrm{b}}$ gives
 
 $$
-\boxed{i_{\mathrm{a}} + \frac{M}{L_{\mathrm{a}}} \ddot{i}_{\mathrm{b}} + \frac{R_{\mathrm{a}}}{L_{\mathrm{a}}} \dot{i}_{\mathrm{a}} + \frac{1}{L_{\mathrm{a}} C_{\mathrm{a}}} i_{\mathrm{a}} = 0,}
+\ddot{i}_{\mathrm{a}} + \frac{M}{L_{\mathrm{a}}} \ddot{i}_{\mathrm{b}} + \frac{R_{\mathrm{a}}}{L_{\mathrm{a}}} \dot{i}_{\mathrm{a}} + \frac{1}{L_{\mathrm{a}} C_{\mathrm{a}}} i_{\mathrm{a}} = 0,
 $$
+<!-- note: double dot on the first i_a lost; spurious \boxed frame removed (no box in print) -->
 
 and
 
@@ -345,9 +346,10 @@ $$
 Multiplying these two equations together gives
 
 $$
-(\omega^2 - \omega_{\mathrm{a}}^2) (\omega^2 - \omega_{\mathrm{b}}^2) = \omega^4 \frac{\mathbf{M}^2}{L_{\mathrm{a}} L_{\mathrm{b}}} = k^2 \omega^4,
+(\omega^2 - \omega_{\mathrm{a}}^2) (\omega^2 - \omega_{\mathrm{b}}^2) = \omega^4 \frac{M^2}{L_{\mathrm{a}} L_{\mathrm{b}}} = k^2 \omega^4,
 \tag{4.17}
 $$
+<!-- note: bold M -> M (the mutual inductance of Eq. (4.16), not a matrix) -->
 
 where $k^2 = M^2 / L_{\mathrm{a}}L_{\mathrm{b}}$ is the coupling coefficient. Solving for $\omega$ gives the resonance frequencies.
 
@@ -425,8 +427,9 @@ $$
 from which
 
 $$
-\left(\omega^2 - \omega_{\mathrm{a}}^2\right) J_{\mathrm{a}} = - \omega_{\mathrm{ac}}^2 J_{\mathrm{b}},
+\left(\omega^2 - \omega_{\mathrm{a}}^2\right) I_{\mathrm{a}} = - \omega_{\mathrm{ac}}^2 I_{\mathrm{b}},
 $$
+<!-- note: J -> I (current amplitudes I_a, I_b) -->
 
 and
 
@@ -519,6 +522,7 @@ $$
 \begin{array}{r l} X_2 & = \frac{k_2 F_0}{(K_1 + K_2 - \omega^2 m_1) (K_2 - \omega^2 m_2) - K_2^2} \\ & = \frac{F_0 \omega_2^2}{m_1 [ \omega_1^2 (1 + K_2 / K_1) - \omega^2 ] (\omega_2^2 - \omega^2) - K_2 \omega_2^2}. \end{array}
 \tag{4.25b}
 $$
+<!-- note: as printed: k_2 in the first numerator means the spring constant K_2 -->
 
 Like the two-mass system discussed in Section 4.4, this system has two resonances and one antiresonance. $X_1$ goes to zero at the antiresonance frequency $\omega = \omega_2$, and both $X_1$ and $X_2$ approach infinity when the denominator goes to zero.
 
@@ -555,6 +559,7 @@ Assuming harmonic solutions, $x_i = X_i\sin \omega t$ leads to four algebraic eq
 $$
 \Delta = \left| \begin{array}{c c c c} d_1 & - K_2 & 0 & 0 \\ - K_2 & d_2 & - K_3 & 0 \\ 0 & 0 & d_3 & - K_4 \\ 0 & 0 & - K_4 & d_4 \end{array} \right|,
 $$
+<!-- note: as printed: row 3 of the determinant has 0 where -K_3 is meant (compare the matrix of X_1 below) -->
 
 where $d_1 = K_1 + K_2 - m_1\omega^2$, $d_2 = K_2 + K_3 - m_2\omega^2$, $d_3 = K_3 + K_4 - m_3\omega^2$, and $d_4 = K_4 + K_5 - m_4\omega^2$. The amplitude $X_1$ is given by
 
@@ -602,7 +607,7 @@ When the string is terminated at a structure that has resonances of its own (suc
 
 <!-- page: book 113 / pdf 128 -->
 
-<!-- image without caption -->
+![Fig. 4.19](figures/fig-4-19.png)
 
 **Fig. 4.19.** Normal mode frequencies of a string coupled to a soundboard as a function of their uncoupled frequencies $\omega_{\mathrm{s}}$ and $\omega_{\mathrm{B}}$: (a) weak coupling and (b) strong coupling (Gough, 1981).
 
@@ -624,21 +629,17 @@ In most string instruments, several strings (from 4 in a violin to more than 200
 
 Although an exact description of the interaction of two strings coupled to a common bridge would require the solution of three simultaneous equations describing the three normal modes of the system in the coupling direction, the problem can be simplified by recognizing that the string resonances are generally much sharper than those of the bridge and soundboard. Thus, close to a string resonance, the impedance of the bridge can be considered to be a slowly varying function of frequency.
 
-We consider first the case of two identical strings. When the impedance of the bridge is mainly reactive, the coupling produces a repulsion between the frequencies of the normal modes, as shown in Fig. 4.20(a). [This is quite similar to the behavior of the string–soundboard coupling in Fig. 4.19(b).] When the impedance of the bridge is mainly resistive, however (as it will be at
+We consider first the case of two identical strings. When the impedance of the bridge is mainly reactive, the coupling produces a repulsion between the frequencies of the normal modes, as shown in Fig. 4.20(a). [This is quite similar to the behavior of the string–soundboard coupling in Fig. 4.19(b).] When the impedance of the bridge is mainly resistive, however (as it will be at <!-- page: book 116 / pdf 131 --> a resonance of the soundboard), the frequencies of the normal modes coalesce over a region close to the crossover frequency, as shown in Fig. 4.20(b). Outside this region, the modes are equally damped by the bridge impedance, but inside this region, the damping of the normal modes approaches maximum and minimum values at coincidence (Gough, 1981).
 
 <!-- page: book 115 / pdf 130 -->
 
-<!-- image without caption -->
+![Fig. 4.20](figures/fig-4-20.png)
 
 **Fig. 4.20.** The normal modes of two identical strings coupled together by a bridge: (a) reactive coupling and (b) resistive coupling. $\omega_2$ and $\omega_1$ are the unperturbed string frequencies; $\Omega_{+}$ and $\Omega_{-}$ are the frequencies of the coupled system. The solid curves are the frequencies and the dashed curves give the half-widths. The dash-dot lines give the frequencies of the strings without coupling (Gough, 1981).
-
-<!-- page: book 116 / pdf 131 -->
 
 ![Fig. 4.21](figures/fig-4-21.png)
 
 **Fig. 4.21.** The normal modes of two nonidentical strings with resistive coupling. Solid curves give the frequencies and dashed curves the line widths (Gough, 1981).
-
-a resonance of the soundboard), the frequencies of the normal modes coalesce over a region close to the crossover frequency, as shown in Fig. 4.20(b). Outside this region, the modes are equally damped by the bridge impedance, but inside this region, the damping of the normal modes approaches maximum and minimum values at coincidence (Gough, 1981).
 
 Additional cases are of interest. Figure 4.21 represents the case in which the admittance of the coupling bridge is complex. Frequencies of the two normal modes are given for several different phases of the coupling admittance. Figure 4.22 represents the coupling of two nonidentical strings with resistive coupling. The coupling still tends to pull the frequencies of the normal modes together [as in Fig. 4.20(b)], but they coincide only when the unperturbed frequencies are equal ( $\omega_1 = \omega_2$ ). As $\omega_2 - \omega_1 \rightarrow 0$ , the damping of one mode approaches zero, while the damping of the other mode increases toward a maximum value.
 
@@ -662,37 +663,23 @@ v can be measured with a phonograph cartridge and stylus or it can be determined
 
 $x$ can be determined by holographic interferometry or by integrating $v$ or $a$.
 
-From these measured variables, we can construct one or more frequency response functions of interest. These include mobility $(v / F)$, acceleration $(a / F)$,
+From these measured variables, we can construct one or more frequency response functions of interest. These include mobility $(v / F)$, acceleration $(a / F)$, <!-- page: book 119 / pdf 134 --> compliance $(x/F)$ , impedance $(F/v)$ , dynamic mass $(F/a)$ , and stiffness $(F/x)$ . The logarithmic minigraphs in Fig. A.4.1 illustrate how these relate to the static parameters stiffness K, mass m, and resistance R. If $(x,y,z)=(x',y',z')$ , we use the prefix driving point (e.g., driving-point mobility); otherwise, we use the prefix transfer.
 
 <!-- page: book 118 / pdf 133 -->
 
-<!-- image without caption -->
-
-<!-- image without caption -->
-
-<!-- image without caption -->
-
-<!-- image without caption -->
-
-<!-- image without caption -->
+![Fig. A4.1](figures/fig-4-a4-01.png)
 
 **Fig. A4.1.** Six examples of frequency response functions showing (a) compliance, (b) mobility, (c) acceleration, (d) stiffness, (e) impedance, and (f) dynamic mass as functions of frequency. Individual curves are drawn for single elements having constants mass, resistance, and stiffness, respectively.
 
-<!-- page: book 119 / pdf 134 -->
-
-<!-- image without caption -->
-
-<!-- image without caption -->
+![Fig. A4.2](figures/fig-4-a4-02.png)
 
 **Fig. A4.2.** Three examples of frequency response functions of a lightly damped oscillator with a single degree of freedom (after Ewins, 1984).
-
-compliance $(x/F)$ , impedance $(F/v)$ , dynamic mass $(F/a)$ , and stiffness $(F/x)$ . The logarithmic minigraphs in Fig. A.4.1 illustrate how these relate to the static parameters stiffness K, mass m, and resistance R. If $(x,y,z)=(x',y',z')$ , we use the prefix driving point (e.g., driving-point mobility); otherwise, we use the prefix transfer.
 
 Combining all three elements (mass, stiffness, and resistance) into an oscillator having a single degree of freedom with light damping leads to the frequency response functions in Fig. A.4.2 (only three of the six functions are shown). Note the $\pm 6$ dB/octave slopes at high and low frequency in the mobility plot, the $-12$ dB/octave slope in the compliance plot, and the $+12$ dB/octave slope in the acceleration plot, consistent with Fig. A.4.1.
 
 Figures A.4.1 and A.4.2 show logarithms of absolute values of the parameters of interest and therefore are devoid of information about phase. To represent the phase as well as magnitude of the frequency response function of interest, a second graph is often added, as in Fig. A.4.3. At a resonance, the phase changes by $180^{\circ}$ (0 to $180^{\circ}$ in the compliance plot, $90^{\circ}$ to $270^{\circ}$ in the mobility plot, or $180^{\circ}$ to $360^{\circ}$ in the acceleration plot), as indicated in Figs. 1.12 or 4.8.
 
-Two other ways of indicating phase are shown in Figs. A.4.4 and A.4.5. In Fig. A.4.4, the real and imaginary parts of the frequency response functions are separately plotted as functions of frequency. In Fig. A.4.5, the imaginary
+Two other ways of indicating phase are shown in Figs. A.4.4 and A.4.5. In Fig. A.4.4, the real and imaginary parts of the frequency response functions are separately plotted as functions of frequency. In Fig. A.4.5, the imaginary <!-- page: book 121 / pdf 136 --> part is plotted as a function of the real part, with frequency shown as a parameter on the curve (Nyquist plots).
 
 <!-- page: book 120 / pdf 135 -->
 
@@ -704,13 +691,9 @@ Two other ways of indicating phase are shown in Figs. A.4.4 and A.4.5. In Fig. A
 
 **Fig. A4.4.** Real and imaginary parts of several frequency response functions: (a) compliance, (b) mobility, and (c) acceleration.
 
-<!-- page: book 121 / pdf 136 -->
-
 ![Fig. A4.5](figures/fig-4-a4-05.png)
 
 **Fig. A4.5.** Nyquist plots show real and imaginary parts of (a) compliance, (b) mobility, and (c) acceleration.
-
-part is plotted as a function of the real part, with frequency shown as a parameter on the curve (Nyquist plots).
 
 ## Appendix A.2. Modal Analysis
 
@@ -720,11 +703,7 @@ In mathematical modal analysis, one attempts to uncouple the structural equation
 
 In experimental modal testing, one excites the structure at one or more points and determines the response at one or more points. From these sets of data, the natural frequencies (eigenfrequencies), mode shapes (eigenfunctions), and damping parameters are determined, often by the use of multidimensional curve-fitting routines on a digital computer. In fact it is the availability of digital computers and sophisticated software that accounts for the growing popularity of modal analysis.
 
-Modal testing may be done with sinusoidal, random, pseudorandom, or impulsive excitation. In the case of sinusoidal excitation, the force may be applied at a single point or at several locations. The response may be measured mechanically (with accelerometers or velocity sensors), optically, or indirectly by observing the radiated sound field. Several good reviews of modal testing with impact excitation have appeared in the literature (Ewins, 1984; Allemang and Brown, 1987; Ramsey, 1975/1976; Marshall, 1986; Halvorsen and Brown,
-
-<!-- page: book 122 / pdf 137 -->
-
-1977), and this technique has been applied to violins (Marshall, 1985; Jansson et al., 1986), pianos (Suzuki, 1986; Kindel and Wang, 1987), guitars (Popp et al., 1985), handbells (Hansen and Rossing, 1986), steel drums (Hansen and Rossing, 1987), and other musical instruments.
+Modal testing may be done with sinusoidal, random, pseudorandom, or impulsive excitation. In the case of sinusoidal excitation, the force may be applied at a single point or at several locations. The response may be measured mechanically (with accelerometers or velocity sensors), optically, or indirectly by observing the radiated sound field. Several good reviews of modal testing with impact excitation have appeared in the literature (Ewins, 1984; Allemang and Brown, 1987; Ramsey, 1975/1976; Marshall, 1986; Halvorsen and Brown, <!-- page: book 122 / pdf 137 --> 1977), and this technique has been applied to violins (Marshall, 1985; Jansson et al., 1986), pianos (Suzuki, 1986; Kindel and Wang, 1987), guitars (Popp et al., 1985), handbells (Hansen and Rossing, 1986), steel drums (Hansen and Rossing, 1987), and other musical instruments.
 
 In modal testing with impact excitation, an accelerometer is typically attached to the structure at some key point and the structure is tapped at a number of points on a grid with a hammer having a force transducer or load cell. Each force and acceleration waveform is Fourier transformed, and a transfer function $H(\omega)$ is calculated. If a force is applied at $i$ and the response is measured at $j$, the transfer function $H_{ij}(\omega)$ gives the best estimate of the frequency response function
 
@@ -749,6 +728,7 @@ Finite element analysis is essentially an extension of matrix structural analysi
 $$
 (\mathbf{u}) (\mathsf{K}) = (\mathbf{F}),
 $$
+<!-- note: as printed: the matrix product is (K)(u) = (F) -->
 
 where (u) is a displacement vector, (F) is a force vector, and (K) is the stiffness matrix in which a typical element $K_{ij}$ gives the force $F_i$ at the ith node due to a unit displacement $u_j$ at the jth node.
 

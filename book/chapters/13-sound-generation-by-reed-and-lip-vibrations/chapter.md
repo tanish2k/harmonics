@@ -106,11 +106,7 @@ Here, $m_{\mathrm{r}}$ is the reed mass, $\gamma_5$ is related to the reed dampi
 
 Equations (13.6) and (13.7) express the essential physics of the problem. They are clearly quite nonlinear because of the exponents and products involved, so that anything like a complete solution is entirely out of the question unless we resort to numerical methods. It is possible, however, to find a simple solution in the linear approximation in which the quantities p, x, and U vary sinusoidally with frequency $\omega$ and small amplitude about their equilibrium values. We can then use the definition in Eq. (13.4) to evaluate the small-signal acoustic admittance $Y_r$ , and this tells us a great deal about the behavior of the system.
 
-The resulting expressions, which apply to the two possible reed configurations of Fig. 13.1 simply by changing the sign of $x_0$, are complicated (Fletcher,
-
-<!-- page: book 352 / pdf 363 -->
-
-1979a, 1979b), and we will not give them here; it is, rather, the general behavior that is important, and this can be described in various ways.
+The resulting expressions, which apply to the two possible reed configurations of Fig. 13.1 simply by changing the sign of $x_0$, are complicated (Fletcher, <!-- page: book 352 / pdf 363 --> 1979a, 1979b), and we will not give them here; it is, rather, the general behavior that is important, and this can be described in various ways.
 
 Consider first a clarinetlike reed [Fig. 13.1(a)] of the type discussed in the previous section, blown hard enough to bring it into the generating regime (point B in Fig. 13.2). The first thing in which we are interested is the acoustic conductance—the real part of the admittance—and this is shown in Fig. 13.4(a) for several values of the damping coefficient $\gamma_5$. It is clear that a negative conductance, and thus generating behavior, is maintained nearly up to the reed resonance $\omega_{\mathrm{r}}$, but that for $\omega >\omega_{\mathrm{r}}$ the reed is dissipative. We also note that for rather large damping ($\gamma_5\gtrsim 0.3$) the frequency response of the generator is smooth over its range of operation, while for small damping ($\gamma_5 < 0.1$) there is a sharp negative peak in the conductance just below $\omega_{\mathrm{r}}$. We will see later that the highly damped type of generator is characteristic of reeds in instruments such as the clarinet, while the lightly damped and sharply resonant case is typical of the metal reeds in organ pipes.
 

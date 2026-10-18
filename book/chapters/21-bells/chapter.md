@@ -49,19 +49,15 @@ A detailed study of the vibrational modes of a church bell has compared the norm
 
 The m = 2 mode is easily excited in a bell-shaped wine glass by running a moistened finger around the rim. Rayleigh (1894) pointed out that the tangential component of the motion makes this possible. In this case, the diagram in Fig. 21.2 rotates so that the point of maximum tangential motion follows the finger around the rim.
 
-The $(2,1^{\sharp})$ mode deserves further discussion. Its circular node in a $D_5$ church bell was observed to be 16 cm above the mouth, as compared with 29 cm in the $(3,1)$ mode (the tierce or minor third) and 10 cm in the $(3,1^{\sharp})$ mode (the quint or fifth). Thus, insofar as positions of nodal circles are concerned, the mode fits into group II better than group I, but in a sense, it serves both
+The $(2,1^{\sharp})$ mode deserves further discussion. Its circular node in a $D_5$ church bell was observed to be 16 cm above the mouth, as compared with 29 cm in the $(3,1)$ mode (the tierce or minor third) and 10 cm in the $(3,1^{\sharp})$ mode (the quint or fifth). Thus, insofar as positions of nodal circles are concerned, the mode fits into group II better than group I, but in a sense, it serves both <!-- page: book 581 / pdf 590 --> as the $(2,1)$ and the $(2,1^{\#})$ modes in the mode classification scheme. Note that the $(2,0)$ mode (hum) is the only normal mode in the modern church bell without a circular node.
 
 ![Fig. 21.4](figures/fig-21-04.png)
 
 **Fig. 21.4.** Vibrational frequencies of groups O–IX in a D$_5$ church bell (Perrin et al., 1983). Arrows denote the three partials in group I that determine the strike note (Rossing, 1984b).
 
-<!-- page: book 581 / pdf 590 -->
-
 ![Fig. 21.5](figures/fig-21-05.png)
 
 **Fig. 21.5.** Modal shapes in a church bell predicted by finite element calculation for the inextensional modes with $m = 3$: (a) (3, 1), (b) (3, 1#), (c) (3, 2), (d) (3, 3), (e) (3, 4), (f) (3, 5), and (g) (3, 6) (Perrin et al., 1983).
-
-as the $(2,1)$ and the $(2,1^{\#})$ modes in the mode classification scheme. Note that the $(2,0)$ mode (hum) is the only normal mode in the modern church bell without a circular node.
 
 Figure 21.3 is a periodic table showing some of the modes observed in a $D_5$ church bell. The relative modal frequencies and the locations of the nodes are indicated. To the groups previously suggested has been added a group 0 with a single member, the $(2,0)$ mode. This classification into groups makes it easier to compare church-bell modes with handbell modes.
 
@@ -253,7 +249,7 @@ Group II
 
 Group III
 
-End view
+End view <!-- page: book 596 / pdf 605 --> very little in the $(7,1)$ mode; the same is true in $(m,1)$ modes when m > 7. The modes of vibration calculated in a $C_5$ handbell using finite element methods were found to be in good agreement with the modes observed by hologram interferometry (Rossing et al., 1984).
 
 ### Fig. 21.15. Periodic table of vibrational modes in a handbell. Below each drawing are the relative modal frequencies in a Malmark $\mathrm{C}_5$ handbell. At lower left, $(m,n)$ gives the number of nodal meridians $2m$ and nodal circles $n$ (Rossing and Perrin, 1987).
 
@@ -264,10 +260,6 @@ End view
 ![Fig. 21.15](figures/fig-21-15.png)
 
 **Fig. 21.15.** Periodic table of vibrational modes in a handbell. Below each drawing are the relative modal frequencies in a Malmark Cs handbell. At lower left, (m, n) gives the number of nodal meridians 2m and nodal circles n (Rossing and Perrin, 1987).
-
-<!-- page: book 596 / pdf 605 -->
-
-very little in the $(7,1)$ mode; the same is true in $(m,1)$ modes when m > 7. The modes of vibration calculated in a $C_5$ handbell using finite element methods were found to be in good agreement with the modes observed by hologram interferometry (Rossing et al., 1984).
 
 ## 21.8. Timbre and Tuning of Handbells
 

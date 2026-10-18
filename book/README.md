@@ -39,7 +39,11 @@ the stage-2 figure check):
 | 1 | Free and Forced Vibrations of Simple Systems | done | checked: 118 equations (5 fixed), 1 figure override, summary |
 | 2 | Continuous Systems in One Dimension: Strings and Bars | done | checked: 104 equations (8 fixed), 2 figure overrides, summary |
 | 3 | Two-Dimensional Systems: Membranes and Plates | done | checked: 56 equations (14 fixed, 6 print errors noted), summary |
-| 4-21 | | done | imported and assembled (MinerU); checks and summaries not started |
+| 4 | Coupled Vibrating Systems | done | checked: 64 equations (3 fixed, 3 print errors noted), 5 figure overrides, summary |
+| 5 | Nonlinear Systems | done | checked: 38 equations (2 fixed, 2 print errors noted), summary |
+| 6 | Sound Waves in Air | done | checked: 70 equations (4 fixed), summary; page-swap joins fixed in the tools |
+| 7 | Sound Radiation | done | checked: 36 equations (3 fixed, 2 print errors noted), summary |
+| 8-21 | | done | imported and assembled (MinerU); checks and summaries not started |
 
 Notes:
 - The scan has printed pages 152 and 153 in the wrong order (pdf 166 and 165). The manifest marks

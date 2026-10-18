@@ -92,14 +92,14 @@
   },
   {
     "tag": "6.14",
-    "latex": "c \\approx 332 (1 + 0.00166 \\Delta T) \\mathrm{ms}^{- 1},",
+    "latex": "c \\approx 332 (1 + 0.00166 \\Delta T) \\mathrm{m} \\, \\mathrm{s}^{- 1},",
     "book_page": 142,
     "pdf_page": 155,
     "section": "6.1. Plane Waves"
   },
   {
     "tag": "6.15",
-    "latex": "p = A e^{- j k x} e^{j o t} + B e^{j k x} e^{j o t},",
+    "latex": "p = A e^{- j k x} e^{j \\omega t} + B e^{j k x} e^{j \\omega t},",
     "book_page": 142,
     "pdf_page": 155,
     "section": "6.1. Plane Waves"
@@ -116,35 +116,35 @@
     "latex": "j k p = j \\rho \\omega \\frac{\\partial \\xi}{\\partial t},",
     "book_page": 143,
     "pdf_page": 156,
-    "section": "6.2. Spherical Waves"
+    "section": "6.1. Plane Waves"
   },
   {
     "tag": "6.18",
     "latex": "p = \\rho c u.",
     "book_page": 143,
     "pdf_page": 156,
-    "section": "6.2. Spherical Waves"
+    "section": "6.1. Plane Waves"
   },
   {
     "tag": "6.19",
     "latex": "z = \\frac{p}{u} = \\rho c.",
     "book_page": 143,
     "pdf_page": 156,
-    "section": "6.2. Spherical Waves"
+    "section": "6.1. Plane Waves"
   },
   {
     "tag": "6.20",
     "latex": "\\rho c \\approx 428(1 - 0.0017 \\Delta \\mathrm{T}) \\mathrm{kg} \\mathrm{m}^{-2} \\mathrm{s}^{-1}.",
     "book_page": 143,
     "pdf_page": 156,
-    "section": "6.2. Spherical Waves"
+    "section": "6.1. Plane Waves"
   },
   {
     "tag": "6.21",
     "latex": "\\frac{\\partial^2 p}{\\partial t^2} = c^2 \\nabla^2 p.",
     "book_page": 143,
     "pdf_page": 156,
-    "section": "6.2. Spherical Waves"
+    "section": "6.1. Plane Waves"
   },
   {
     "tag": "6.22",
@@ -211,7 +211,7 @@
   },
   {
     "tag": "6.31",
-    "latex": "L_1 = 10 \\log_{10} \\left(\\frac{I}{I_0}\\right)",
+    "latex": "L_{\\mathrm{I}} = 10 \\log_{10} \\left(\\frac{I}{I_0}\\right)",
     "book_page": 146,
     "pdf_page": 159,
     "section": "6.3. Sound Pressure Level and Intensity"
@@ -235,7 +235,7 @@
     "latex": "P = \\frac{4 \\pi r^2 p (r)^2}{\\rho c}.",
     "book_page": 147,
     "pdf_page": 160,
-    "section": "6.4. Reflection, Diffraction, and Absorption"
+    "section": "6.3. Sound Pressure Level and Intensity"
   },
   {
     "tag": "6.35",
@@ -295,17 +295,17 @@
   },
   {
     "tag": "6.43",
-    "latex": "T_{60} = \\frac{0 . 161 V}{\\sum_i \\alpha_i S_i},",
+    "latex": "T_{60} = \\frac{0.161 V}{\\sum_i \\alpha_i S_i},",
     "book_page": 150,
     "pdf_page": 163,
-    "section": "6.5. Acoustic Components at Low Frequencies"
+    "section": "6.4. Reflection, Diffraction, and Absorption"
   },
   {
     "tag": "6.44",
     "latex": "\\delta_{\\mathrm{t}} = \\left(\\frac{\\kappa}{2 \\pi \\rho C_{\\mathrm{p}}}\\right)^{1 / 2} f^{- 1 / 2} \\approx 1.9 \\times 10^{- 3} f^{- 1 / 2},",
     "book_page": 150,
     "pdf_page": 163,
-    "section": "6.5. Acoustic Components at Low Frequencies"
+    "section": "6.4. Reflection, Diffraction, and Absorption"
   },
   {
     "tag": "6.45",
@@ -316,7 +316,7 @@
   },
   {
     "tag": "6.46",
-    "latex": "\\left| Z_0 = \\frac{\\rho c}{S} \\right|.",
+    "latex": "Z_0 = \\frac{\\rho c}{S}.",
     "book_page": 151,
     "pdf_page": 164,
     "section": "6.5. Acoustic Components at Low Frequencies"
@@ -459,6 +459,6 @@
     "latex": "Z_{\\mathrm{mech}} = \\frac{p S_1^2}{U_1} = \\frac{(Z_{\\mathrm{r}} + Z_{\\mathrm{t}}) Z_{\\mathrm{c}} S_1^2}{Z_{\\mathrm{r}} + Z_{\\mathrm{t}} + Z_{\\mathrm{c}}},",
     "book_page": 155,
     "pdf_page": 168,
-    "section": "References"
+    "section": "6.5. Acoustic Components at Low Frequencies"
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "5.14": {
+    "latex": "a (t) = a (t_0) + \\int_{t_0}^t \\langle \\dot{a} \\rangle d t.",
+    "note": "spurious left bar removed (no bar in print)"
+  },
+  "5.15": {
+    "note": "as printed: the left side a(t) stands for the displacement y(t), because the right side includes the sine factor"
+  },
+  "5.24": {
+    "note": "as printed: with K -> K + beta m y^2 and Eq. (5.5), the intended form is g = f(t) - 2 alpha ydot - beta y^3 (dot on y and cube lost in print)"
+  },
+  "5.26": {
+    "latex": "g = \\dot{y} \\mathrm{a} (1 - y^2).",
+    "note": "bold a -> upright a, as printed; this a is the Van der Pol parameter (often written epsilon), not the amplitude a of Eq. (5.7)"
+  }
+}

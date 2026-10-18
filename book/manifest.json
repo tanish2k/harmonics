@@ -406,7 +406,7 @@
       "book_start": 125,
       "book_end": 136,
       "pdf_start": 140,
-      "pdf_end": 151,
+      "pdf_end": 150,
       "sections": [
         {
           "id": "5.1",
@@ -1110,7 +1110,7 @@
       "book_start": 467,
       "book_end": 494,
       "pdf_start": 478,
-      "pdf_end": 505,
+      "pdf_end": 504,
       "sections": [
         {
           "id": "17.1",
@@ -2286,8 +2286,8 @@
     },
     {
       "pdf": 151,
-      "book": 136,
-      "source": "inferred"
+      "book": 137,
+      "source": "opener"
     },
     {
       "pdf": 152,
@@ -2622,7 +2622,7 @@
     {
       "pdf": 218,
       "book": 205,
-      "source": "inferred"
+      "source": "opener"
     },
     {
       "pdf": 219,
@@ -3317,7 +3317,7 @@
     {
       "pdf": 357,
       "book": 345,
-      "source": "inferred"
+      "source": "opener"
     },
     {
       "pdf": 358,
@@ -4056,8 +4056,8 @@
     },
     {
       "pdf": 505,
-      "book": 494,
-      "source": "inferred"
+      "book": 495,
+      "source": "opener"
     },
     {
       "pdf": 506,

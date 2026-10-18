@@ -4,14 +4,14 @@
     "latex": "f_n \\approx 6 n^{1.7}, \\quad n = 1, 2, 3, \\dots",
     "book_page": 293,
     "pdf_page": 305,
-    "section": "11.3. The Harpsichord"
+    "section": "11.2. The Harp"
   },
   {
     "tag": "11.2",
     "latex": "f_n \\approx 103 n,",
     "book_page": 293,
     "pdf_page": 305,
-    "section": "11.3. The Harpsichord"
+    "section": "11.2. The Harp"
   },
   {
     "tag": "11.3",
@@ -46,20 +46,20 @@
     "latex": "P \\propto \\beta^2 F^2 G,",
     "book_page": 299,
     "pdf_page": 311,
-    "section": "11.5. Harpsichord Characteristics"
+    "section": "11.4. Harpsichord Design Considerations"
   },
   {
     "tag": "11.8",
     "latex": "\\tau_1 = \\frac{E}{P} \\propto \\frac{L}{\\mathrm{sd}^2 \\beta G}.",
     "book_page": 299,
     "pdf_page": 311,
-    "section": "11.5. Harpsichord Characteristics"
+    "section": "11.4. Harpsichord Design Considerations"
   },
   {
     "tag": "11.9",
     "latex": "\\tau^{- 1} = \\tau_1^{- 1} + \\tau_2^{- 1}.",
     "book_page": 299,
     "pdf_page": 311,
-    "section": "11.5. Harpsichord Characteristics"
+    "section": "11.4. Harpsichord Design Considerations"
   }
 ]

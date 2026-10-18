@@ -144,21 +144,21 @@
     "latex": "Z_{\\mathrm{m}} = \\frac{j \\rho \\omega \\Delta L}{S_{\\mathrm{p}}},",
     "book_page": 436,
     "pdf_page": 447,
-    "section": "16.4. The Regenerative Excitation Mechanism"
+    "section": "16.3. Jet-Resonator Interaction"
   },
   {
     "tag": "16.22",
     "latex": "U_{\\mathrm{p}} = \\frac{(\\rho V + j \\rho \\omega \\Delta L) V S_{\\mathrm{j}}}{S_{\\mathrm{p}} Z_{\\mathrm{s}}},",
     "book_page": 436,
     "pdf_page": 447,
-    "section": "16.4. The Regenerative Excitation Mechanism"
+    "section": "16.3. Jet-Resonator Interaction"
   },
   {
     "tag": "16.23",
     "latex": "Z_{\\mathrm{s}} = Z_{\\mathrm{p}} + Z_{\\mathrm{m}},",
     "book_page": 436,
     "pdf_page": 447,
-    "section": "16.4. The Regenerative Excitation Mechanism"
+    "section": "16.3. Jet-Resonator Interaction"
   },
   {
     "tag": "16.24",

@@ -39,63 +39,63 @@
     "latex": "J_m (i k_2 a) \\simeq \\text{constant} \\frac{e^{k_2 a}}{\\sqrt{k_2 a}},",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.7",
     "latex": "\\frac{J_m (k_2 a)}{k_2^2 J_m^{\\prime \\prime} (k_2 a)} \\simeq \\frac{1}{k_2^2} \\simeq \\frac{S^4}{c^2}.",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.8",
     "latex": "J_m (k_{m n}^0 a) = 0.",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.9",
     "latex": "k_1 = k_{m n}^0 + \\Delta k_{m n}",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.10",
     "latex": "J_m (k_1 a) \\simeq J_m^{\\prime} (k_{m n}^0 a) (a \\Delta k_{m n})",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.11",
     "latex": "\\frac{\\Delta k_{m n}}{k_{m n}^0} \\simeq - \\frac{S^4}{c^2 a^2} = - 8.1 \\times 10^{- 6}.",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.12",
     "latex": "\\frac{\\Delta \\omega_{m n}}{\\omega_{m n}^0} = \\frac{\\Delta \\omega_{m n}}{k_{m n}^0 c}",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.13",
     "latex": "\\begin{array}{c} \\omega_{m n} = \\sqrt{c^2 k_1^2 + k_1^4 S^4} = \\sqrt{c^2 (k_{m n}^0)^2 + (k_{m n}^0)^4 S^4} \\\\ \\qquad + \\left(\\frac{d \\omega}{d k_1}\\right)_{k_1} \\Delta k_{m n} + \\dots \\end{array}",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.14",
     "latex": "\\frac{\\Delta \\omega_{m n}}{\\omega_{m n}^0} \\simeq \\left(1 + 2 \\frac{S^4}{c^4} \\left(\\omega_{m n}^0\\right)^2\\right) \\left(- \\frac{S^4}{c^2 a^2}\\right) \\simeq 6.2 \\times 10^{- 4} - 8.1 \\times 10^{- 6}",
     "book_page": 500,
     "pdf_page": 509,
-    "section": "18.3. Piston Approximation for Air Loading"
+    "section": "18.2. Bending Stiffness"
   },
   {
     "tag": "18.15",

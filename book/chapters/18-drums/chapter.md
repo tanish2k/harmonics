@@ -345,17 +345,13 @@ Polar plots showing the sound radiation pattern from a small (40-cm-diameter) ke
 
 We have already shown that the kettle fine-tunes the modes of the musically significant partials (Section 18.5) and increases their decay times by acting as a baffle (Section 18.7). Although the fine-tuning of the modes depends upon the kettle volume, the effect of kettle shape does not appear to be very significant (Tubis and Davis, 1986; Davis, 1989).
 
-The bottom of the kettle nearly always has a small vent hole to equalize the average air pressure inside and outside. It has been suggested (Benade,
+The bottom of the kettle nearly always has a small vent hole to equalize the average air pressure inside and outside. It has been suggested (Benade, <!-- page: book 512 / pdf 521 --> 1976) that viscous friction in the air at the vent hole is the principal cause of the large damping of the (01) mode, and that the open vent hole prevents the rise in frequency that would ordinarily occur due to the added stiffness of the air enclosed by the kettle. Experimental observations by Christian et al. (1984) were in disagreement with both of these theories, however.
 
 <!-- page: book 511 / pdf 520 -->
 
 ![Fig. 18.6](figures/fig-18-06.png)
 
 **Fig. 18.6.** Sound radiation from a 40-cm-diameter kettledrum. The number of maxima is twice the number of nodal diameters (Fleischer, 1988).
-
-<!-- page: book 512 / pdf 521 -->
-
-1976) that viscous friction in the air at the vent hole is the principal cause of the large damping of the (01) mode, and that the open vent hole prevents the rise in frequency that would ordinarily occur due to the added stiffness of the air enclosed by the kettle. Experimental observations by Christian et al. (1984) were in disagreement with both of these theories, however.
 
 Closing the vent hole with a rubber stopper has little or no effect on the decay time of the (01) mode and lowers the modal frequency by a very small amount, typically 0.4%. At one tension, for example, the observed frequency of $135.4 \pm 0.1$ Hz and the decay time of $0.29 \pm 0.05$ s with the vent hole open only changed to $134.9 \pm 0.1$ Hz and $0.29 \pm 0.05$ s with the vent hole plugged. This is consistent with the observations of several experienced timpanists who could hear no consistent difference in the sound of the timpani with the vent hole closed or open.
 
@@ -456,7 +452,7 @@ The coupling between the snares and the snare head depends upon the mass and the
 
 Velocities of the snare head and snares in one snare drum are shown in Fig. 18.9. The snare velocity initially follows a sine curve whose period is greater than that of the snare head. Therefore, the snare head reverses its direction first, and the snares lose contact with the head. The smooth snare curve is disturbed when the snares, vibrating back ($v_{\mathrm{s}} < 0$), meet the head which is already moving in the opposite direction ($v_{\mathrm{h}} > 0$). Through the impact, higher modes of vibration are excited in the snares as well as the snare head.
 
-For the snares to sound at all requires a certain amplitude of the snare head. This critical amplitude increases with the snare tension. The snare tension is optimum when both the head and the snares are moving at maximum
+For the snares to sound at all requires a certain amplitude of the snare head. This critical amplitude increases with the snare tension. The snare tension is optimum when both the head and the snares are moving at maximum <!-- page: book 520 / pdf 529 --> speed in opposite directions at the moment of contact. In this case, the impact is the greatest.
 
 ![Fig. 18.9](figures/fig-18-09.png)
 
@@ -465,10 +461,6 @@ For the snares to sound at all requires a certain amplitude of the snare head. T
 <!-- page: book 519 / pdf 528 -->
 
 **Fig. 18.10.** Sound spectrum of a snare drum for three blow strengths and two values of snare tension (0.03 N and 0.06 N) (Bork, 1983).
-
-<!-- page: book 520 / pdf 529 -->
-
-speed in opposite directions at the moment of contact. In this case, the impact is the greatest.
 
 Figure 18.10 shows sound spectra for a drum with three blow strengths and two snare tensions. At low snare tension, the medium blow causes the head to exceed its critical amplitude (Fig. 18.10(b)), whereas at the higher tension the strongest blow is required (Fig. 18.10(f)). Note that the damping effect of the snares, as shown by a broadening of the fundamental head resonance peak, is greater at low snare tension (Fig. 18.10(a)).
 

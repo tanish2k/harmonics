@@ -44,15 +44,11 @@ F_{\mathrm{x}} = - T d y \frac{\partial^2 z}{\partial y^2} d x.
 $$
 <!-- note: as printed: the book has dy^2 in the denominator; the derivation needs dx^2 -->
 
-The total restoring force on element $dx dy$ is $F = F_{\mathrm{x}} + F_{\mathrm{y}}$, so the equation of
-
-<!-- page: book 66 / pdf 81 -->
+The total restoring force on element $dx dy$ is $F = F_{\mathrm{x}} + F_{\mathrm{y}}$, so the equation of <!-- page: book 66 / pdf 81 --> motion $(F = ma)$ becomes
 
 ![Fig. 3.1](figures/fig-3-01.png)
 
 **Fig. 3.1.** Forces on a rectangular membrane element.
-
-motion $(F = ma)$ becomes
 
 $$
 T d x d y \left(\frac{\partial^2 z}{\partial x^2} + \frac{\partial^2 z}{\partial y^2}\right) = \sigma d x d y \frac{\partial^2 z}{\partial t^2}
@@ -281,7 +277,7 @@ $$
 Bending waves in a plate are dispersive; that is, their velocity $v$ depends upon the frequency
 
 $$
-v (f) = \omega / k = \sqrt{\omega h c_{\mathrm{L}} / \sqrt{12}} = \sqrt{1 . 8 f h c_{\mathrm{L}}}.
+v (f) = \omega / k = \sqrt{\omega h c_{\mathrm{L}} / \sqrt{12}} = \sqrt{1.8 f h c_{\mathrm{L}}}.
 \tag{3.13}
 $$
 
@@ -342,7 +338,7 @@ Chladni (1802) observed that the addition of one nodal circle raised the frequen
 The frequencies of an elliptical plate of moderately small eccentricity with a clamped edge are given approximately by the formula (Leissa, 1969)
 
 $$
-f \approx \frac{0 . 291 c_{\mathrm{L}} h}{a^2} \sqrt{1 + \frac{2}{3} \left(\frac{a}{b}\right)^2 + \left(\frac{a}{b}\right)^4},
+f \approx \frac{0.291 c_{\mathrm{L}} h}{a^2} \sqrt{1 + \frac{2}{3} \left(\frac{a}{b}\right)^2 + \left(\frac{a}{b}\right)^4},
 \tag{3.16}
 $$
 
@@ -383,14 +379,10 @@ It is convenient to describe a mode in a rectangular plate by $(m,n)$, where $m$
 
 Calculating the modes of a rectangular plate with free edges was described by Rayleigh as a problem “of great difficulty.” However, Rayleigh’s own methods lead to approximate solutions that are close to measured values, and refinements by Ritz bring them even closer. Results of many subsequent investigations are summarized by Leissa (1969).
 
-The limiting shapes of a rectangle are the square plate and the thin bar. The
-
-<!-- page: book 76 / pdf 91 -->
-
-modes of a thin bar with free ends have frequencies [from Eq. (2.63)]
+The limiting shapes of a rectangle are the square plate and the thin bar. The <!-- page: book 76 / pdf 91 --> modes of a thin bar with free ends have frequencies [from Eq. (2.63)]
 
 $$
-f_n = \frac{0 . 113 h}{L^2} \sqrt{\frac{E}{\rho}} [ 3.0112^2, 5^2, \dots , (2 n + 1)^2 ].
+f_n = \frac{0.113 h}{L^2} \sqrt{\frac{E}{\rho}} [ 3.0112^2, 5^2, \dots , (2 n + 1)^2 ].
 \tag{3.19}
 $$
 
@@ -555,7 +547,7 @@ $$
 and
 
 $$
-f_n = \frac{0 . 113 h}{L^2} c_{\mathrm{x}}, c_{\mathrm{y}} [ (3.0112)^2, 5^2, \dots , (2 n + 1)^2 ].
+f_n = \frac{0.113 h}{L^2} c_{\mathrm{x}}, c_{\mathrm{y}} [ (3.0112)^2, 5^2, \dots , (2 n + 1)^2 ].
 \tag{3.19'}
 $$
 
@@ -717,19 +709,15 @@ where $B$ is the flexural stiffness, $\sigma$ is the mass per unit area, $h$ is 
 
 When the driving point impedance or admittance of a finite structure is plotted as a function of frequency, a series of maxima and minima are added to the curves for the corresponding infinite structure. The normalized driving-point impedance at one end of a bar with free ends is shown in Fig. 3.22. The heavily damped curve $(\delta = 1)$ approximates Eq. (3.29) for an infinite bar, while the lightly damped curve $(\delta = 0.01)$ has sharp maxima and minima.
 
-The minima in Fig. 3.22 correspond to normal modes of the bar, whereas
+The minima in Fig. 3.22 correspond to normal modes of the bar, whereas <!-- page: book 92 / pdf 107 --> the maxima occur at frequencies for which the bar vibrates with a nodal line passing through the driving point. Impedance minima (admittance maxima) correspond to resonances, while impedance maxima (admittance minima) correspond to antiresonances.
 
 ![Fig. 3.22](figures/fig-3-22.png)
 
 **Fig. 3.22.** Normalized driving-point impedance at one end of a bar with free ends. Note that the horizontal axis is proportional to $\sqrt{f}$; the normalized impedance, which includes a factor $1/f$, decreases with frequency even though the actual driving-point impedance increases as $\sqrt{f}$. Three different values of damping are shown (Snowdon, 1965).
 
-<!-- page: book 92 / pdf 107 -->
-
 ![Fig. 3.23](figures/fig-3-23.png)
 
 **Fig. 3.23.** Driving-point admittance of a rectangular plate with simply-supported edges: (a) driven at the center and (b) driven off center (after Cremer et al., 1973).
-
-the maxima occur at frequencies for which the bar vibrates with a nodal line passing through the driving point. Impedance minima (admittance maxima) correspond to resonances, while impedance maxima (admittance minima) correspond to antiresonances.
 
 The driving-point admittance at two different locations on a rectangular plate with simply supported edges is shown in Fig. 3.23. In these graphs, resonances corresponding to normal modes of the plate give rise to maxima on the curves. Note that some normal modes are excited at both driving points but some are not (when a node occurs too near the driving point).
 

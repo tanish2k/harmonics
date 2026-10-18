@@ -4,14 +4,14 @@
     "latex": "m \\frac{d^2 y}{d t^2} + R \\frac{d y}{d t} + K y = F (t),",
     "book_page": 125,
     "pdf_page": 140,
-    "section": "Nonlinear Systems"
+    "section": "Chapter 5. Nonlinear Systems"
   },
   {
     "tag": "5.2",
     "latex": "m \\frac{d^2 y}{d t^2} + R \\frac{d y}{d t} + K y = F \\left(y, \\frac{d y}{d t}, t\\right),",
     "book_page": 126,
     "pdf_page": 141,
-    "section": "5.1. A General Method of Solution"
+    "section": "Chapter 5. Nonlinear Systems"
   },
   {
     "tag": "5.3",
@@ -92,7 +92,7 @@
   },
   {
     "tag": "5.14",
-    "latex": "\\left| a (t) = a (t_0) + \\int_{t_0}^t \\langle \\dot{a} \\rangle d t. \\right.",
+    "latex": "a (t) = a (t_0) + \\int_{t_0}^t \\langle \\dot{a} \\rangle d t.",
     "book_page": 127,
     "pdf_page": 142,
     "section": "5.1. A General Method of Solution"
@@ -176,10 +176,10 @@
   },
   {
     "tag": "5.26",
-    "latex": "g = \\dot{y} \\mathbf{a} (1 - y^2).",
+    "latex": "g = \\dot{y} \\mathrm{a} (1 - y^2).",
     "book_page": 131,
     "pdf_page": 146,
-    "section": "5.4. Multimode Systems"
+    "section": "5.3. The Self-Excited Oscillator"
   },
   {
     "tag": "5.27",
@@ -249,14 +249,14 @@
     "latex": "\\ddot{y}_n + \\omega_n^2 y_n = \\sum_{\\omega} F_{\\omega} \\sin(\\omega t + \\theta_{\\omega}).",
     "book_page": 133,
     "pdf_page": 148,
-    "section": "5.5. Mode Locking in Self-Excited Systems"
+    "section": "5.4. Multimode Systems"
   },
   {
     "tag": "5.37",
     "latex": "\\ddot{y}_n + \\omega_n^2 y_n = g_n (y_n, y_m, \\dots ; \\dot{y}_n, \\dot{y}_m, \\dots),",
     "book_page": 133,
     "pdf_page": 148,
-    "section": "5.5. Mode Locking in Self-Excited Systems"
+    "section": "5.4. Multimode Systems"
   },
   {
     "tag": "5.38",

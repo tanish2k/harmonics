@@ -48,6 +48,7 @@ class Figure:
     caption: str
     box: tuple[float, float, float, float]  # points, top-left origin
     method: str  # "below" | "side" | "override"
+    rotate: int = 0  # degrees clockwise, for figures printed sideways
 
 
 def _is_prose(line: Line) -> bool:
@@ -244,7 +245,16 @@ def crop_figure(page: Page, fig: Figure) -> Image.Image | None:
     l, t, r, b = ink
     l, t = max(0, l - pad), max(0, t - pad)
     r, b = min(img.width, r + pad), min(img.height, b + pad)
-    return img.crop((l, t, r, b))
+    img = img.crop((l, t, r, b))
+    return img.rotate(-fig.rotate, expand=True) if fig.rotate else img
+
+
+def label_from_id(fig_id: str) -> str:
+    """'fig-4-19' -> '4.19'; 'fig-4-a4-01' -> 'A4.1'."""
+    parts = fig_id.split("-")[1:]
+    if len(parts) == 3 and parts[1].startswith("a"):
+        return f"A{int(parts[1][1:])}.{int(parts[2])}"
+    return f"{int(parts[0])}.{int(parts[1])}"
 
 
 def extract_chapter_figures(doc, ch: Chapter, pdf_start: int, pdf_end: int) -> list[dict]:
@@ -258,8 +268,9 @@ def extract_chapter_figures(doc, ch: Chapter, pdf_start: int, pdf_end: int) -> l
         found += find_figures(Page(doc, pdf_page - 1), ch.number)
 
     # Overrides fix a box, or add a figure the caption search missed:
-    #   {"fig-4-19": {"pdf_page": 129, "box": [x0, y0, x1, y1], "caption": "..."}}
+    #   {"fig-4-19": {"pdf_page": 129, "box": [x0, y0, x1, y1], "caption": "...", "rotate": 90}}
     #   {"fig-1-04": [x0, y0, x1, y1]}   (short form: same page, new box)
+    # "rotate" turns a figure printed sideways, in degrees clockwise.
     for fig_id, spec in overrides.items():
         spec = {"box": spec} if isinstance(spec, list) else spec
         matches = [f for f in found if f.id == fig_id]
@@ -268,10 +279,10 @@ def extract_chapter_figures(doc, ch: Chapter, pdf_start: int, pdf_end: int) -> l
                 f.box, f.method = tuple(spec["box"]), "override"
                 f.pdf_page = spec.get("pdf_page", f.pdf_page)
                 f.caption = spec.get("caption", f.caption)
+                f.rotate = spec.get("rotate", 0)
         else:
-            label = fig_id.removeprefix(f"fig-{ch.number}-").replace("-", ".").lstrip("0")
-            found.append(Figure(fig_id, f"{ch.number}.{label}" if label[0].isdigit() else label.upper(),
-                                spec["pdf_page"], spec.get("caption", ""), tuple(spec["box"]), "override"))
+            found.append(Figure(fig_id, label_from_id(fig_id), spec["pdf_page"], spec.get("caption", ""),
+                                tuple(spec["box"]), "override", spec.get("rotate", 0)))
 
     records: dict[str, dict] = {}
     for fig in sorted(found, key=lambda f: f.pdf_page):

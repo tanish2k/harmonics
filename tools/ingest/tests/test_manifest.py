@@ -51,3 +51,12 @@ def test_figure_records_point_to_files(c):
     for f in figs:
         if f["file"]:
             assert (figs_path.parent / f["file"]).exists(), f["file"]
+
+
+@pytest.mark.parametrize("c", CHAPTERS, ids=lambda c: f"ch{c.number}")
+def test_every_tag_in_chapter_md_is_indexed(c):
+    d = chapter_dir(c)
+    if not (d / "chapter.md").exists():
+        pytest.skip("stage 2 not done")
+    tags = (d / "chapter.md").read_text().count("\\tag{")
+    assert tags == len(json.loads((d / "equations.json").read_text()))

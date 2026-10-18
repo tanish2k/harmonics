@@ -3,7 +3,7 @@ chapter: 5
 title: "Nonlinear Systems"
 part: 1
 book_pages: 125-136
-pdf_pages: 140-151
+pdf_pages: 140-150
 stage: 2-transcribed
 source_sha256: b784c3251102bead11f39a30a506441eb8833bd00c4e4b3628c22d60d9833675
 generated_by: uv run harmonics-ingest assemble (edit pages/*.md, not this file)
@@ -11,8 +11,7 @@ generated_by: uv run harmonics-ingest assemble (edit pages/*.md, not this file)
 
 <!-- page: book 125 / pdf 140 -->
 
-### Nonlinear Systems
-
+# Chapter 5. Nonlinear Systems
 Many of the mechanical elements comprising a musical instrument behave approximately as linear systems. By this we mean that the acoustic output is a linear function of the mechanical input, so that the output obtained from two inputs applied simultaneously is just the sum of the outputs that would be obtained if they were applied separately. For this statement to be true for the instrument as a whole, it must also be true for all its parts, so that deflections must be proportional to applied forces, flows to applied pressures, and so on. Mathematically, this property is reflected in the requirement that the differential equations describing the behavior of the system are also linear, in the sense that the dependent variable occurs only to the first power. An example is the equation for the displacement $y$ of a simple harmonic oscillator under the action of an applied force $F(t)$:
 
 $$
@@ -125,9 +124,10 @@ where $g$ is written in terms of $y$ and $\dot{y}$ given by Eqs. (5.7) and (5.9)
 The essence of the approximation is now to neglect all terms in Eqs. (5.12) and (5.13) except those that vary slowly in comparison with $\omega_0$. The resulting trends are then denoted by $\langle \dot{a} \rangle$ and $\langle \dot{\phi} \rangle$, respectively. When Eqs. (5.12) and (5.13) are substituted back into Eq. (5.7), we find that the effective frequency at a given time $t$ is $\omega_0 + \langle \dot{\phi} \rangle$, and the amplitude is
 
 $$
-\left| a (t) = a (t_0) + \int_{t_0}^t \langle \dot{a} \rangle d t. \right.
+a (t) = a (t_0) + \int_{t_0}^t \langle \dot{a} \rangle d t.
 \tag{5.14}
 $$
+<!-- note: spurious left bar removed (no bar in print) -->
 
 Within this approximation, it is thus possible to calculate the entire behavior <!-- page: book 128 / pdf 143 --> of the system once its initial state is known. We shall use this formalism quite extensively in our later discussion.
 
@@ -141,6 +141,7 @@ $$
 a (t) \approx a (t_0) e^{- \alpha(t - t_0)} \sin(\omega_0 t + \phi_0),
 \tag{5.15}
 $$
+<!-- note: as printed: the left side a(t) stands for the displacement y(t), because the right side includes the sine factor -->
 
 which is in adequate agreement with the exact solution, provided $\alpha \ll \omega_0$.
 
@@ -212,6 +213,7 @@ $$
 g = f (t) - 2 \alpha y - \beta y^2.
 \tag{5.24}
 $$
+<!-- note: as printed: with K -> K + beta m y^2 and Eq. (5.5), the intended form is g = f(t) - 2 alpha ydot - beta y^3 (dot on y and cube lost in print) -->
 
 The resulting form of Eq. (5.3) is known as Duffing's equation. Some of its more interesting properties have been discussed by Prosperetti (1976) and by Ueda (1979). This expression [Eq. (5.24)] can be simply inserted in the $\langle\cdots\rangle$ forms of Eqs. (5.12) and (5.13), and these equations integrated to give the behavior.
 
@@ -239,9 +241,10 @@ where the form of g depends on the arrangement of the system, and the magnitude 
 The best known case is the Van der Pol (1934) oscillator, for which
 
 $$
-g = \dot{y} \mathbf{a} (1 - y^2).
+g = \dot{y} \mathrm{a} (1 - y^2).
 \tag{5.26}
 $$
+<!-- note: bold a -> upright a, as printed; this a is the Van der Pol parameter (often written epsilon), not the amplitude a of Eq. (5.7) -->
 
 Inserting this into Eq. (5.3), we see that the damping of the oscillator is negative for $y^2 < 1$ and positive for $y^2 > 1$ . Oscillations of small amplitude thus tend to grow, while oscillations of large amplitude are damped. There is a stable oscillation regime or “limit cycle” of amplitude a = 2 for which the energy losses when y > 1 just balance the energy gains when y < 1. The oscillations are fairly closely sinusoidal, provided a is not very much greater than unity but, of course, there is some admixture of higher odd harmonics.
 
@@ -384,7 +387,3 @@ Conversely, the conditions favoring nonlocking of modes and thus the production 
 - Ueda, Y. (1979). Randomly transitional phenomena in the system governed by Duffing's equation. J. Statistical Phys. 20, 181–196.
 
 - Van der Pol, B. (1934). The nonlinear theory of electric oscillations. Proc. I.R.E. 22, 1051–1086.
-
-<!-- page: book 136 / pdf 151 -->
-
-Part II Sound Waves

@@ -75,12 +75,12 @@
     "pdf_page": 115,
     "caption_ocr": "Fig. 4.6. Two-mass oscillator (compare Fig. 4.1.).",
     "box_pt": [
-      28.0,
-      443.6,
-      414.0,
-      600.9
+      36,
+      538,
+      404,
+      596
     ],
-    "method": "below",
+    "method": "override",
     "file": "fig-4-06.png"
   },
   {
@@ -252,6 +252,34 @@
     "file": "fig-4-18.png"
   },
   {
+    "id": "fig-4-19",
+    "label": "4.19",
+    "pdf_page": 128,
+    "caption_ocr": "",
+    "box_pt": [
+      64,
+      96,
+      312,
+      592
+    ],
+    "method": "override",
+    "file": "fig-4-19.png"
+  },
+  {
+    "id": "fig-4-20",
+    "label": "4.20",
+    "pdf_page": 130,
+    "caption_ocr": "",
+    "box_pt": [
+      60,
+      92,
+      302,
+      592
+    ],
+    "method": "override",
+    "file": "fig-4-20.png"
+  },
+  {
     "id": "fig-4-21",
     "label": "4.21",
     "pdf_page": 131,
@@ -278,6 +306,34 @@
     ],
     "method": "below",
     "file": "fig-4-22.png"
+  },
+  {
+    "id": "fig-4-a4-01",
+    "label": "A4.1",
+    "pdf_page": 133,
+    "caption_ocr": "",
+    "box_pt": [
+      58,
+      104,
+      343,
+      576
+    ],
+    "method": "override",
+    "file": "fig-4-a4-01.png"
+  },
+  {
+    "id": "fig-4-a4-02",
+    "label": "A4.2",
+    "pdf_page": 134,
+    "caption_ocr": "",
+    "box_pt": [
+      36,
+      61,
+      406,
+      311
+    ],
+    "method": "override",
+    "file": "fig-4-a4-02.png"
   },
   {
     "id": "fig-4-a4-03",

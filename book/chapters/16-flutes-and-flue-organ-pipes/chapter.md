@@ -559,27 +559,19 @@ The next family of instruments to which we direct our attention is that in which
 
 Recorders have a very long history, but they are conveniently divided into renaissance recorders, reflecting the construction details up to the late 17th century, and baroque recorders, incorporating the new design features introduced by the Hotteterre family and others at about that time. Renaissance recorders have a nearly cylindrical bore and a simple outside form, while instruments of the baroque style have a tapering conical bore, two or more separately jointed sections, and decorative turning near the head and foot. Many instruments, particularly of the baroque type, have survived in playable condition and, as a result of the work of Dolmetsch and others, accurate modern reproductions are now available (Hunt, 1972; Morgan, 1981). Relatively little has been published on the acoustics of the recorder (von Lüpke, 1940; Herman, 1959; Bak, 1969/70; Lyons, 1981; Wogram and Meyer, 1984; Martin, 1987).
 
-Baroque recorders are made in a wide range of sizes, as shown in Fig. 16.19. The normal consort consists of soprano (descant), alto, tenor, and bass, though above the soprano there is also a sopranino, only about 24 cm in total length, and below the bass a great bass about 130 cm long. The alto recorder is the usual solo instrument, with a compass of about two and a half octaves upward from $F_4$ . The sopranino lies an octave above this and the bass an octave below. The alternate instruments lie a fourth below (or a fifth above)
-
-<!-- page: book 450 / pdf 461 -->
+Baroque recorders are made in a wide range of sizes, as shown in Fig. 16.19. The normal consort consists of soprano (descant), alto, tenor, and bass, though above the soprano there is also a sopranino, only about 24 cm in total length, and below the bass a great bass about 130 cm long. The alto recorder is the usual solo instrument, with a compass of about two and a half octaves upward from $F_4$ . The sopranino lies an octave above this and the bass an octave below. The alternate instruments lie a fourth below (or a fifth above) <!-- page: book 450 / pdf 461 --> these pitches, the range of the descant extending down to $C_5$ . The recorders are not transposing instruments in the sense, for example, that clarinets are. Rather, the alto, sopranino, and bass have a fingering system in which the middle note (all left-hand finger holes closed) is a C, as on the bassoon, while for the descant, tenor, and great bass, this fingering is a G as on the flute or oboe. The actual finger-hole disposition is the same on all instruments however, consisting of three main finger holes for each hand, a thumb hole for the left hand, and a little finger hole for the right hand. On some instruments, the lowest two holes are doubled, while the largest instruments use simple keys to bring the finger holes within reach. A generalized fingering chart is shown in Fig. 16.20 (Hotteterre, 1707; Hunt, 1972). Note that the thumb hole serves both as a normal hole and, when half open, as an octave vent.
 
 ![Fig. 16.19](figures/fig-16-19.png)
 
 **Fig. 16.19.** Modern recorders based upon some of the best surviving Baroque instruments: (a) alto, and, to a different scale, (b) bass (Moeck).
 
-these pitches, the range of the descant extending down to $C_5$ . The recorders are not transposing instruments in the sense, for example, that clarinets are. Rather, the alto, sopranino, and bass have a fingering system in which the middle note (all left-hand finger holes closed) is a C, as on the bassoon, while for the descant, tenor, and great bass, this fingering is a G as on the flute or oboe. The actual finger-hole disposition is the same on all instruments however, consisting of three main finger holes for each hand, a thumb hole for the left hand, and a little finger hole for the right hand. On some instruments, the lowest two holes are doubled, while the largest instruments use simple keys to bring the finger holes within reach. A generalized fingering chart is shown in Fig. 16.20 (Hotteterre, 1707; Hunt, 1972). Note that the thumb hole serves both as a normal hole and, when half open, as an octave vent.
-
 Even though a tapered conical tube belongs to the Bessel horn family, which we identified in Section 15.1 as being suitable for finger-hole instruments, a tapered incomplete cone excited at its wide end certainly does not fulfill the conditions expected for a suitable bore profile, so its behavior requires further discussion.
 
-Equation (8.51) gives a general expression for the input impedance of an incomplete cone that we can apply to the present case most simply by neglecting the radiation load impedance $Z_{\mathrm{L}}$ at the open end. With this simplification, the
-
-<!-- page: book 451 / pdf 462 -->
+Equation (8.51) gives a general expression for the input impedance of an incomplete cone that we can apply to the present case most simply by neglecting the radiation load impedance $Z_{\mathrm{L}}$ at the open end. With this simplification, the <!-- page: book 451 / pdf 462 --> input impedance is, as in Eq. (8.53),
 
 ![Fig. 16.20](figures/fig-16-20.png)
 
 **Fig. 16.20.** Typical fingering chart for a Baroque recorder.
-
-input impedance is, as in Eq. (8.53),
 
 $$
 Z_{\mathrm{in}} = \frac{j \rho c}{S_1} \times \frac{\sin k L \sin k \theta_1}{\sin k (L + \theta_1)},

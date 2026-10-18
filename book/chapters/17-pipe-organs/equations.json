@@ -67,28 +67,28 @@
     "latex": "E = C a^2 L v^2,",
     "book_page": 477,
     "pdf_page": 488,
-    "section": "17.4. Characteristic Flue Pipes"
+    "section": "17.3. Flue Pipe Ranks"
   },
   {
     "tag": "17.11",
     "latex": "Q = \\frac{2 \\pi f E}{D} = (A^{\\prime \\prime} L^{- 1} a^2 f + B^{\\prime \\prime} a^{- 1} f^{- 1 / 2})^{- 1},",
     "book_page": 477,
     "pdf_page": 488,
-    "section": "17.4. Characteristic Flue Pipes"
+    "section": "17.3. Flue Pipe Ranks"
   },
   {
     "tag": "17.12",
     "latex": "Q_n = (A a^2 n f_1^2 + B a^{- 1} n^{- 1 / 2} f_1^{- 1 / 2})^{- 1}.",
     "book_page": 477,
     "pdf_page": 488,
-    "section": "17.4. Characteristic Flue Pipes"
+    "section": "17.3. Flue Pipe Ranks"
   },
   {
     "tag": "17.13",
     "latex": "Q_n = (A f_0^{2 x} f_1^{2 - 2 x} a_0^2 + B f_0^{- n} x^{- 1 / 2} f_1^{x - (1 / 2)} a_0^{- 1})^{- 1}.",
     "book_page": 477,
     "pdf_page": 488,
-    "section": "17.4. Characteristic Flue Pipes"
+    "section": "17.3. Flue Pipe Ranks"
   },
   {
     "tag": "17.14",

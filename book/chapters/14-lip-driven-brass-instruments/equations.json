@@ -25,7 +25,7 @@
     "latex": "- \\frac{d a}{d x} = \\frac{\\gamma a}{x + x_0},",
     "book_page": 369,
     "pdf_page": 380,
-    "section": "14.3. Mouthpieces"
+    "section": "14.2. Horn Profiles"
   },
   {
     "tag": "14.5",
@@ -102,14 +102,14 @@
     "latex": "\\left[ \\frac{2 J_1 (k a \\sin \\theta)}{k a \\sin \\theta} \\right]^2,",
     "book_page": 375,
     "pdf_page": 386,
-    "section": "14.5. Slides and Valves"
+    "section": "14.4. Radiation"
   },
   {
     "tag": "14.16",
-    "latex": "\\sin \\theta_0 \\approx \\frac{3 . 8}{k a}.",
+    "latex": "\\sin \\theta_0 \\approx \\frac{3.8}{k a}.",
     "book_page": 375,
     "pdf_page": 386,
-    "section": "14.5. Slides and Valves"
+    "section": "14.4. Radiation"
   },
   {
     "tag": "14.17",
@@ -179,14 +179,14 @@
     "latex": "Z_1^{- 1} p_1 = a_{11} p_1 + a_{12} p_1 p_2 + a_{13} p_1^3 + \\dots ,",
     "book_page": 380,
     "pdf_page": 391,
-    "section": "14.7. Large-Amplitude Nonlinearity"
+    "section": "14.6. Small-Amplitude Nonlinearity"
   },
   {
     "tag": "14.27",
     "latex": "p_1 \\approx \\left[ \\frac{a_{11} - Z_1^{- 1}}{- a_{13} + a_{12} a_{22} / (a_{21} - Z_2^{- 1})} \\right]^{1 / 2}",
     "book_page": 380,
     "pdf_page": 391,
-    "section": "14.7. Large-Amplitude Nonlinearity"
+    "section": "14.6. Small-Amplitude Nonlinearity"
   },
   {
     "tag": "14.28",
@@ -228,28 +228,28 @@
     "latex": "\\gamma x \\approx a_0 + a \\sin \\omega t.",
     "book_page": 383,
     "pdf_page": 394,
-    "section": "14.8. Input Impedance Curves"
+    "section": "14.7. Large-Amplitude Nonlinearity"
   },
   {
     "tag": "14.34",
     "latex": "U \\approx a_0 p_0^{1 / 2} + a p_0^{1 / 2} \\sin \\omega t,",
     "book_page": 383,
     "pdf_page": 394,
-    "section": "14.8. Input Impedance Curves"
+    "section": "14.7. Large-Amplitude Nonlinearity"
   },
   {
     "tag": "14.35",
     "latex": "U \\approx \\frac{p_0}{R} - \\frac{p_0^2 / R^3}{(a_0 + a \\sin \\omega t)^2}.",
     "book_page": 383,
     "pdf_page": 394,
-    "section": "14.8. Input Impedance Curves"
+    "section": "14.7. Large-Amplitude Nonlinearity"
   },
   {
     "tag": "14.36",
     "latex": "\\frac{p_0^2}{a_0^2 R^3} \\ll \\frac{p_0}{R},",
     "book_page": 383,
     "pdf_page": 394,
-    "section": "14.8. Input Impedance Curves"
+    "section": "14.7. Large-Amplitude Nonlinearity"
   },
   {
     "tag": "14.37",
@@ -270,6 +270,6 @@
     "latex": "\\omega_n + \\dot{\\phi}_n = m_n (\\omega_{\\mathrm{r}} + \\delta),",
     "book_page": 387,
     "pdf_page": 398,
-    "section": "14.10. Acoustic Spectra"
+    "section": "14.9. Transients"
   }
 ]

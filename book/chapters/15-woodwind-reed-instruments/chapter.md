@@ -21,11 +21,7 @@ Like nearly all musical instruments, woodwinds have evolved slowly over the cent
 
 The brass-type instruments discussed in Chapter 14 have a variety of horn profiles, and each instrument maintains its musical integrity by virtue of the fact that nearly the whole length of the horn, and in particular the flaring bell mouth, is actively involved as a resonator for every note. In the case of an instrument with finger holes, the situation is quite different because the lower part of the horn resonator is partly decoupled by open holes between it and the mouthpiece. Musical coherence in the tone quality therefore requires that the acoustic properties of the horn resonator should scale simply as its length is reduced, and this requirement becomes even stronger if the resonator is to be reused in its second mode to produce an upper register.
 
-The only bore profile to fulfill this requirement approximately is the simple
-
-<!-- page: book 395 / pdf 406 -->
-
-power law
+The only bore profile to fulfill this requirement approximately is the simple <!-- page: book 395 / pdf 406 --> power law
 
 $$
 S (x) = a x^{\varepsilon}, \quad 0 \leq x \leq L,
@@ -168,15 +164,11 @@ In this section, we discuss briefly some of the basic principles of fingering sy
 
 The basic disposition of finger holes in all wind instruments involves three fingers of each hand, omitting the little fingers, the left hand being that closest to the mouthpiece. These six holes provide between them enough flexibility to produce a diatonic major scale of good tuning, as shown in Fig. 15.2. The actual disposition of the semitones varies from one instrument type to another so that the fingerings shown here as F# and C# could perhaps be F# and C#. At the end of the chart are shown two forked fingerings that could give F# and C# if the normal fingerings gave sharps for these notes. Other semitones can be interpolated in a similar way.
 
-More sophisticated schemes then added a hole, or a pair of closely spaced holes, near the foot of the instrument for the right-hand little finger, thus extending the compass downward by two semitones. The left-hand thumb, not generally used to hold the instrument, was also given a hole, and some of the
-
-Fig. 15.2. Typical fingering chart for a wind instrument with six finger holes. Many variants exist, particularly for the semitone steps on F and C. <!-- page: book 400 / pdf 411 --> primary holes were sometimes made double to aid with the semitones. Such a scheme could easily fill out the 12 semitones of a chromatic octave scale.
-
-<table><tr><td rowspan="3">LH</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>○</td><td>●</td><td>○</td></tr><tr><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td>●</td><td>●</td></tr><tr><td>●</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>●</td><td>○</td></tr><tr><td rowspan="4">RH</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>●</td><td>○</td></tr><tr><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr><tr><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>●</td><td>○</td></tr><tr><td>D</td><td>E</td><td>F(#)</td><td>G</td><td>A</td><td>B</td><td>C(#)</td><td>F(#)</td><td>C(#)</td></tr></table>
+More sophisticated schemes then added a hole, or a pair of closely spaced holes, near the foot of the instrument for the right-hand little finger, thus extending the compass downward by two semitones. The left-hand thumb, not generally used to hold the instrument, was also given a hole, and some of the <!-- page: book 400 / pdf 411 --> primary holes were sometimes made double to aid with the semitones. Such a scheme could easily fill out the 12 semitones of a chromatic octave scale.
 
 ![Fig. 15.2](figures/fig-15-02.png)
 
-**Fig. 15.2.** Typical fingering chart for a wind instrument with six finger holes. Many variants exist, particularly for the semi tone steps on F and C.
+**Fig. 15.2.** Typical fingering chart for a wind instrument with six finger holes. Many variants exist, particularly for the semitone steps on F and C.
 
 In the case of instruments with conical bores overblowing an octave to the second mode, essentially the same fingerings can be used to produce the notes of the upper octave if a means can be found to produce the second rather than the first mode. For capped-reed instruments, such as bagpipe chanters, this is not attempted and a single octave must suffice.
 
@@ -328,13 +320,9 @@ B_{\mathrm{r}} (\omega) + B_{\mathrm{s}} (\omega) + B_{\mathrm{p}} (\omega) = 0,
 \tag{15.25}
 $$
 
-which serves to determine the allowable oscillation frequencies, and an in-
+which serves to determine the allowable oscillation frequencies, and an in- <!-- page: book 409 / pdf 420 --> equality relating the real parts $G$,
 
 **Fig. 15.8.** Admittance network for an instrument pipe $Y_{\mathrm{p}}$, the flow through the reed generator $Y_{\mathrm{r}}$, and the motion of the reed $Y_{\mathrm{s}}$.
-
-<!-- page: book 409 / pdf 420 -->
-
-equality relating the real parts $G$,
 
 $$
 - G_{\mathrm{r}} (\omega) - G_{\mathrm{s}} (\omega) \geq G_{\mathrm{p}} (\omega),
@@ -356,11 +344,7 @@ so that $B_{\mathrm{p}}(\omega)$ goes from negative to positive as $\omega$ incr
 
 Indeed, we can go a little further and note that, again in this linear approximation, from Fig. 13.5(a) the value of $B_{\mathrm{r}}$ increases when the blowing pressure $p_0$ is increased and also, as it happens, when the lips are relaxed so that the unblown opening of the reed is increased. Both these adjustments, though mainly the second, are made in loud playing, so that there is a tendency for the instrument to play flat unless other effects intervene or other adjustments are made.
 
-When we come to consider nonlinear effects and harmonic generation in more detail, we see that the situation is complicated by the fact that the reed can act as a generator over a wide frequency range, which may include several impedance maxima of the instrument tube for which Eqs. (15.25) and (15.26) can be satisfied. In the linear approximation, this would simply lead to independent oscillation at an appropriate amplitude at each of the frequencies involved and a consequent nonharmonic or multiphonic sound (Backus,
-
-<!-- page: book 410 / pdf 421 -->
-
-1978). Such sounds can indeed be produced on most woodwinds by employing an unconventional fingering so that the instrument impedance maxima are very far from being harmonically related (Bartolozzi, 1981). Even in this nearly linear multiphonic domain, the nonlinearity of the reed flow produces very significant audible effects. Thus, if two modes with frequencies $\omega_1$ and $\omega_2$ respectively are independently excited, the reed nonlinearity will generate components with frequencies $n\omega_1 \pm m\omega_2$ , where n and m are small integers. Low-frequency beats and combination tones, which may be quite strong, are produced and the sound has a chordal character. These playing techniques are used to advantage by some contemporary composers.
+When we come to consider nonlinear effects and harmonic generation in more detail, we see that the situation is complicated by the fact that the reed can act as a generator over a wide frequency range, which may include several impedance maxima of the instrument tube for which Eqs. (15.25) and (15.26) can be satisfied. In the linear approximation, this would simply lead to independent oscillation at an appropriate amplitude at each of the frequencies involved and a consequent nonharmonic or multiphonic sound (Backus, <!-- page: book 410 / pdf 421 --> 1978). Such sounds can indeed be produced on most woodwinds by employing an unconventional fingering so that the instrument impedance maxima are very far from being harmonically related (Bartolozzi, 1981). Even in this nearly linear multiphonic domain, the nonlinearity of the reed flow produces very significant audible effects. Thus, if two modes with frequencies $\omega_1$ and $\omega_2$ respectively are independently excited, the reed nonlinearity will generate components with frequencies $n\omega_1 \pm m\omega_2$ , where n and m are small integers. Low-frequency beats and combination tones, which may be quite strong, are produced and the sound has a chordal character. These playing techniques are used to advantage by some contemporary composers.
 
 In normal playing, however, such effects are unwanted and the desired sound has only harmonic components. Fortunately, it is a feature of the sort of nonlinearity exhibited by musical generators that the oscillations of different pipe modes become rigidly locked together into a precisely harmonic frequency relationship within a few cycles of the fundamental, provided the resonances are not too far from integral frequency relationships (Fletcher, 1978). This mode-locking phenomenon was explored briefly in Chapter 5. Mode locking is enhanced by increased nonlinearity, and the final mode-locked frequency is a compromise between those of the implied fundamentals of the various resonances, the weightings depending on the prominence of each component in the final sound.
 
@@ -436,7 +420,7 @@ The clarinet family has a number of members, extending to low-pitched bass clari
 
 **Fig. 15.9.** A modern oboe, bassoon, and clarinet.
 
-The clarinet reed, as shown in Figs. 13.3(a) and 15.11, is a flat rectangular piece of cane, thinned toward the tip on the outside. In use, it is clamped against a mouthpiece, generally of plastic, which has a gently curving flattened
+The clarinet reed, as shown in Figs. 13.3(a) and 15.11, is a flat rectangular piece of cane, thinned toward the tip on the outside. In use, it is clamped against a mouthpiece, generally of plastic, which has a gently curving flattened <!-- page: book 417 / pdf 428 --> side, the lay, in which is a more or less rectangular window extending nearly to the tip of the reed. The curve of the lay on the mouthpiece is vital since it allows the pressure of the player's lip to shorten the freely vibrating part of the reed, thus both raising its natural resonance frequency and decreasing the size of the tip opening. For satisfactory playing, the stiffness of the reed must be carefully matched to the curve of the lay.
 
 <!-- page: book 416 / pdf 427 -->
 
@@ -447,10 +431,6 @@ The clarinet reed, as shown in Figs. 13.3(a) and 15.11, is a flat rectangular pi
 ![Fig. 15.11](figures/fig-15-11.png)
 
 **Fig. 15.11.** Reeds for (a) an oboe, (b) a bassoon, and (c) a clarinet, with (d) a clarinet mouthpiece.
-
-<!-- page: book 417 / pdf 428 -->
-
-side, the lay, in which is a more or less rectangular window extending nearly to the tip of the reed. The curve of the lay on the mouthpiece is vital since it allows the pressure of the player's lip to shorten the freely vibrating part of the reed, thus both raising its natural resonance frequency and decreasing the size of the tip opening. For satisfactory playing, the stiffness of the reed must be carefully matched to the curve of the lay.
 
 The tone of the clarinet, like all reed woodwinds, is rich in harmonics and is characterized in the low (chalumeau) register by an almost complete absence of the second harmonic, as indeed we would expect from the absence of this resonance peak in the input impedance curve of Fig. 15.6(a). The radiated pressure waveform for a typical low note is shown in Fig. 15.12. The second and fourth harmonics are very weak, but all harmonics from the fifth to the sixteenth appear, with the seventeenth and nineteenth missing presumably because of coincidence with impedance minima rather than maxima. The same general pattern occurs for all notes in this register.
 

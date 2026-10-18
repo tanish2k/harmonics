@@ -109,28 +109,28 @@
     "latex": "x = \\operatorname{Re} (\\tilde{x}) = A \\cos(\\omega t + \\phi).",
     "book_page": 8,
     "pdf_page": 23,
-    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+    "section": "1.3.1. Two Harmonic Motions Having the Same Frequency"
   },
   {
     "tag": "1.17",
     "latex": "A = \\sqrt{(\\sum A_n \\cos \\phi_n)^2 + (\\sum A_n \\sin \\phi_n)^2},",
     "book_page": 8,
     "pdf_page": 23,
-    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+    "section": "1.3.2. More Than Two Harmonic Motions Having the Same Frequency"
   },
   {
     "tag": "1.18",
     "latex": "\\tan \\phi = \\frac{\\sum A_n \\sin \\phi_n}{\\sum A_n \\cos \\phi_n}",
     "book_page": 8,
     "pdf_page": 23,
-    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+    "section": "1.3.2. More Than Two Harmonic Motions Having the Same Frequency"
   },
   {
     "tag": "1.19",
     "latex": "x = A \\cos(\\omega t + \\phi) = \\sum A_n \\cos(\\omega t + \\phi_n.)",
     "book_page": 8,
     "pdf_page": 23,
-    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+    "section": "1.3.2. More Than Two Harmonic Motions Having the Same Frequency"
   },
   {
     "tag": "1.20",
@@ -193,28 +193,28 @@
     "latex": "E_{\\mathrm{p}} = - \\int_0^x F d x = \\int_0^x K x d x = \\frac{1}{2} K x^2.",
     "book_page": 10,
     "pdf_page": 25,
-    "section": "1.5. Damped Oscillations"
+    "section": "1.4. Energy"
   },
   {
     "tag": "1.29",
     "latex": "E_{\\mathrm{p}} = \\frac{1}{2} K A^2 \\cos^2 (\\omega_0 t + \\phi).",
     "book_page": 10,
     "pdf_page": 25,
-    "section": "1.5. Damped Oscillations"
+    "section": "1.4. Energy"
   },
   {
     "tag": "1.30",
     "latex": "E_{\\mathrm{k}} = \\frac{1}{2} m \\omega_0^2 A^2 \\sin^2 (\\omega_0 t + \\phi) = \\frac{1}{2} K A^2 \\sin^2 (\\omega_0 t + \\phi).",
     "book_page": 10,
     "pdf_page": 25,
-    "section": "1.5. Damped Oscillations"
+    "section": "1.4. Energy"
   },
   {
     "tag": "1.31",
     "latex": "E = E_{\\mathrm{p}} + E_{\\mathrm{k}} = \\frac{1}{2} K A^2 = \\frac{1}{2} m \\omega_0^2 A^2 = \\frac{1}{2} m U^2,",
     "book_page": 10,
     "pdf_page": 25,
-    "section": "1.5. Damped Oscillations"
+    "section": "1.4. Energy"
   },
   {
     "tag": "1.32",
@@ -277,63 +277,63 @@
     "latex": "x_c = x_0 (1 + \\alpha t) e^{- \\alpha t}.",
     "book_page": 12,
     "pdf_page": 27,
-    "section": "1.6.1. A Spring of Air"
+    "section": "1.5. Damped Oscillations"
   },
   {
     "tag": "1.41",
     "latex": "\\begin{array}{r} d / d t (E_{\\mathrm{p}} + E_{\\mathrm{K}}) = d / d t [ \\frac{1}{2} K x^2 + \\frac{1}{2} m \\dot{x}^2 ] = K x \\dot{x} + m \\dot{x} \\ddot{x} \\\\ = \\dot{x} (K x + m \\ddot{x}) = \\dot{x} (- R \\dot{x}) = - 2 \\alpha m \\dot{x}^2, \\end{array}",
     "book_page": 12,
     "pdf_page": 27,
-    "section": "1.6.1. A Spring of Air"
+    "section": "1.5. Damped Oscillations"
   },
   {
     "tag": "1.42",
     "latex": "Q = \\frac{K x_0}{R \\omega_0 x_0} = \\frac{K}{R \\omega_0} = \\frac{\\omega_0}{2 \\alpha}.",
     "book_page": 12,
     "pdf_page": 27,
-    "section": "1.6.1. A Spring of Air"
+    "section": "1.5. Damped Oscillations"
   },
   {
     "tag": "1.43",
     "latex": "f_0 = \\frac{1}{2 \\pi} \\sqrt{\\frac{\\gamma p_{\\mathrm{a}} S}{m L}},",
     "book_page": 13,
     "pdf_page": 28,
-    "section": "1.6.3. Simple Pendulum"
+    "section": "1.6.1. A Spring of Air"
   },
   {
     "tag": "1.44",
     "latex": "K = \\rho S^2 c^2 / V,",
     "book_page": 13,
     "pdf_page": 28,
-    "section": "1.6.3. Simple Pendulum"
+    "section": "1.6.2. Helmholtz Resonator"
   },
   {
     "tag": "1.45",
     "latex": "f_0 = \\frac{1}{2 \\pi} \\sqrt{\\frac{K}{m}} = \\frac{c}{2 \\pi} \\sqrt{\\frac{S}{V L}}.",
     "book_page": 13,
     "pdf_page": 28,
-    "section": "1.6.3. Simple Pendulum"
+    "section": "1.6.2. Helmholtz Resonator"
   },
   {
     "tag": "1.46",
     "latex": "m = \\rho S L = \\rho(\\pi a^2) \\left(\\frac{16 a}{3 \\pi}\\right) = 5.33 \\rho a^3.",
     "book_page": 13,
     "pdf_page": 28,
-    "section": "1.6.3. Simple Pendulum"
+    "section": "1.6.2. Helmholtz Resonator"
   },
   {
     "tag": "1.47",
-    "latex": "f_0 = \\frac{c}{2 \\pi} \\sqrt{\\frac{1 . 85 a}{V}}.",
+    "latex": "f_0 = \\frac{c}{2 \\pi} \\sqrt{\\frac{1.85 a}{V}}.",
     "book_page": 13,
     "pdf_page": 28,
-    "section": "1.6.3. Simple Pendulum"
+    "section": "1.6.2. Helmholtz Resonator"
   },
   {
     "tag": "1.48",
     "latex": "f_0 = \\frac{1}{2 \\pi} \\sqrt{\\frac{g}{l}},",
     "book_page": 14,
     "pdf_page": 29,
-    "section": "1.6.4. Electrical RLC Circuit"
+    "section": "1.6.3. Simple Pendulum"
   },
   {
     "tag": "1.49",
@@ -361,35 +361,35 @@
     "latex": "F_x = K (a - x - a_0) - K (a + x - a_0) = - 2 K x.",
     "book_page": 16,
     "pdf_page": 31,
-    "section": "1.7. Forced Oscillations"
+    "section": "1.6.6. Longitudinal and Transverse Oscillations of a Mass-Spring System"
   },
   {
     "tag": "1.53",
     "latex": "f_l = \\frac{1}{2 \\pi} \\sqrt{\\frac{2 K}{m}}.",
     "book_page": 16,
     "pdf_page": 31,
-    "section": "1.7. Forced Oscillations"
+    "section": "1.6.6. Longitudinal and Transverse Oscillations of a Mass-Spring System"
   },
   {
     "tag": "1.54",
     "latex": "\\begin{array}{l} F_y = - 2 K (\\sqrt{a^2 + y^2} - a_0) \\sin \\theta = - 2 K (\\sqrt{a^2 + y^2} - a_0) \\frac{y}{\\sqrt{a^2 + y^2}} \\\\ = - 2 K y \\left(1 - \\frac{a_0}{\\sqrt{a^2 + y^2}}\\right). \\end{array}",
     "book_page": 16,
     "pdf_page": 31,
-    "section": "1.7. Forced Oscillations"
+    "section": "1.6.6. Longitudinal and Transverse Oscillations of a Mass-Spring System"
   },
   {
     "tag": "1.55",
     "latex": "\\begin{array}{c} F_y = - 2 K y \\left[ 1 - \\frac{a_0}{a} \\left(1 + \\frac{y^2}{a^2}\\right)^{- 1 / 2} \\right] \\\\ \\cong - 2 K y \\left(1 - \\frac{a_0}{a}\\right) - \\frac{K a_0}{a^3} y^3. \\end{array}",
     "book_page": 16,
     "pdf_page": 31,
-    "section": "1.7. Forced Oscillations"
+    "section": "1.6.6. Longitudinal and Transverse Oscillations of a Mass-Spring System"
   },
   {
     "tag": "1.56",
     "latex": "f_{\\mathrm{t}} \\cong \\frac{1}{2 \\pi} \\sqrt{\\frac{2 K}{m}}.",
     "book_page": 16,
     "pdf_page": 31,
-    "section": "1.7. Forced Oscillations"
+    "section": "1.6.6. Longitudinal and Transverse Oscillations of a Mass-Spring System"
   },
   {
     "tag": "1.57",
@@ -487,7 +487,7 @@
     "latex": "f_2 = \\frac{1}{2 \\pi} \\sqrt{\\frac{2 K_{\\mathrm{A}} (1 - a_0 / a) + 2 K_{\\mathrm{B}}}{m}}.",
     "book_page": 23,
     "pdf_page": 38,
-    "section": "1.10. Graphical Representations of Vibrations: Lissajous Figures"
+    "section": "1.9. Two-Dimensional Harmonic Oscillator"
   },
   {
     "tag": "1.71",
@@ -522,7 +522,7 @@
     "latex": "\\omega = \\sqrt{3} \\omega_0: \\quad(3 \\omega_0^2 - 2 \\omega_0^2) A_1 + \\omega_0^2 A_2 = 0 \\quad \\text{from which} \\quad A_1 = - A_2.",
     "book_page": 26,
     "pdf_page": 41,
-    "section": "1.12. Nonlinear Vibrations of a Simple System"
+    "section": "1.11. Normal Modes of Two-Mass Systems"
   },
   {
     "tag": "1.76",
@@ -620,7 +620,7 @@
     "latex": "j (\\tilde{D} - \\tilde{D}^{*}) = - 2 \\operatorname{Im} (\\tilde{D}) = - A \\sin \\phi .",
     "book_page": 30,
     "pdf_page": 45,
-    "section": "Appendix A.2. Equivalent Electrical Circuit for a Simple Oscillator"
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
   },
   {
     "tag": "A1.7a",

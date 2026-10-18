@@ -23,7 +23,7 @@ The normal modes of a three-mass oscillator are shown in Fig. 2.1. The masses ar
 
 Increasing the number of masses and springs in our linear array increases the number of normal modes. Each new mass adds one longitudinal mode and (provided the masses move in a plane) one transverse mode. The modes of transverse vibration for mass/spring systems with $N = 1$ to 24 masses are shown in Fig. 2.2; note that as the number of masses increases, the system takes on a wavelike appearance. A similar diagram could be drawn for the longitudinal modes.
 
-As the number of masses in our linear system increases, we take less and less notice of the individual elements, and our system begins to resemble a vibrating string with mass distributed uniformly along its length. Presumably, we could describe the vibrations of a vibrating string by writing N equations
+As the number of masses in our linear system increases, we take less and less notice of the individual elements, and our system begins to resemble a vibrating string with mass distributed uniformly along its length. Presumably, we could describe the vibrations of a vibrating string by writing N equations <!-- page: book 35 / pdf 50 --> of motion for $N$ equally spaced masses and letting $N$ go to infinity, but it is much simpler to consider the shape of the string as a whole.
 
 <!-- page: book 34 / pdf 49 -->
 
@@ -34,10 +34,6 @@ As the number of masses in our linear system increases, we take less and less no
 ![Fig. 2.2](figures/fig-2-02.png)
 
 **Fig. 2.2.** Modes of transverse vibration for mass/spring systems with different numbers of masses. A system with $N$ masses has $N$ modes.
-
-<!-- page: book 35 / pdf 50 -->
-
-of motion for $N$ equally spaced masses and letting $N$ go to infinity, but it is much simpler to consider the shape of the string as a whole.
 
 ## 2.2. Transverse Wave Equation for a String
 
@@ -152,11 +148,7 @@ Of course, many other end conditions are possible. For example, the string may b
 
 ## 2.5. Simple Harmonic Solutions to the Wave Equation
 
-In order to see how simple harmonic motions are propagated along a string, we let the functions $f_1$ and $f_2$ in the general solution [Eq. (2.5)] each consist
-
-<!-- page: book 38 / pdf 53 -->
-
-of a sine term and a cosine term
+In order to see how simple harmonic motions are propagated along a string, we let the functions $f_1$ and $f_2$ in the general solution [Eq. (2.5)] each consist <!-- page: book 38 / pdf 53 --> of a sine term and a cosine term
 
 $$
 \begin{array}{r l} y (x, t) & = A \sin \frac{\omega}{c} (c t - x) + B \cos \frac{\omega}{c} (c t - x) + C \sin \frac{\omega}{c} (c t + x) \\ & \quad + D \cos \frac{\omega}{c} (c t + x) = A \sin(\omega t - k x) + B \cos(\omega t - k x) \\ & \quad + C \sin(\omega t + k x) + D \cos(\omega t + k x), \end{array}
@@ -754,11 +746,7 @@ $$
 F = \frac{\partial M}{\partial x} = - E S K^2 \frac{\partial^3 y}{\partial x^3}.
 $$
 
-But the shearing force $F$ is not constant, either; the net force $dF = (\partial F / \partial x)dx$ produces an acceleration perpendicular to the axis of the bar. The equation
-
-<!-- page: book 56 / pdf 71 -->
-
-of motion is
+But the shearing force $F$ is not constant, either; the net force $dF = (\partial F / \partial x)dx$ produces an acceleration perpendicular to the axis of the bar. The equation <!-- page: book 56 / pdf 71 --> of motion is
 
 $$
 \begin{array}{c} \left(\frac{\partial F}{\partial x}\right) d x = (\rho S d x) \frac{\partial^2 y}{\partial t^2} \\ - E S K^2 \frac{\partial^4 y}{\partial x^4} = \rho S \frac{\partial^2 y}{\partial t^2} \\ \frac{\partial^2 y}{\partial t^2} = - \frac{E K^2}{\rho} \frac{\partial^4 y}{\partial x^4}. \end{array}

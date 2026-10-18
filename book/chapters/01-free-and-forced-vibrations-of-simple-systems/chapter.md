@@ -470,15 +470,11 @@ Besides the mass–spring system already described, the following are familiar e
 
 ### 1.6.1. A Spring of Air
 
-A piston of mass $m$, free to move in a cylinder of area-$S$ and length-$L$ [see Fig. 1.7(a)], vibrates in much the same manner as a mass attached to a spring. The spring constant of the confined air turns out to be $K = \gamma p_{\mathrm{a}}S / L$, so the
+A piston of mass $m$, free to move in a cylinder of area-$S$ and length-$L$ [see Fig. 1.7(a)], vibrates in much the same manner as a mass attached to a spring. The spring constant of the confined air turns out to be $K = \gamma p_{\mathrm{a}}S / L$, so the <!-- page: book 13 / pdf 28 --> natural frequency is
 
 ![Fig. 1.7](figures/fig-1-07.png)
 
 **Fig. 1.7.** Simple vibrating systems: (a) piston in a cylinder; (b) Helmholtz resonator with neck of length $L$; (c) Helmholtz resonator without a neck; and (d) simple pendulum.
-
-<!-- page: book 13 / pdf 28 -->
-
-natural frequency is
 
 $$
 f_0 = \frac{1}{2 \pi} \sqrt{\frac{\gamma p_{\mathrm{a}} S}{m L}},
@@ -523,7 +519,7 @@ $$
 The natural frequency of a neckless Helmholtz resonator with a large face is thus expressed as
 
 $$
-f_0 = \frac{c}{2 \pi} \sqrt{\frac{1 . 85 a}{V}}.
+f_0 = \frac{c}{2 \pi} \sqrt{\frac{1.85 a}{V}}.
 \tag{1.47}
 $$
 
@@ -531,11 +527,7 @@ If the face of the resonator surrounding the hole is not large, the natural freq
 
 ### 1.6.3. Simple Pendulum
 
-A simple pendulum, consisting of a mass $m$ attached to a string of length $l$ [Fig. 1.7(d)], oscillates in simple harmonic motion provided that $x \ll l$. Assuming that the mass of the string is much less than $m$, the natural frequency
-
-<!-- page: book 14 / pdf 29 -->
-
-is given by
+A simple pendulum, consisting of a mass $m$ attached to a string of length $l$ [Fig. 1.7(d)], oscillates in simple harmonic motion provided that $x \ll l$. Assuming that the mass of the string is much less than $m$, the natural frequency <!-- page: book 14 / pdf 29 --> is given by
 
 $$
 f_0 = \frac{1}{2 \pi} \sqrt{\frac{g}{l}},
@@ -717,15 +709,11 @@ In other words, $Q$ becomes a sort of amplification factor, which is the ratio o
 
 At high frequency $(\omega \gg \omega_0)$, the displacement falls toward zero. The frequency response of a simple oscillator for different values of $\alpha$ (or $Q$) is shown in Fig. 1.12(a). The magnitude of $x$ is less than $x_{\mathrm{s}}$ for frequencies above $\omega_0\sqrt{2 - \delta^2}$ (where $\delta = 1 / Q = 2\alpha /\omega_0$), which, for small values of $\alpha$, is about $\sqrt{2}\omega_0$. If $\alpha >\omega_0 / \sqrt{2}$, $x < x_{\mathrm{s}}$ at all frequencies.
 
-The phase angle between the displacement and the driving force is the phase
+The phase angle between the displacement and the driving force is the phase <!-- page: book 19 / pdf 34 --> angle of the denominator in Eq. (1.60):
 
 ![Fig. 1.12](figures/fig-1-12.png)
 
 **Fig. 1.12.** Frequency dependence of the magnitude $x$ and phase $(\phi_x - \phi_F)$ of the displacement of a linear harmonic oscillator.
-
-<!-- page: book 19 / pdf 34 -->
-
-angle of the denominator in Eq. (1.60):
 
 $$
 \phi_x - \phi_F = \tan^{- 1} \frac{2 \alpha \omega}{\omega^2 - \omega_0^2}.

@@ -77,6 +77,7 @@ Input: `book/.cache/mineru/chNN/equations.check.json`. Each entry has `key` (the
    { "fig-4-19": { "pdf_page": 129, "box": [36, 80, 404, 300], "caption": "Fig. 4.19. ..." } }
    ```
 
+   Add `"rotate": 90` for a figure printed sideways (degrees clockwise).
    `box` is `[x0, y0, x1, y1]` in PDF points from the top-left corner. The page is
    439.37 x 666.14 pt; a 170-dpi page-image pixel is 0.4235 pt. Make the box a little larger
    than the art; the cropper trims white space. `caption` may be the OCR caption.
@@ -141,7 +142,11 @@ Things that are unclear or that need checks.
 - Figures: `![Fig. N.M](figures/fig-N-MM.png)`, a blank line, then `**Fig. N.M.** caption`.
 - Tables: `**Table N.M.** caption`, then the table (HTML from MinerU).
 - References: one per line, starting with `- `.
-- A page that starts inside a paragraph from the previous page starts with `<!-- continues -->`.
+- A page that starts inside a paragraph from the previous page starts with `<!-- continues -->`
+  (MinerU's flag). `assemble` joins such a page to the last paragraph line of the previous page.
+  It also joins when the previous page stops without closing punctuation and the page starts in
+  lower case. It never joins across a display equation, and it ignores MinerU's flag where the
+  scan has pages out of order.
 
 ## Done checklist
 

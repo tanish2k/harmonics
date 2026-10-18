@@ -3,7 +3,7 @@ chapter: 17
 title: "Pipe Organs"
 part: 4
 book_pages: 467-494
-pdf_pages: 478-505
+pdf_pages: 478-504
 stage: 2-transcribed
 source_sha256: b784c3251102bead11f39a30a506441eb8833bd00c4e4b3628c22d60d9833675
 generated_by: uv run harmonics-ingest assemble (edit pages/*.md, not this file)
@@ -27,19 +27,15 @@ In this chapter, we will be concerned almost exclusively with the acoustical asp
 
 The pipe organ is essentially a mechanized wind instrument of the panpipe type, in the same way that a harpsichord is a mechanized zither and the piano a mechanized dulcimer. Each pipe is a simple sound generator optimized to produce just one note with a particular loudness and timbre, and the organ mechanism directs air to particular combinations of pipes to produce the desired sound. A set of pipes of uniform tone quality with one pipe for each note over the compass of the organ keyboard is called a rank. A small, portable (portative) organ may have only a single rank, a somewhat larger positive organ designed for chamber music may have three or four ranks, while a large modern concert organ may have as many as 10,000 pipes in more than 200 ranks.
 
-The essence of the mechanical arrangement is shown in Fig. 17.1. The pipes are set out logically, and generally to a large extent physically, in a matrix. The rows of the matrix are the individual ranks, while the columns are the notes of the keyboard. Figure 17.2 shows how this sometimes looks in practice. To give a symmetrical appearance, columns 1, 3, 5, … of the matrix (C, D, E …) are set out in order on the left, as viewed from the front of the organ, and columns 2, 4, 6 … (C#, D#, F …) in a mirror-symmetric arrangement on the right. Some modern builders, however, prefer the asymmetric soaring appearance of a rank set out in the order 1, 2, 3, 4 …. There is often a further physical
+The essence of the mechanical arrangement is shown in Fig. 17.1. The pipes are set out logically, and generally to a large extent physically, in a matrix. The rows of the matrix are the individual ranks, while the columns are the notes of the keyboard. Figure 17.2 shows how this sometimes looks in practice. To give a symmetrical appearance, columns 1, 3, 5, … of the matrix (C, D, E …) are set out in order on the left, as viewed from the front of the organ, and columns 2, 4, 6 … (C#, D#, F …) in a mirror-symmetric arrangement on the right. Some modern builders, however, prefer the asymmetric soaring appearance of a rank set out in the order 1, 2, 3, 4 …. There is often a further physical <!-- page: book 469 / pdf 480 --> disturbance to the matrix layout through the displacement of selected pipes from different ranks to the front of the organ case to provide an architecturally appropriate facade, as shown in Fig. 17.3.
 
 ![Fig. 17.1](figures/fig-17-01.png)
 
 **Fig. 17.1.** The pipes of an organ are laid out as a matrix. Each row of the matrix contains the pipes of a single rank; each column of the matrix contains all the pipes for a single note. Drawstops control the admission of air to the pipes of a rank and keys of a keyboard control the admission of air to the pipes of a note. Pipes on all active intersections produce sound (Fletcher and Thwaites, 1983). (Copyright © Scientific American.)
 
-<!-- page: book 469 / pdf 480 -->
-
 ![Fig. 17.2](figures/fig-17-02.png)
 
 **Fig. 17.2.** Pipe ranks in the Swell division of the organ of the Sydney Opera House. Each rank is split and arranged symmetrically (Fletcher and Thwaites, 1983). (Copyright © Scientific American.)
-
-disturbance to the matrix layout through the displacement of selected pipes from different ranks to the front of the organ case to provide an architecturally appropriate facade, as shown in Fig. 17.3.
 
 While these physical arrangements may add some complication to the mechanism, they do not affect the logic of its design. In medieval organs, the only controls were keys, one for each note, which could be pressed or slid—they were quite large and medieval organs required several organists—to admit air to all the pipes in that matrix column. These pipes were flue pipes, normally tuned in octaves and fifths above the main rank, and constituted what we would now call a mixture, as we see later. This loud rich sound was the only timbre available to the organist. It was wondrously impressive in a large cathedral with a long reverberation time but was of little use for more delicate music.
 
@@ -55,15 +51,11 @@ At about the time that the slider stop system was introduced, the note action wa
 
 The windchest itself was divided into separate key channels, one for each matrix column or note, and these operated quite independently except for the influence of each stop slider on all pipes of its rank. The whole windchest can be made, indeed must be made, wider than the keyboard to accommodate the larger pipes. The action can easily be spread laterally by means of rollers, essentially axles fitted with levers at each end, and vertically by extended pull-downs or trackers attached to the lever arms of these rollers. The whole mechanism, known as a slider chest with tracker action, was the basis of organ building up to the mid-nineteenth century and has recently come back into favor for organs of all sizes because of the intimate control of the admission of air to the pipes that it affords to the organist.
 
-We have so far described a single organ controlled by a single keyboard. To allow variety and contrast on larger instruments, it is invariable practice to distribute the ranks on different windchests, each controlled by a different keyboard or pedalboard. Except for small chamber organs, the lower limit is
-
-<!-- page: book 471 / pdf 482 -->
+We have so far described a single organ controlled by a single keyboard. To allow variety and contrast on larger instruments, it is invariable practice to distribute the ranks on different windchests, each controlled by a different keyboard or pedalboard. Except for small chamber organs, the lower limit is <!-- page: book 471 / pdf 482 --> 2 manual keyboards of 5 octaves compass and a pedal keyboard of $2\frac{1}{2}$ octaves. The upper limit for a large concert or cathedral organ is 5 manuals and a pedalboard, the compass of each being 5 octaves for the manuals and $2\frac{1}{2}$ octaves for the pedals. An example of such a console is shown in Fig. 17.5.
 
 ![Fig. 17.4](figures/fig-17-04.png)
 
 **Fig. 17.4.** A typical organ tracker action and slider chest. Two independent manuals with slightly different action are shown (Bonavia-Hunt, 1950).
-
-2 manual keyboards of 5 octaves compass and a pedal keyboard of $2\frac{1}{2}$ octaves. The upper limit for a large concert or cathedral organ is 5 manuals and a pedalboard, the compass of each being 5 octaves for the manuals and $2\frac{1}{2}$ octaves for the pedals. An example of such a console is shown in Fig. 17.5.
 
 In the German organ-building tradition, all these separate organs, or divisions of the organ, stood open within the organ case and differed from each other in power and timbre. In the British tradition, it became usual in the nineteenth century to enclose one or more of the divisions (and often all but the main great organ) in solid boxes of masonry or timber, fitted with louvres that could be controlled by the organist to produce a swell effect. Modern organs combine the best features of both traditions with several unenclosed and several enclosed divisions.
 
@@ -488,7 +480,3 @@ Modern large organs attempt to combine the best of many of these traditions so t
 - Trendelenberg, F., Thienhaus, E., and Franz, E. (1938). Klangübergänge bei der Orgel. Akust. Z. 3, 7–20.
 
 - Wolf, D. (1965). Über die Eigenfrequenzen labialer Orgelpfeifen. Z. Physik 183, 241–248.
-
-<!-- page: book 494 / pdf 505 -->
-
-Part V Percussion Instruments

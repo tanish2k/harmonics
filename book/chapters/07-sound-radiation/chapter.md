@@ -123,15 +123,11 @@ p \approx \left(\frac{j \omega \rho Q}{4 \pi r}\right) e^{- j k r} (e^{1 / 2 j k
 \tag{7.12}
 $$
 
-where the plus sign goes with like sources and the minus sign with sources of
+where the plus sign goes with like sources and the minus sign with sources of <!-- page: book 160 / pdf 173 --> opposite phases. The absolute value of the square of $p$ is
 
 ![Fig. 7.3](figures/fig-7-03.png)
 
 **Fig. 7.3.** Radiation from a pair of separated monopoles.
-
-<!-- page: book 160 / pdf 173 -->
-
-opposite phases. The absolute value of the square of $p$ is
 
 $$
 \left| p^2 \right| = \left(\frac{\omega \rho Q}{2 \pi r}\right)^2 \left[ \cos^2 \left(\frac{1}{2} k d \cos \theta\right); \sin^2 \left(\frac{1}{2} k d \cos \theta\right) \right],
@@ -165,13 +161,10 @@ $$
 where the plus sign applies to a line of sources all with the same phase and the minus sign to a line in which the phase alternates between 0 and $\pi$ . We rewrite Eq. (7.15) as
 
 $$
-p_{\pm} \approx \left(\frac{j \omega \rho Q}{4 \pi r}\right) e^{- j k r} \sum_{n = 1}^N (\pm 1)^n \left\{2 \cos \left[ \left(n - \frac{1}{2}\right) k d \cos \theta \right]; \right.
-$$
-
-$$
-2 j \sin \left[ \left(n - \frac{1}{2}\right) k d \cos \theta \right] \Bigg \},
+p_{\pm} \approx \left(\frac{j \omega \rho Q}{4 \pi r}\right) e^{- j k r} \sum_{n = 1}^N (\pm 1)^n \left\{2 \cos \left[ \left(n - \frac{1}{2}\right) k d \cos \theta \right]; \; 2 j \sin \left[ \left(n - \frac{1}{2}\right) k d \cos \theta \right] \right\},
 \tag{7.16}
 $$
+<!-- note: first line (p0174.e2) joined back; MinerU split the display at the line break -->
 
 where the cosine form refers to $p_{+}$ and the sine form to $p_{-}$. These series are readily summed from Eq. (7.15) to give
 
@@ -186,6 +179,7 @@ $$
 p_{-} \approx \left(\frac{j \omega \rho Q}{4 \pi r}\right) e^{- j k r} \left[ \frac{(- 1)^N \sin(N k d \cos \theta)}{\cos(\frac{1}{2} k d \cos \theta)} \right].
 \tag{7.18}
 $$
+<!-- note: as printed: summing Eq. (7.16) gives an extra factor j in p_-; phase only, |p_-| is unchanged -->
 
 These results indicate a rather complex radiation pattern in the $\theta$ coordinate, but the important features are immediately clear. Let us look first at the case where the sources are all in phase, giving radiated acoustic pressure $p_{+}$. The term in square brackets in Eq. (7.17) is always large when $\theta = 90^{\circ}$, the zero in <!-- page: book 162 / pdf 175 --> the numerator being balanced by one in the denominator, and has at that angle the value $2N$. The radiation intensity at $\theta = 90^{\circ}$ is thus equivalent to that from a source of strength $2NQ$, and, from the form of the bracket, the width of this radiation lobe in radians is approximately $2\pi / Nkd = \lambda / Nd$, where $\lambda$ is the acoustic wavelength. If $kd < 2\pi$ or $\lambda > d$, then this is the only large maximum of the term in square brackets, which is of order unity at all other angles. The radiation pattern of the array at low frequencies is thus as shown in Fig. 7.5(a).
 
@@ -272,6 +266,7 @@ $$
 I \approx \left(\frac{\pi \rho \omega^3 a^4 u^2}{4 c^2 r}\right) \cos \phi ,
 \tag{7.26}
 $$
+<!-- note: as printed: cos phi should be cos^2 phi (dipole line source); only cos^2 phi integrates to Eq. (7.27) -->
 
 and
 
@@ -306,9 +301,10 @@ If we take $\mathbf{r}$ to be in the direction $(\theta, \phi)$ and $\mathbf{r}'
 **Fig. 7.7.** A vibrating plane source set in an infinite plane baffle. Radiation pressure is evaluated at a point at a large distance $r$ in the direction shown.
 
 $$
-p (r, \theta , \phi) = \frac{j \omega \rho}{2 \pi r} e^{- j k r} \int_S \int e^{j k r^{\prime} \sin \theta \cos(\phi - \phi^{\prime})} u (\mathbb{I}^{\prime}) r^{\prime} d \phi^{\prime} d r^{\prime}.
+p (r, \theta , \phi) = \frac{j \omega \rho}{2 \pi r} e^{- j k r} \int_S \int e^{j k r^{\prime} \sin \theta \cos(\phi - \phi^{\prime})} u (\mathbf{r}^{\prime}) r^{\prime} d \phi^{\prime} d r^{\prime}.
 \tag{7.29}
 $$
+<!-- note: u(I') -> u(r') with bold r prime -->
 
 The integral in Eq. (7.29) has the form of a spatial Fourier transform of the velocity distribution $u(\mathbf{r}')$. This is our general result, due in the first place to Lord Rayleigh.
 
@@ -324,7 +320,7 @@ $$
 where $J_1$ is a Bessel function of order one. The factor in square brackets is nearly unity for all $\theta$ if $ka \ll 1$ , so the radiation pattern in the half-space $0 \leq \theta < \pi/2$ is isotropic at low frequencies. For higher frequencies, the bracket is unity for $\theta = 0$ and falls to zero when the argument of the Bessel function is about 3.83, that is for
 
 $$
-\theta^{*} = \sin^{- 1} \left(\frac{3 . 83}{k a}\right).
+\theta^{*} = \sin^{- 1} \left(\frac{3.83}{k a}\right).
 \tag{7.31}
 $$
 
@@ -376,9 +372,10 @@ Instruments such as the piano have a case structure that goes some way toward se
 Finally, let us look briefly at radiation from cymbals and bells. For a nearly planar radiator, such as a cymbal or tam-tam, cancellation of radiation from opposite surfaces may clearly be very significant. An unbaffled plane piston radiator with both sides exposed acts as a dipole source at low frequencies and, to a good approximation, the mechanical radiation resistance presented to each side is (Olson, 1957, pp. 98–99)
 
 $$
-\left| \begin{array}{c} R_{\mathrm{m}} \approx 3 \times 10^{- 2} \rho c S (k a)^4, \qquad k a < 2, \\ \approx \rho c S, \qquad k a > 3. \end{array} \right|
+\begin{array}{c} R_{\mathrm{m}} \approx 3 \times 10^{- 2} \rho c S (k a)^4, \qquad k a < 2, \\ \approx \rho c S, \qquad k a > 3. \end{array}
 \tag{7.35}
 $$
+<!-- note: spurious \left| \right| bars removed (no bars in print) -->
 
 Much of the low-frequency radiation is therefore suppressed. The initial amplitude of the lower modes is, however, usually high, so that some of their sound is heard. Much of the effect of such a gong depends on the shimmer of high frequency modes, which have comparable radiation efficiency despite near cancellation of radiation from neighboring antiphase areas. Details of the residual radiation from noncancelling areas around the edge of such a gong are discussed by Skudrzyk (1968, pp. 419–429). This overall cancellation has another effect, of course, and that is to reduce the radiation damping of the oscillation and prolong the decay of the sound.
 

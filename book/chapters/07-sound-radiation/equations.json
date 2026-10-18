@@ -60,21 +60,21 @@
     "latex": "p_m = j k \\left(\\frac{\\rho c Q}{4 \\pi r}\\right) e^{- j k r},",
     "book_page": 159,
     "pdf_page": 172,
-    "section": "7.2. Pairs of Point Sources"
+    "section": "7.1. Simple Multipole Sources"
   },
   {
     "tag": "7.10",
     "latex": "p_d = - k^2 \\left(\\frac{\\rho c Q d z}{4 \\pi r}\\right) \\cos(r, z) e^{- j k r},",
     "book_page": 159,
     "pdf_page": 172,
-    "section": "7.2. Pairs of Point Sources"
+    "section": "7.1. Simple Multipole Sources"
   },
   {
     "tag": "7.11",
     "latex": "p_q = - j k^3 \\left(\\frac{\\rho c Q d z d x}{4 \\pi r}\\right) \\cos(r, z) \\cos(r, x) e^{- j k r}.",
     "book_page": 159,
     "pdf_page": 172,
-    "section": "7.2. Pairs of Point Sources"
+    "section": "7.1. Simple Multipole Sources"
   },
   {
     "tag": "7.12",
@@ -106,7 +106,7 @@
   },
   {
     "tag": "7.16",
-    "latex": "2 j \\sin \\left[ \\left(n - \\frac{1}{2}\\right) k d \\cos \\theta \\right] \\Bigg \\},",
+    "latex": "p_{\\pm} \\approx \\left(\\frac{j \\omega \\rho Q}{4 \\pi r}\\right) e^{- j k r} \\sum_{n = 1}^N (\\pm 1)^n \\left\\{2 \\cos \\left[ \\left(n - \\frac{1}{2}\\right) k d \\cos \\theta \\right]; \\; 2 j \\sin \\left[ \\left(n - \\frac{1}{2}\\right) k d \\cos \\theta \\right] \\right\\},",
     "book_page": 161,
     "pdf_page": 174,
     "section": "7.3. Arrays of Point Sources"
@@ -137,7 +137,7 @@
     "latex": "\\theta^{*} = \\cos^{- 1} \\left[ \\frac{(2 n - 1) \\pi}{k d} \\right]",
     "book_page": 163,
     "pdf_page": 176,
-    "section": "7.4. Radiation from a Spherical Source"
+    "section": "7.3. Arrays of Point Sources"
   },
   {
     "tag": "7.21",
@@ -172,7 +172,7 @@
     "latex": "F = 4 \\pi a^2 p (a) = \\rho c S \\left(\\frac{k^2 a^2 + j k a}{1 + k^2 a^2}\\right) u = (R_{\\mathrm{m}} + j X_{\\mathrm{m}}) u,",
     "book_page": 165,
     "pdf_page": 178,
-    "section": "7.5. Line Sources"
+    "section": "7.4. Radiation from a Spherical Source"
   },
   {
     "tag": "7.26",
@@ -197,7 +197,7 @@
   },
   {
     "tag": "7.29",
-    "latex": "p (r, \\theta , \\phi) = \\frac{j \\omega \\rho}{2 \\pi r} e^{- j k r} \\int_S \\int e^{j k r^{\\prime} \\sin \\theta \\cos(\\phi - \\phi^{\\prime})} u (\\mathbb{I}^{\\prime}) r^{\\prime} d \\phi^{\\prime} d r^{\\prime}.",
+    "latex": "p (r, \\theta , \\phi) = \\frac{j \\omega \\rho}{2 \\pi r} e^{- j k r} \\int_S \\int e^{j k r^{\\prime} \\sin \\theta \\cos(\\phi - \\phi^{\\prime})} u (\\mathbf{r}^{\\prime}) r^{\\prime} d \\phi^{\\prime} d r^{\\prime}.",
     "book_page": 167,
     "pdf_page": 180,
     "section": "7.6. Radiation from a Plane Source in a Baffle"
@@ -211,7 +211,7 @@
   },
   {
     "tag": "7.31",
-    "latex": "\\theta^{*} = \\sin^{- 1} \\left(\\frac{3 . 83}{k a}\\right).",
+    "latex": "\\theta^{*} = \\sin^{- 1} \\left(\\frac{3.83}{k a}\\right).",
     "book_page": 167,
     "pdf_page": 180,
     "section": "7.6. Radiation from a Plane Source in a Baffle"
@@ -239,7 +239,7 @@
   },
   {
     "tag": "7.35",
-    "latex": "\\left| \\begin{array}{c} R_{\\mathrm{m}} \\approx 3 \\times 10^{- 2} \\rho c S (k a)^4, \\qquad k a < 2, \\\\ \\approx \\rho c S, \\qquad k a > 3. \\end{array} \\right|",
+    "latex": "\\begin{array}{c} R_{\\mathrm{m}} \\approx 3 \\times 10^{- 2} \\rho c S (k a)^4, \\qquad k a < 2, \\\\ \\approx \\rho c S, \\qquad k a > 3. \\end{array}",
     "book_page": 170,
     "pdf_page": 183,
     "section": "7.7. Unbaffled Radiators"

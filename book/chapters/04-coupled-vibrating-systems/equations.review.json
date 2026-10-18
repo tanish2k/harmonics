@@ -1,0 +1,23 @@
+{
+  "p0119.e3": {
+    "latex": "\\ddot{i}_{\\mathrm{a}} + \\frac{M}{L_{\\mathrm{a}}} \\ddot{i}_{\\mathrm{b}} + \\frac{R_{\\mathrm{a}}}{L_{\\mathrm{a}}} \\dot{i}_{\\mathrm{a}} + \\frac{1}{L_{\\mathrm{a}} C_{\\mathrm{a}}} i_{\\mathrm{a}} = 0,",
+    "note": "double dot on the first i_a lost; spurious \\boxed frame removed (no box in print)"
+  },
+  "4.17": {
+    "latex": "(\\omega^2 - \\omega_{\\mathrm{a}}^2) (\\omega^2 - \\omega_{\\mathrm{b}}^2) = \\omega^4 \\frac{M^2}{L_{\\mathrm{a}} L_{\\mathrm{b}}} = k^2 \\omega^4,",
+    "note": "bold M -> M (the mutual inductance of Eq. (4.16), not a matrix)"
+  },
+  "p0121.e4": {
+    "latex": "\\left(\\omega^2 - \\omega_{\\mathrm{a}}^2\\right) I_{\\mathrm{a}} = - \\omega_{\\mathrm{ac}}^2 I_{\\mathrm{b}},",
+    "note": "J -> I (current amplitudes I_a, I_b)"
+  },
+  "4.25b": {
+    "note": "as printed: k_2 in the first numerator means the spring constant K_2"
+  },
+  "p0124.e4": {
+    "note": "as printed: row 3 of the determinant has 0 where -K_3 is meant (compare the matrix of X_1 below)"
+  },
+  "p0138.e1": {
+    "note": "as printed: the matrix product is (K)(u) = (F)"
+  }
+}

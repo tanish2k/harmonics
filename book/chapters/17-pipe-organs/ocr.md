@@ -2,7 +2,7 @@
 chapter: 17
 title: "Pipe Organs"
 book_pages: 467-494
-pdf_pages: 478-505
+pdf_pages: 478-504
 stage: 1-ocr
 note: Raw OCR text layer. Prose is reliable; equations and symbols are not.
 ---
@@ -1033,8 +1033,3 @@ Trende1enberg, F., Thienhaus, E., and Franz, E. (1938). Klangiibergiinge bei der
 Akust. Z. 3, 7-20.
 Wolf, D. (1965). tiber die Eigenfrequenzen labialer Orge1pfeifen. Z. Physik 183,
 241-248.
-
-<!-- page: book 494 / pdf 505 -->
-
-Part V
-Percussion Instruments

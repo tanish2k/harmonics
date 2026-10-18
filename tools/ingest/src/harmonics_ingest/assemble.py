@@ -24,6 +24,34 @@ def _is_prose(line: str) -> bool:
     return bool(t) and not t.startswith(("#", "![", "**Fig.", "**Table", "$$", "\\tag", "<", "- ", "|")) and t != "$$"
 
 
+def _prose_indices(lines: list[str], start: int = 0) -> list[int]:
+    """Indices of paragraph lines from `start` on, never inside a $$ ... $$ block."""
+    inside, found = False, []
+    for i in range(start, len(lines)):
+        if lines[i].strip() == "$$":
+            inside = not inside
+        elif not inside and _is_prose(lines[i]):
+            found.append(i)
+    return found
+
+
+def _first_prose(body: list[str]) -> int | None:
+    """Index of the first paragraph line of a page, if only blank lines, figures and
+    captions come before it (a heading or an equation first means a new start)."""
+    for j, line in enumerate(body):
+        t = line.strip()
+        if not t or t.startswith(("![", "**Fig.", "<!--")):
+            continue
+        return j if _is_prose(line) else None
+    return None
+
+
+def _looks_continued(prev_line: str, first_line: str) -> bool:
+    """Layout rule for a paragraph split at a page break: the previous page stops without
+    closing punctuation and the next page starts in lower case (or a number or math)."""
+    return not re.search(r"[.!?:]['\")\]]*\s*$", prev_line) and bool(re.match(r"[a-z0-9$(]", first_line.strip()))
+
+
 def _tag_key(tag: str) -> tuple:
     """Sort key for tags such as "1.32", "1.32a", "A1.2"."""
     m = re.match(r"^(A?)(\d+)\.(\d+)([a-z]?)$", tag)
@@ -49,6 +77,8 @@ def assemble_chapter(ch: Chapter, meta: dict, pages_by_pdf: dict[int, dict]) -> 
     ]
     equations: list[dict] = []
     section = None
+    body_start = len(out)  # never join a continuation onto the front matter
+    prev_pdf = None
     for pdf_page in reading_order(meta, pages_by_pdf):
         book_page = pages_by_pdf[pdf_page]["book"]
         marker = f"<!-- page: book {book_page} / pdf {pdf_page} -->"
@@ -57,30 +87,37 @@ def assemble_chapter(ch: Chapter, meta: dict, pages_by_pdf: dict[int, dict]) -> 
             warnings.append(f"missing page file {path.name}")
             continue
         body = path.read_text().strip("\n").splitlines()
-        if body and body[0].strip() == CONTINUES:
+        flagged = bool(body) and body[0].strip() == CONTINUES
+        if flagged:
             body = body[1:]
-            while body and not body[0].strip():
-                body.pop(0)
-            # Join onto the last paragraph line of the previous page. Skip back over a
-            # figure, caption or equation printed at the foot of that page.
-            while out and not out[-1].strip():
-                out.pop()
-            prose = next((i for i in range(len(out) - 1, -1, -1) if _is_prose(out[i])), None)
-            if body and prose is not None:
-                out[prose] = f"{out[prose]} {marker} {body[0]}"
-                body = body[1:]
-            out += ["", marker if prose is None else "", ""]
+        # MinerU sets its flag in PDF order; it is wrong where the scan has pages out of order.
+        trusted = prev_pdf is not None and pdf_page == prev_pdf + 1
+        prev_pdf = pdf_page
+        # Join onto the last paragraph line of the previous page, skipping back over a figure,
+        # caption or equation printed at the foot of that page.
+        prose = _prose_indices(out, body_start)
+        last = prose[-1] if prose else None
+        first = _first_prose(body)
+        # A display equation after that line means the sentence goes on after the equation
+        # ("... so that [eq] and the ..."): keep the printed order and do not join.
+        eq_after = last is not None and any(line.strip() == "$$" for line in out[last + 1:])
+        joined = last is not None and first is not None and not eq_after and (
+            (flagged and trusted) or _looks_continued(out[last], body[first]))
+        if joined:
+            out[last] = f"{out[last]} {marker} {body[first]}"
+            body = body[:first] + body[first + 1:]
+            out += [""]
         else:
             out += ["", marker, ""]
         out += body
 
-        # Index equations and headings on this page.
+        # Index equations in reading order, each under the heading in force at that point.
         text = "\n".join(body)
-        for line in body:
-            h = HEADING_RE.match(line)
-            if h:
-                section = h.group(2)
-        for block in re.findall(r"\$\$\n(.*?)\n\$\$", text, re.S):
+        for m in re.finditer(r"^(#{1,3}) ([^\n]+)$|\$\$\n(.*?)\n\$\$", text, re.S | re.M):
+            if m.group(2):
+                section = m.group(2)
+                continue
+            block = m.group(3)
             for tag in TAG_RE.findall(block):
                 latex = TAG_RE.sub("", block).strip()
                 equations.append({"tag": tag, "latex": latex, "book_page": book_page,

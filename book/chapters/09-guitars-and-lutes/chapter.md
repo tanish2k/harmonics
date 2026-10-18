@@ -73,15 +73,11 @@ $$
 \sin \theta_1 \simeq \frac{d}{\beta L_0} \quad \text{and} \quad \sin \theta_2 = \frac{d}{(1 - \beta) L_0}.
 $$
 
-The change in the longitudinal force, on the other hand, is due mainly to the slight change in length of the string during the cycle. The maximum value
-
-<!-- page: book 210 / pdf 222 -->
+The change in the longitudinal force, on the other hand, is due mainly to the slight change in length of the string during the cycle. The maximum value <!-- page: book 210 / pdf 222 --> of $\Delta L$ is given by
 
 ![Fig. 9.4](figures/fig-9-04.png)
 
 **Fig. 9.4.** Waveform of the force on a guitar bridge when a string is plucked with a displacement $d = \frac{1}{5}$ of the distance from the bridge to the nut (similar waveforms were calculated by Houtsma et al., 1975).
-
-of $\Delta L$ is given by
 
 $$
 \begin{array}{c} \Delta L_{\mathrm{max}} = \sqrt{\beta^2 L_0^2 + d^2} + \sqrt{(1 - \beta)^2 L_0^2 + d^2} - L_0 \\ \simeq \frac{d^2}{2 L_0} \times \frac{1}{\beta(1 - \beta)}. \end{array}
@@ -101,17 +97,13 @@ The elastic (Young's) modulus for steel is about 40 times greater than for nylon
 
 Note that both $F_T$ and $F_L$ increase in amplitude as $\beta$ is made smaller; in fact for $\beta \ll 1$ , both are proportional to $1/\beta$ , so plucking nearer the bridge not only leads to greater forces on the bridge but also to an emphasis on the higher harmonics. A larger plucking force is required to achieve the same deflection d, however.
 
-The waveforms and spectra of the transverse bridge force for an ideal flexible string plucked at its center ($\beta = \frac{1}{2}$), one-fifth ($\beta = \frac{1}{5}$), and one-twentieth
+The waveforms and spectra of the transverse bridge force for an ideal flexible string plucked at its center ($\beta = \frac{1}{2}$), one-fifth ($\beta = \frac{1}{5}$), and one-twentieth <!-- page: book 212 / pdf 224 --> $(\beta = \frac{1}{20})$ of its length from the bridge are shown in Fig. 9.5. Also shown above the waveforms are the string shapes at successive intervals during the vibration period (compare Fig. 2.8). Note that each $\beta$th harmonic is missing from the spectra. Fourier analysis of the transverse force gives the following expression for the amplitude $F_n$ of $n$th harmonic (Fletcher, 1976a):
 
 <!-- page: book 211 / pdf 223 -->
 
 ![Fig. 9.5](figures/fig-9-05.png)
 
 **Fig. 9.5.** Waveforms and spectra of the transverse bridge force for a string plucked at its center (a), at $\frac{1}{5}$ of its length (b), and at $\frac{1}{20}$ of its length (c) from the bridge. Also shown above the waveforms are the string shapes at successive intervals during the vibration period (Fletcher, 1976b).
-
-<!-- page: book 212 / pdf 224 -->
-
-$(\beta = \frac{1}{20})$ of its length from the bridge are shown in Fig. 9.5. Also shown above the waveforms are the string shapes at successive intervals during the vibration period (compare Fig. 2.8). Note that each $\beta$th harmonic is missing from the spectra. Fourier analysis of the transverse force gives the following expression for the amplitude $F_n$ of $n$th harmonic (Fletcher, 1976a):
 
 $$
 F_n = \frac{2 d T_0}{n \pi L_0} \frac{1}{\beta(1 - \beta)} \sin \beta n \pi .
@@ -249,15 +241,11 @@ Most guitars have three strong resonances in the 100–200 Hz range due to coupl
 
 The other two resonances that result from $(0,0)$ -type motion of the component parts usually occur a little above and below 200 Hz, depending upon the stiffness of the top and back plates. In the D-28, they occur at 193 and 204 Hz, as shown in Fig. 9.14. Note the motion of the air in the soundhole; in the upper two resonances, it moves in the same direction as the top plate, thus resulting in strong radiation of sound. At the middle resonance, the lower ribs and tail block move opposite to the main part of the top and back plates. Thus, clamping the ribs lowers this resonance considerably (from 193 to 169 Hz in the D-28; compare Fig. 9.13).
 
-The $(1,0)$ modes in the top plate, back plate, and air cavity generally combine to give at least one strong resonance around 300 Hz in a classical
-
-<!-- page: book 220 / pdf 232 -->
+The $(1,0)$ modes in the top plate, back plate, and air cavity generally combine to give at least one strong resonance around 300 Hz in a classical <!-- page: book 220 / pdf 232 --> 376 Hz <!-- page: book 221 / pdf 233 --> guitar but closer to 400 Hz in a cross-braced folk guitar. In the D-28, this coupling is quite strong at 377 Hz. Motion of the (0,1) type also leads to fairly strong resonances around 400 Hz in most guitars (Fig. 9.15).
 
 ![Fig. 9.14](figures/fig-9-14.png)
 
 **Fig. 9.14.** Vibrational motion of a freely supported Martin D-28 folk guitar at three strong resonances in the low-frequency range.
-
-376 Hz
 
 ![Fig. 9.15](figures/fig-9-15.png)
 
@@ -266,10 +254,6 @@ The $(1,0)$ modes in the top plate, back plate, and air cavity generally combine
 ![Fig. 9.16](figures/fig-9-16.png)
 
 **Fig. 9.16.** Time-averaged holographic interferograms of top-plate modes of a guitar (Guitar BR11). The resonant frequencies and $Q$ values of each mode are shown below the interferograms (Richardson and Roberts, 1985).
-
-<!-- page: book 221 / pdf 233 -->
-
-guitar but closer to 400 Hz in a cross-braced folk guitar. In the D-28, this coupling is quite strong at 377 Hz. Motion of the (0,1) type also leads to fairly strong resonances around 400 Hz in most guitars (Fig. 9.15).
 
 Above 400 Hz, the coupling between top and back plate modes appears to be relatively weak, and so the observed resonances are due to resonances in one or the other of the two plates. A fairly prominent $(2,0)$ top plate resonance is usually observed in classical guitars around 550 Hz, but this mode is much less prominent in folk guitars. Vibrational configurations of a classical guitar top plate at its principal resonance are shown in Fig. 9.16.
 
@@ -433,13 +417,11 @@ The pear-shaped body of the lute is fabricated by gluing together a number (from
 
 Only a few studies on the acoustical behavior of lutes have been reported. Firth (1977) measured the input admittance (driving point mobility) at the treble end of the bridge and the radiated sound level 1 m away, which are shown in Fig. 9.27.
 
-Firth associates the peak at 132 Hz with the “Helmholtz air mode” and the peaks at 304, 395, and 602 Hz with resonances in the top plate. Figure 9.28 illustrates 5 such resonances and also shows how the positions of the nodal
+Firth associates the peak at 132 Hz with the “Helmholtz air mode” and the peaks at 304, 395, and 602 Hz with resonances in the top plate. Figure 9.28 illustrates 5 such resonances and also shows how the positions of the nodal <!-- page: book 230 / pdf 242 --> lines are related to the locations of the bars. The modes at 515 and 652 Hz are not excited to any extent by a force applied to the bridge because they have nodes very close to the bridge.
 
 ![Fig. 9.26](figures/fig-9-26.png)
 
 **Fig. 9.26.** A sixteenth-century lute.
-
-<!-- page: book 230 / pdf 242 -->
 
 ![Fig. 9.27](figures/fig-9-27.png)
 
@@ -448,8 +430,6 @@ Firth associates the peak at 132 Hz with the “Helmholtz air mode” and the pe
 ![Fig. 9.28](figures/fig-9-28.png)
 
 **Fig. 9.28.** (a) Barring pattern and nodal patterns in the top plate of a lute at five resonances and (b) locations of nodes compared to the bridge and the bars (Firth, 1977).
-
-lines are related to the locations of the bars. The modes at 515 and 652 Hz are not excited to any extent by a force applied to the bridge because they have nodes very close to the bridge.
 
 ## 9.14. Other Plucked String Instruments
 

@@ -102,15 +102,11 @@ Generally, a string is bowed about 2 to $4\mathrm{cm}$ from the bridge. In the c
 
 ### 10.4.2. Bowing Speed and Bowing Force
 
-String players know that it is possible to play louder by bowing faster and nearer to the bridge. Cremer (1984) points out that under normal playing conditions, both the maximum displacement $y_{\mathrm{m}}$ of the string and the peak transverse force at the bridge $F_{\mathrm{m}}$ are proportional to $v_{\mathrm{b}} / x_{\mathrm{b}}$, and he substantiates this with experimental data by H. Müller and E. Völker. The
-
-<!-- page: book 242 / pdf 254 -->
+String players know that it is possible to play louder by bowing faster and nearer to the bridge. Cremer (1984) points out that under normal playing conditions, both the maximum displacement $y_{\mathrm{m}}$ of the string and the peak transverse force at the bridge $F_{\mathrm{m}}$ are proportional to $v_{\mathrm{b}} / x_{\mathrm{b}}$, and he substantiates this with experimental data by H. Müller and E. Völker. The <!-- page: book 242 / pdf 254 --> relationships can be written
 
 ![Fig. 10.6](figures/fig-10-06.png)
 
 **Fig. 10.6.** Range of bowing force for different bow-to-bridge distances for a cello bowed at $20~\mathrm{cm / s}$ (after Schelleng, 1973).
-
-relationships can be written
 
 $$
 y_{\mathrm{m}} = \frac{1}{8 f} \frac{v_{\mathrm{b}}}{x_{\mathrm{b}}} \quad \text{and} \quad F_{\mathrm{m}} = \mu c \frac{v_{\mathrm{b}}}{x_{\mathrm{b}}}.
@@ -123,7 +119,7 @@ For each position of the bow there is a minimum and a maximum bowing force (musi
 
 Askenfelt (1986) used a bow equipped with a resistance wire and strain gauges to record the bowing speed and bowing force employed by two professional violinists under a variety of playing conditions. The bow force was found to vary between 0.5 and 1.5 N; the lowest bow force that still produced a steady tone was 0.1 N. The bow speed varied between 0.1 and 1 m/s; the lowest speed that still produced a steady tone was about 0.04 m/s. A range of 38 dB in bow velocity produced a change in the top plate vibration level of about 30 dB. This discrepancy suggests that the bow to bridge distance changed between the highest and lowest bow force.
 
-Although most studies of bowing speed and bowing force have considered only steady-state behavior, Pickering (1986a) studied the effect of bowing
+Although most studies of bowing speed and bowing force have considered only steady-state behavior, Pickering (1986a) studied the effect of bowing <!-- page: book 244 / pdf 256 --> parameters on the starting characteristics of violin tones. The bow was rapidly accelerated to a constant speed, while the amplitudes of both the fundamental and second harmonic components of string motion were observed as functions of time. Three cases are shown in Fig. 10.7. With a relatively small bow force of 0.2 N (20-gram load), the second harmonic develops more rapidly than the fundamental. The optimum response occurs when the bow force is increased to 0.6 N. With a bow force of 0.8 N, periodic breakdown of the Helmholtz motion leads to “squawking.”
 
 <!-- page: book 243 / pdf 255 -->
 
@@ -131,13 +127,9 @@ Although most studies of bowing speed and bowing force have considered only stea
 
 **Fig. 10.7.** Starting characteristics of a violin A string with different bow forces: (a) $0.2\mathrm{N}$, (b) $0.6\mathrm{N}$, and (c) $0.8\mathrm{N}$. Fundamental and second harmonic components of string motion are shown (Pickering, 1986a).
 
-<!-- page: book 244 / pdf 256 -->
-
 ![Fig. 10.8](figures/fig-10-08.png)
 
 **Fig. 10.8.** Starting characteristic of a violin D string as a function of bow force and bow speed (Pickering, 1986a).
-
-parameters on the starting characteristics of violin tones. The bow was rapidly accelerated to a constant speed, while the amplitudes of both the fundamental and second harmonic components of string motion were observed as functions of time. Three cases are shown in Fig. 10.7. With a relatively small bow force of 0.2 N (20-gram load), the second harmonic develops more rapidly than the fundamental. The optimum response occurs when the bow force is increased to 0.6 N. With a bow force of 0.8 N, periodic breakdown of the Helmholtz motion leads to “squawking.”
 
 Starting times for two different bowing positions are shown in Fig. 10.8. Note that bowing closer to the bridge [12–17 mm away in Fig. 10.8(a)] requires a greater bowing force than is required when bowing farther from the bridge [19–24 mm in Fig. 10.8(b)].
 
@@ -186,15 +178,11 @@ For steel strings, $v = 0.28$, so this ratio is 0.63.
 
 Of greater interest to the violin player, however, is the ratio of $c_{\mathrm{T}}$ to $c$, the transverse wave speed. This varies from string to string, since $c$ is a function of tension. For a steel E string, $c_{\mathrm{T}} / c \cong 7.7$, whereas for a gut E string, $c_{\mathrm{T}} / c \cong 2$, since gut has a much lower shear modulus $G$ (Schelleng, 1973). For wound strings, the ratio will generally be somewhere between these values.
 
-Torsional waves are rather strongly excited by bowing. If we assume that the outside of the string moves at the speed of the bow $v_{\mathrm{b}}$, then the center of
-
-<!-- page: book 246 / pdf 258 -->
+Torsional waves are rather strongly excited by bowing. If we assume that the outside of the string moves at the speed of the bow $v_{\mathrm{b}}$, then the center of <!-- page: book 246 / pdf 258 --> the string moves at a speed
 
 ![Fig. 10.9](figures/fig-10-09.png)
 
 **Fig. 10.9.** Lissajous pattern of a steel string showing torsional motion and Helmholtz motion (Kondo et al., 1986).
-
-the string moves at a speed
 
 $$
 v_{\mathrm{s}} = v_{\mathrm{b}} - \omega a,
@@ -255,19 +243,15 @@ The lowest mode of acoustical importance is the main air resonance or f-hole res
 
 Mode shapes for the first four body modes, $C_1$ , $C_2$ , $C_3$ , and $C_4$ , are shown in Fig. 10.12 along with the $A_0$ air resonance and the first top plate mode $T_1$ . The two-dimensional body modes $C_2$ , $C_3$ , $C_4$ are quite similar in shape to three modes in a free top plate (often designated as “modes 3, 2, and 5,” respectively; see Hutchins, 1981).
 
-Caldersmith (1981) suggested that modes $C_2$ and $T_1$ form a “plate fundamental doublet,” so that modes $A_0$ , $C_2$ , and $T_1$ would be analogous to the
+Caldersmith (1981) suggested that modes $C_2$ and $T_1$ form a “plate fundamental doublet,” so that modes $A_0$ , $C_2$ , and $T_1$ would be analogous to the <!-- page: book 250 / pdf 262 --> $C_1$ (185 Hz): one-dimensional bending;
 
 ![Fig. 10.11](figures/fig-10-11.png)
 
 **Fig. 10.11.** Frequency ranges for different types of resonances or eigenmodes in a violin (from Alonso Moral and Jansson, 1982a).
 
-<!-- page: book 250 / pdf 262 -->
-
 ![Fig. 10.12](figures/fig-10-12.png)
 
 **Fig. 10.12.** Modal shapes for six modes in a violin.
-
-$C_1$ (185 Hz): one-dimensional bending;
 
 $A_0$ (275 Hz): air flows in and out of the f-holes;
 
@@ -462,19 +446,15 @@ The radiation behavior of finite plates is somewhat more complicated. The direct
 
 The critical frequency is difficult to calculate for violin plates. By comparison to a flat plate with approximately the dimensions of a violin, Cremer <!-- page: book 264 / pdf 276 --> (1984) estimates critical frequencies of 4870 Hz along the grain and 18,420 Hz across the grain for a violin plate 2.5 mm thick. In a 4.4-mm-thick cello plate, however, the critical frequency for bending waves along the grain would be only 2800 Hz.
 
-The most extensive study of directivity in string instruments is reported by Meyer (1972). He represents the directivity of a cello in the vertical plane (parallel to the strings, perpendicular to the top plate) by the probability
+The most extensive study of directivity in string instruments is reported by Meyer (1972). He represents the directivity of a cello in the vertical plane (parallel to the strings, perpendicular to the top plate) by the probability <!-- page: book 265 / pdf 277 --> distributions for 5 cellos in Fig. 10.27. Note the evidence for a critical frequency somewhere above 2000 Hz at which the two preferred radiation angles are more or less symmetrical around $\theta = 0$ (the direction perpendicular to the top plate).
 
 ![Fig. 10.27](figures/fig-10-27.png)
 
 **Fig. 10.27.** Average directivity for five cellos. Probability distributions show angular regions in the vertical plane for which the intensity remains above one-half of its maximum value (Meyer, 1972).
 
-<!-- page: book 265 / pdf 277 -->
-
 ![Fig. 10.28](figures/fig-10-28.png)
 
 **Fig. 10.28.** Principal radiation directions for the cello in the vertical (left) and horizontal (right) planes (Meyer, 1972).
-
-distributions for 5 cellos in Fig. 10.27. Note the evidence for a critical frequency somewhere above 2000 Hz at which the two preferred radiation angles are more or less symmetrical around $\theta = 0$ (the direction perpendicular to the top plate).
 
 Another way to represent the cello data is shown in Fig. 10.28. The principal radiation directions are shown both in the vertical plane (as in Fig. 10.27) and in the plane of the bridge.
 
@@ -510,7 +490,7 @@ In most studies of sound radiation, a sinusoidal force has been applied to the b
 
 Saunders (1937) used total intensity curves to compare different violins. To record these curves, the instruments were played as loudly as possible without allowing the tone to break, and the sound intensity level was recorded. Total intensity curves for five Stradivarius violins are shown in Fig. 10.33. Hutchins refers to curves employing the hand-bowing technique, in which each note is bowed loudly with fast vigorous bow strokes, as Saunders loudness curves.
 
-Another useful technique for analyzing the sound of bowed instruments is to compute long-term-average spectra (LTAS). Scales played on the violin are tape recorded and analyzed by means of 23 filters whose center frequencies and bandwidths approximate the critical bands of hearing (alternatively, the spectrum analysis may be done on a digital computer programmed to simulate the 23 filters). If the directional characteristics of the radiated sound are
+Another useful technique for analyzing the sound of bowed instruments is to compute long-term-average spectra (LTAS). Scales played on the violin are tape recorded and analyzed by means of 23 filters whose center frequencies and bandwidths approximate the critical bands of hearing (alternatively, the spectrum analysis may be done on a digital computer programmed to simulate the 23 filters). If the directional characteristics of the radiated sound are <!-- page: book 270 / pdf 282 --> desired, the recording should be done in an anechoic room; if the total sound power is desired, a reverberation chamber is preferred. Both environments are illustrated in Fig. 10.34.
 
 <!-- page: book 269 / pdf 281 -->
 
@@ -521,10 +501,6 @@ Another useful technique for analyzing the sound of bowed instruments is to comp
 ![Fig. 10.34](figures/fig-10-34.png)
 
 **Fig. 10.34.** Long-term-average spectra of bowed scales on a violin recorded at five different microphones in an anechoic room (left) and a reverberation room (right). The sound field in the reverberation room is relatively independent of microphone position. "Bark" corresponds to the number of the critical band (Jansson, 1976).
-
-<!-- page: book 270 / pdf 282 -->
-
-desired, the recording should be done in an anechoic room; if the total sound power is desired, a reverberation chamber is preferred. Both environments are illustrated in Fig. 10.34.
 
 ## 10.8. The Bow
 
@@ -590,19 +566,15 @@ The main parameters at the player's disposal are related to bowing: bow speed, b
 
 The frequencies of the air resonance $(f_0)$ and the first body resonance $(f_1)$ in 100 violins are compared in Fig. 10.36. Included in this group are 6 violins by Stradivari and 14 by other old Italian masters. The characteristic that stands out is the low tuning of the plate resonance ( $T_1$ in Fig. 10.12) in the old Italian instruments.
 
-Analysis with one-third octave filters provides information about energy distribution. Figure 10.37 shows the levels in two adjacent third-octave bands
+Analysis with one-third octave filters provides information about energy distribution. Figure 10.37 shows the levels in two adjacent third-octave bands <!-- page: book 275 / pdf 287 --> having center frequencies of 315 and 400 Hz. Each point below the dashed line represents a violin whose level in the 315-Hz band is greater than its level in the 400-Hz band, a characteristic of 13 old Italian instruments (including all 6 Strads), but of very few others.
 
 ![Fig. 10.38](figures/fig-10-38.png)
 
 **Fig. 10.38.** Response curves of three groups of violins. Top: ten old Italian violins; center: master violins; bottom: factory-made violins (Dünnwald, 1983).
 
-<!-- page: book 275 / pdf 287 -->
-
 ![Fig. 10.39](figures/fig-10-39.png)
 
 **Fig. 10.39.** Quality parameters $L$ and $N$ for 350 violins. (■ = old Italian violins; ● = others) (Dünnwald, 1985).
-
-having center frequencies of 315 and 400 Hz. Each point below the dashed line represents a violin whose level in the 315-Hz band is greater than its level in the 400-Hz band, a characteristic of 13 old Italian instruments (including all 6 Strads), but of very few others.
 
 Response curves of three groups of violins are compared in Fig. 10.38. The old Italian violins are characterized by a broad maximum around 2500 Hz, followed by a marked roll-off toward high frequency. This maximum, which occurs in the range of greatest hearing sensitivity, is quite similar to the singer's formant found in the spectra of most opera singers. (Several other remarkable similarities between the violin and the singing voice were noted by Rakowski, 1985, as well.)
 
@@ -624,15 +596,11 @@ The violoncello or cello also departs from violin scaling. Tuned a twelfth below
 
 Interestingly enough, the double bass (also known as the contrabass or bass viol) has received more attention in the musical acoustics literature than either the viola or cello. It still retains features of the viol family: sloping shoulders, flat back, and tuning in fourths ( $E_1$ , $A_1$ , $D_2$ , $G_2$ ) rather than fifths. Some players hold the bow in the manner of viol playing, with the hand underneath the stick.
 
-The input admittance (mobility) of a high-quality double bass is shown in Fig. 10.42. The air resonance around $60\mathrm{Hz}$ and the main body resonance $(\mathrm{T}_1)$
-
-<!-- page: book 277 / pdf 289 -->
+The input admittance (mobility) of a high-quality double bass is shown in Fig. 10.42. The air resonance around $60\mathrm{Hz}$ and the main body resonance $(\mathrm{T}_1)$ <!-- page: book 277 / pdf 289 --> at 98 Hz are easily identified. Smaller peaks nearby are probably caused by modes similar to the $C_2$ , $C_3$ , and $C_4$ modes in violins. Between 120 and 400 Hz is a series of body resonances, and the bridge resonance lies around 400 Hz. The high-frequency response reaches its maximum around 600 Hz and then rolls off fairly rapidly.
 
 ![Fig. 10.41](figures/fig-10-41.png)
 
 **Fig. 10.41.** Tunings and resonances of the violin, viola, cello, and double bass. The air resonance is denoted by A and the main body resonance by W. The open strings are denoted by o.
-
-at 98 Hz are easily identified. Smaller peaks nearby are probably caused by modes similar to the $C_2$ , $C_3$ , and $C_4$ modes in violins. Between 120 and 400 Hz is a series of body resonances, and the bridge resonance lies around 400 Hz. The high-frequency response reaches its maximum around 600 Hz and then rolls off fairly rapidly.
 
 The double bass plays down to $E_1$ (41 Hz). Notes near the bottom of its range will have two or more partials in each critical band, which will tend to give roughness to its sound. The series of peaks between 120 and 220 Hz in the admittance curve in Fig. 10.42, by acting as a sort of comb filter that de-emphasizes every other partial, may alleviate this roughness somewhat; this may be one of the features that contributes to the high quality of this instrument (Askenfelt, 1982).
 
@@ -691,19 +659,15 @@ f_0^{\prime} = \frac{c}{2 \pi} \sqrt{\frac{K^2 A}{(K^3 V) (K l)}} = \frac{C}{2 \
 \tag{10.7}
 $$
 
-For a plate with dimensions $L_x$ by $L_y$ and thickness $h$ supported at its edges,
+For a plate with dimensions $L_x$ by $L_y$ and thickness $h$ supported at its edges, <!-- page: book 281 / pdf 293 --> the lowest frequency is
 
 ![Fig. 10.45](figures/fig-10-45.png)
 
 **Fig. 10.45.** Theoretical and actual scalings of the new violin family and conventional instruments compared to the violin $(= 1.0)$ (adapted from Hutchins, 1980).
 
-<!-- page: book 281 / pdf 293 -->
-
 ![Fig. 10.46](figures/fig-10-46.png)
 
 **Fig. 10.46.** The eight instruments in the new violin family (photograph by John Castronova).
-
-the lowest frequency is
 
 $$
 f_{11} = 0.0459 V_L h \left[ \frac{1}{L_{\mathrm{x}}^2} + \frac{1}{L_{\mathrm{y}}^2} \right].

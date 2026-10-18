@@ -36,7 +36,8 @@ def tidy_latex(s: str) -> str:
     s = re.sub(r"\s+\}", "}", s)
     s = re.sub(r"([_^])\{([A-Za-z0-9])\}", r"\1\2", s)
     # MinerU spaces the digits of numbers ("3. 0 1 1"); join them so search finds "3.011".
-    s = re.sub(r"(?<=\d)\s+(?=\d)|(?<=\d\.)\s+(?=\d)|(?<=\d)\s+(?=\.\d)", "", s)
+    s = re.sub(r"(?<=\d)\s+(?=\d)", "", s)
+    s = re.sub(r"(?<=\d)\s*\.\s*(?=\d)", ".", s)
     s = re.sub(r"\s{2,}", " ", s)
     return s
 
@@ -87,6 +88,12 @@ def _figure_lines(block: dict, figures_by_label: dict[str, dict], used: set[str]
             return []
         warnings.append(f"pdf {page}: image block without a 'Fig.' caption (kept as a comment)")
         return [f"<!-- image without caption: {caption[:80]} -->" if caption else "<!-- image without caption -->"]
+    return _figure_from_caption(caption, m, figures_by_label, used, warnings, page)
+
+
+def _figure_from_caption(caption: str, m: re.Match, figures_by_label: dict[str, dict], used: set[str],
+                         warnings: list[str], page: int) -> list[str]:
+    """Our crop and the caption text, for a caption that starts with "Fig. N.M."."""
     label = f"{'A' if m.group(1) else ''}{int(m.group(2))}.{int(m.group(3))}"
     fig = figures_by_label.get(label)
     body = caption[m.end():].strip()
@@ -148,6 +155,9 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
     d = chapter_dir(ch)
     pages_dir = d / "pages"
     pages_dir.mkdir(parents=True, exist_ok=True)
+    for old in pages_dir.glob("pdf-*.md"):  # the page range can change with the manifest
+        if not meta["pdf_start"] <= int(old.stem[4:]) <= meta["pdf_end"]:
+            old.unlink()
     figures = json.loads((d / "figures" / "figures.json").read_text())
     figures_by_label = {f["label"]: f for f in figures}
     review_path = d / "equations.review.json"
@@ -185,6 +195,9 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
                 title = _spans_text(b["content"])
                 if title.strip().upper() == "APPENDIX":
                     continue  # the "## Appendix A.k." headings carry it
+                if re.sub(r"\W", "", title.lower()) == re.sub(r"\W", "", ch.title.lower()):
+                    out.append(f"# Chapter {ch.number}. {ch.title}")  # MinerU missed doc_title
+                    continue
                 out.append(_heading(title, b.get("level")))
             elif kind == "equation":
                 eq_on_page += 1
@@ -220,7 +233,14 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
                     continue
                 out += lines
             elif kind == "table":
-                out += _table_lines(b)
+                # MinerU sometimes reads a labelled drawing as a table; its caption tells.
+                caption = " ".join(_spans_text(c.get("content", [])) for c in b.get("content", [])
+                                   if isinstance(c, dict) and c.get("type", "").endswith("_caption"))
+                m = FIG_CAPTION_RE.match(caption)
+                if m:
+                    out += _figure_from_caption(caption, m, figures_by_label, used, warnings, pdf_page)
+                else:
+                    out += _table_lines(b)
             elif kind == "ref_text":
                 out.append(f"- {_spans_text(b['content'])}")
             else:  # text, list, footnotes, and anything new: keep the words

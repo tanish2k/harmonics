@@ -45,19 +45,15 @@ To obtain the desired loudness, piano strings are held at high tensions that may
 
 The basic construction of a large vertical or upright piano is shown in Fig. 12.3. Note that the hammers move horizontally to strike the strings, and most of the sound is radiated from the back side of the soundboard, unlike the grand piano in which the main radiating surface is the side with the bridge and the strings.
 
-Upright pianos vary considerably in design, depending upon their size. In full-size upright pianos, which stand 130 to $150\mathrm{cm}$ $(4\frac{1}{4}$ to 5 ft) in height, the striking mechanism or action is located some distance above the keys and connected to them mechanically by stickers. In console pianos or studio uprights, which stand about 100 to $130\mathrm{cm}$ $(3\frac{1}{4}$ to $4\frac{1}{4}$ ft) in height, the action is mounted directly over the keys without stickers. In small spinet pianos (less
+Upright pianos vary considerably in design, depending upon their size. In full-size upright pianos, which stand 130 to $150\mathrm{cm}$ $(4\frac{1}{4}$ to 5 ft) in height, the striking mechanism or action is located some distance above the keys and connected to them mechanically by stickers. In console pianos or studio uprights, which stand about 100 to $130\mathrm{cm}$ $(3\frac{1}{4}$ to $4\frac{1}{4}$ ft) in height, the action is mounted directly over the keys without stickers. In small spinet pianos (less <!-- page: book 308 / pdf 320 --> than 100 cm in height), the action is partly or completely below the keys and drop stickers transmit the key motion to the action. Construction of a console piano and a spinet are shown in Fig. 12.4 (compare to the upright in Fig. 12.3).
 
 ![Fig. 12.3](figures/fig-12-03.png)
 
 **Fig. 12.3.** Basic construction of a large upright piano. Note the diagonal orientation of the bass strings. The action is above the keys, and the cast-iron frame can be seen both above and below the keys (Reblitz, 1976).
 
-<!-- page: book 308 / pdf 320 -->
-
 ![Fig. 12.4](figures/fig-12-04.png)
 
 **Fig. 12.4.** (a) Console piano with action mounted above the keyboard. (b) Spinet with action partly below the keyboard (Reblitz, 1976).
-
-than 100 cm in height), the action is partly or completely below the keys and drop stickers transmit the key motion to the action. Construction of a console piano and a spinet are shown in Fig. 12.4 (compare to the upright in Fig. 12.3).
 
 ## 12.2. Piano Action
 
@@ -123,14 +119,14 @@ $$
 Solving for the acceleration of the touch point,
 
 $$
-a_{\mathrm{p}} = \frac{d v_{\mathrm{p}}}{d t} = \frac{F - F_{\mathrm{s}}}{0 . 054 + 0 . 012 + 0 . 240} = \frac{F - 0 . 44}{0 . 300}.
+a_{\mathrm{p}} = \frac{d v_{\mathrm{p}}}{d t} = \frac{F - F_{\mathrm{s}}}{0.054 + 0.012 + 0.240} = \frac{F - 0.44}{0.300}.
 \tag{12.2}
 $$
 
 If the applied force $F$ is kept constant, the time $T_{\mathrm{s}}$ for the key to travel the distance $s$ to the stop would be $T_{\mathrm{s}} = \sqrt{2a_{\mathrm{p}}s}$. For $s = 9 \mathrm{~mm}$, this becomes
 
 $$
-T_{\mathrm{s}} = \sqrt{\frac{2 (F - 0 . 44) (0 . 009)}{0 . 300}} = 0.245 \sqrt{F - 0 . 44}.
+T_{\mathrm{s}} = \sqrt{\frac{2 (F - 0.44) (0.009)}{0.300}} = 0.245 \sqrt{F - 0.44}.
 \tag{12.3}
 $$
 
@@ -235,7 +231,7 @@ $$
 
 $(a =$ radius, $E =$ elastic modulus, $L =$ length, and $T =$ tension).
 
-For the singly-wound and doubly-wound strings in Fig. 12.11, Sanderson
+For the singly-wound and doubly-wound strings in Fig. 12.11, Sanderson <!-- page: book 318 / pdf 330 --> (1983) gives the following formulas:
 
 ![Fig. 12.11](figures/fig-12-11.png)
 
@@ -247,10 +243,6 @@ For the singly-wound and doubly-wound strings in Fig. 12.11, Sanderson
 
 <!-- image without caption -->
 
-<!-- page: book 318 / pdf 330 -->
-
-(1983) gives the following formulas:
-
 $$
 \text{Single - wound:} \quad B = B_{\text{core}} + B_{\text{end} 1} + B_{\text{end} 2},
 \tag{12.7}
@@ -259,7 +251,7 @@ $$
 where
 
 $$
-B_{\text{end}} = 0.287 \left(\frac{D_2^2 - D_1^2}{D_2^2 + 0 . 12 d^2}\right) \left(4 \sin \frac{4 \pi L_1}{L_{\mathrm{s}}} - \sin \frac{16 \pi L_1}{L_{\mathrm{s}}}\right).
+B_{\text{end}} = 0.287 \left(\frac{D_2^2 - D_1^2}{D_2^2 + 0.12 d^2}\right) \left(4 \sin \frac{4 \pi L_1}{L_{\mathrm{s}}} - \sin \frac{16 \pi L_1}{L_{\mathrm{s}}}\right).
 $$
 
 Double-wound:
@@ -272,7 +264,7 @@ $$
 where $B_{\mathrm{end}}$ is the same as for the single-wound string.
 
 $$
-\begin{array}{r l} B_{\mathrm{step}} & = 0.287 \bigg(\frac{D_2^2 - D_1^2}{D_2^2 + 0 . 12 d^2} \bigg) \bigg(4 \sin \frac{4 \pi(L_1 + L_2)}{L_{\mathrm{s}}} - \sin \frac{16 \pi(L_1 + L_2)}{L_{\mathrm{s}}} \\ & \quad - 4 \sin \frac{4 \pi L_1}{L_{\mathrm{s}}} + \sin \frac{16 \pi L_1}{L_{\mathrm{s}}} \bigg). \end{array}
+\begin{array}{r l} B_{\mathrm{step}} & = 0.287 \bigg(\frac{D_2^2 - D_1^2}{D_2^2 + 0.12 d^2} \bigg) \bigg(4 \sin \frac{4 \pi(L_1 + L_2)}{L_{\mathrm{s}}} - \sin \frac{16 \pi(L_1 + L_2)}{L_{\mathrm{s}}} \\ & \quad - 4 \sin \frac{4 \pi L_1}{L_{\mathrm{s}}} + \sin \frac{16 \pi L_1}{L_{\mathrm{s}}} \bigg). \end{array}
 $$
 
 Scaling is the term applied to selecting the string diameters for the various notes on the piano. Figure 12.12 shows how the tension and inharmonicity might vary with note number using high-tension and low-tension scales. Note that the tension decreases as we go from unicord (one string per note) to bicord (two strings per note) to tricord (three strings per note).
@@ -301,7 +293,7 @@ Askenfelt and Jansson (1985) measured the hammer–string contact time for vario
 
 The hammer–string contact time $t_c$ ranges from about 1 ms for $C_7$ to 4 ms for $C_2$ . The contact time for the lowest note is only 20% of the period for this note, however, which is too short for the most efficient excitation of this note. Likewise, the contact time for $C_7$ , which is nearly equal to its period, is too long for most efficient excitation. $C_4$ , with $t_c \cong T/2$ , will be the most efficiently excited. Figure 12.15 gives the contact time as a percentage of the period for all the C's on a grand piano.
 
-Askenfelt and Jansson (1985) investigated the effect of hammer mass by
+Askenfelt and Jansson (1985) investigated the effect of hammer mass by <!-- page: book 321 / pdf 333 --> exciting the $C_4$ string with three hammers: the original one, a heavy bass hammer, and a light treble hammer. They obtained a longer than normal contact time with the bass hammer and a shorter than normal contact time with the treble hammer, as expected. Although the shapes of the string vibrations did not look very different for the different hammers, the sounds they produced were markedly different. The lighter, harder treble hammer, for example, produced a sound somewhat like that of a harpsichord.
 
 <!-- page: book 320 / pdf 332 -->
 
@@ -313,13 +305,9 @@ Askenfelt and Jansson (1985) investigated the effect of hammer mass by
 
 **Fig. 12.15.** Hammer–string contact time as a percentage of half-period for various notes on a grand piano (Askenfelt and Jansson, 1987).
 
-<!-- page: book 321 / pdf 333 -->
-
 ![Fig. 12.16](figures/fig-12-16.png)
 
 **Fig. 12.16.** String velocity and hammer–string contact time at various dynamic levels for the $C_4$ note on a grand piano (Askenfelt and Jansson, 1987).
-
-exciting the $C_4$ string with three hammers: the original one, a heavy bass hammer, and a light treble hammer. They obtained a longer than normal contact time with the bass hammer and a shorter than normal contact time with the treble hammer, as expected. Although the shapes of the string vibrations did not look very different for the different hammers, the sounds they produced were markedly different. The lighter, harder treble hammer, for example, produced a sound somewhat like that of a harpsichord.
 
 Figure 12.16 shows a rather clear relationship between hammer–string contact time and string velocity at different dynamic levels. That is, striking the key with greater force increases the string velocity and decreases the contact time.
 
@@ -409,19 +397,15 @@ Grand pianos have been the object of less acoustical study than upright pianos. 
 
 Acceleration and near-field sound pressure are shown as functions of frequency in Fig. 12.26. A 6-foot grand piano soundboard was tapped with a force hammer at ten different points to produce the ten superimposed spectra in each case (Suzuki, 1986). Mode shapes for the first six resonances are shown in Fig. 12.27.
 
-Kindel and Wang (1987) have compared the results of modal analysis and
+Kindel and Wang (1987) have compared the results of modal analysis and <!-- page: book 329 / pdf 341 --> finite element analysis (see Appendix A.3, Chapter 4) to measurements on a 9-ft concert grand piano (Baldwin SD-10) with two different soundboards. The mode shapes and frequencies that they observe, some of which are illustrated in Fig. 12.28, are quite similar to those in Fig. 12.27, even though the soundboards were considerably larger. The modal frequencies calculated by the finite element method were 7 to 12% greater than the measured frequencies, probably indicating that the ribs used in the finite element model were too stiff. Comparable results have been obtained by Wogram (1988) from modal analysis of a 2.9-m Bosendorfer grand piano.
 
 ![Fig. 12.26](figures/fig-12-26.png)
 
 **Fig. 12.26.** Frequency response functions for acceleration (a) and sound pressure (b) for a 6-foot grand piano soundboard. The soundboard was excited by impact at 10 different points (Suzuki, 1986).
 
-<!-- page: book 329 / pdf 341 -->
-
 ![Fig. 12.27](figures/fig-12-27.png)
 
 **Fig. 12.27.** Mode shapes for the first 6 resonances in a 6-foot grand piano soundboard: (1) $49.7\mathrm{Hz}$; (2) $76.5\mathrm{Hz}$; (3) $85.3\mathrm{Hz}$; (4) $116.1\mathrm{Hz}$; (5) $135.6\mathrm{Hz}$; (6) $161.1\mathrm{Hz}$ (Suzuki, 1986).
-
-finite element analysis (see Appendix A.3, Chapter 4) to measurements on a 9-ft concert grand piano (Baldwin SD-10) with two different soundboards. The mode shapes and frequencies that they observe, some of which are illustrated in Fig. 12.28, are quite similar to those in Fig. 12.27, even though the soundboards were considerably larger. The modal frequencies calculated by the finite element method were 7 to 12% greater than the measured frequencies, probably indicating that the ribs used in the finite element model were too stiff. Comparable results have been obtained by Wogram (1988) from modal analysis of a 2.9-m Bosendorfer grand piano.
 
 Only a few distinct resonances are observed above 200 Hz. However, near-field sound intensity patterns can provide information about the vibrational motion in this frequency range. Figure 12.29 shows relative intensity patterns at several frequencies in the range of 200–500 Hz and 2–5 kHz. The radiation efficiency is quite large at several frequencies that are not at or near resonances of the soundboard for two reasons: (1) the cancellation of sound from different areas of the soundboard surface is a factor in determining radiation efficiency; (2) the volume velocity of the soundboard vibration becomes large when two modes interfere strongly. A few areas of negative intensity occur, indicating that sound energy radiated by one part of the soundboard is being absorbed by another part (Suzuki, 1986).
 
@@ -603,17 +587,13 @@ The sound radiation pattern of a piano is largely determined by the shape of the
 
 In the low register (around $C_2$ ), the radiation is relatively symmetrical. The level behind the piano ( $180^{\circ}$ ) is actually about 5 dB greater than in front of the open lid, since the lid acts as a baffle, separating the top and bottom sides of the soundboard, which radiate in opposite phase.
 
-In the middle register, the screening effect of the lid increases. The maximum
+In the middle register, the screening effect of the lid increases. The maximum <!-- page: book 342 / pdf 354 --> radiation occurs at about $40^{\circ}$ . In the high register, the effect of the lid is even greater. The maximum radiation occurs between $15^{\circ}$ and $35^{\circ}$ . The directivity is especially high at 4000 Hz.
 
 <!-- page: book 341 / pdf 353 -->
 
 ![Fig. 12.40](figures/fig-12-40.png)
 
 **Fig. 12.40.** Radiation pattern (vertical plane) for a grand piano in the low, middle, and high registers. Note the increase in radiation between 15 and 35° in the high register when the lid is open (Meyer, 1978).
-
-<!-- page: book 342 / pdf 354 -->
-
-radiation occurs at about $40^{\circ}$ . In the high register, the effect of the lid is even greater. The maximum radiation occurs between $15^{\circ}$ and $35^{\circ}$ . The directivity is especially high at 4000 Hz.
 
 A similar effect is found in the horizontal plane (not shown). The main lobe at 0 has a half-power width of $\pm 5^{\circ}$ (Meyer, 1978).
 
