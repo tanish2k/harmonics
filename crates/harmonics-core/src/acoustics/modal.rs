@@ -76,15 +76,18 @@ impl ModalBore {
         let poles: Vec<(f64, f64)> = peaks.iter().map(|p| (w * p.frequency, p.q)).collect();
 
         // Impedance: unknowns [z_inf, a_1, b_1, ...]; output flow: [a_1, b_1, ...] (no constant).
-        let fit = |target: &[C64], with_constant: bool| -> Vec<f64> {
+        // `weight_dc`: only for the impedance, whose static value sets the operating point. The
+        // radiated sound comes from dU_out/dt, so the flow transfer at DC does not matter.
+        let fit = |target: &[C64], with_constant: bool, weight_dc: bool| -> Vec<f64> {
             let n = 2 * poles.len() + usize::from(with_constant);
             let mut a = Vec::with_capacity(2 * n_freq * n);
             let mut y = Vec::with_capacity(2 * n_freq);
             for (k, &f) in freqs.iter().enumerate() {
                 let om = w * f;
-                // The error is absolute, so the large peaks dominate. Weight the lowest
-                // frequencies strongly: they fix the static flow resistance.
-                let wt = if f < 8.0 { 50.0 } else { 1.0 };
+                // The error is absolute, so the large (playing) peaks dominate; weak peaks above
+                // the bell's cutoff are fitted loosely. The lowest frequencies get extra weight:
+                // they fix the static flow resistance.
+                let wt = if weight_dc && f < 8.0 { 50.0 } else { 1.0 };
                 let mut re_row = Vec::with_capacity(n);
                 let mut im_row = Vec::with_capacity(n);
                 if with_constant {
@@ -103,14 +106,14 @@ impl ModalBore {
             }
             least_squares(&a, 2 * n_freq, n, &y)
         };
-        let mut zc = fit(&z, true);
+        let mut zc = fit(&z, true, true);
         if zc[0] < 0.0 {
             // A negative instantaneous impedance is not physical: refit without it.
-            let mut no_const = fit(&z, false);
+            let mut no_const = fit(&z, false, true);
             no_const.insert(0, 0.0);
             zc = no_const;
         }
-        let tc = fit(&t, false);
+        let tc = fit(&t, false, false);
         let modes = poles
             .iter()
             .enumerate()
