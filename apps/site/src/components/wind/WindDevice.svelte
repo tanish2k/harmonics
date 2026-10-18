@@ -1,10 +1,11 @@
 <script lang="ts">
-  // HW 1, a playable wind instrument. The physics is instrument::WindInstrument from the Rust
-  // engine (a one-mass lip or reed valve, Bernoulli flow, and a modal bore fitted to the exact
-  // input impedance), running in an AudioWorklet. This component holds the player's controls,
-  // refits the bore when a valve or the slide moves, reads the note, and drives the displays.
+  // HW 1, a playable wind instrument with its player. The physics is instrument::WindInstrument
+  // from the Rust engine (a lip or reed valve, Bernoulli flow, a modal bore fitted to the exact
+  // input impedance, and the player's airway in series, F&R section 13.3), running in an
+  // AudioWorklet. This component holds the player's controls, refits the bore when a valve or
+  // the slide moves and the airway when the tongue moves, reads the note, and drives the displays.
   import { onDestroy, onMount, untrack } from "svelte";
-  import type { Engine, ModalFit, TunableBore, ValveParams } from "@harmonics/engine";
+  import { AIRWAY_OPTIONS, type Airway, type Engine, type ModalFit, type TunableBore, type ValveParams } from "@harmonics/engine";
   import { getEngine } from "../../lib/audio";
   import { WindAudio, type WindTrace } from "../../lib/wind-audio";
   import { noteOf, PRESET_ORDER, PRESETS, type PresetId, sectionPoints, sectionsLength, variableLength, wholeProfile } from "../../lib/instruments";
@@ -13,7 +14,8 @@
   import Fader from "./Fader.svelte";
   import Knob from "./Knob.svelte";
   import Scope from "./Scope.svelte";
-  import Stage3D, { OPENING_X, RADIUS_X } from "./Stage3D.svelte";
+  import Pad from "./Pad.svelte";
+  import Player3D, { MOTION_X, OPENING_X, type View } from "./Player3D.svelte";
 
   const TEMPERATURE = 20;
   const OPTIONS = { temperature: TEMPERATURE, radiation: "unflanged" as const, wallLosses: true };
@@ -39,6 +41,12 @@
   let volume = $state(0.7);
   /** Move the lips with the valves and the slide, as players do. */
   let follow = $state(true);
+  // The player's airway: tongue (Story's modes q1, q2), glottal area, on or off.
+  let tongue = $state({ q1: 0, q2: 0 });
+  let glottis = $state(1.0);
+  let airwayOn = $state(true);
+  let view = $state<View>("player");
+  let slow = $state(400);
 
   // Bore: the fixed parts are computed once per instrument; fits are cached by length.
   let tunable: TunableBore | null = null;
@@ -69,8 +77,22 @@
     }
     return f;
   });
+  // The airway takes about 30 ms to fit: apply the tongue and glottis a moment after they move.
+  let applied = $state({ q1: 0, q2: 0, glottis: 1.0 });
+  let applyTimer = 0;
+  $effect(() => {
+    const next = { q1: tongue.q1, q2: tongue.q2, glottis };
+    clearTimeout(applyTimer);
+    applyTimer = window.setTimeout(() => (applied = next), 90);
+  });
+  const airway = $derived<Airway | null>(engine ? engine.airway(applied.q1, applied.q2, applied.glottis) : null);
+  const tract = $derived(airwayOn && airway ? airway.modes : null);
+  const vowels = $derived(engine ? engine.airwayVowels() : []);
+  const tractPeaks = $derived(airway && engine ? engine.borePeaks(airway.profile, AIRWAY_OPTIONS, 120, 3200, false, 4).map((p) => p.frequency) : []);
+  const area = $derived(airway ? { dx: airway.areas.map(() => airway.sectionCm), area: airway.areas } : { dx: [17.5], area: [3] });
+
   const resonances = $derived(fit ? fit.frequencies : []);
-  const threshold = $derived(engine && fit ? engine.windThreshold(fit, valve, TEMPERATURE, preset.dial[0], preset.dial[1], 1.5 * preset.pressureMax) : null);
+  const threshold = $derived(engine && fit ? engine.windThreshold(fit, valve, TEMPERATURE, preset.dial[0], preset.dial[1], 1.5 * preset.pressureMax, tract) : null);
   const profile = $derived(engine ? wholeProfile(engine, preset, length) : new Float64Array());
   const soundSpeed = $derived(engine ? engine.airC(TEMPERATURE) : 343);
 
@@ -79,8 +101,10 @@
   let level = $state(0);
   let mouthPressure = $state(0);
   let trace = $state.raw<WindTrace | null>(null);
-  let slowdown = $state<number | null>(null);
   const strobe = new Strobe();
+  $effect(() => {
+    strobe.slowdown = slow;
+  });
 
   const note = $derived(pitch ? noteOf(pitch) : null);
   const lips = $derived(valve.kind === "lips");
@@ -128,6 +152,10 @@
     audio?.send(msg);
   });
   $effect(() => {
+    const msg = { type: "tract" as const, flat: tract ? tract.flat : new Float64Array([0]) };
+    audio?.send(msg);
+  });
+  $effect(() => {
     const v = volume;
     audio?.setVolume(v);
   });
@@ -149,7 +177,6 @@
     level = t.level;
     mouthPressure = t.pMouth;
     trace = t;
-    slowdown = strobe.slowdown;
   }
 
   async function ensureAudio() {
@@ -261,6 +288,22 @@
   });
 
   const kPa = (p: number) => `${(p / 1000).toFixed(p < 1000 ? 2 : 1)} kPa`;
+  /** The measured vowel nearest the tongue, for the pad's read-out. */
+  function vowelName(t: { q1: number; q2: number }): string {
+    const all = [{ name: "ə", q1: 0, q2: 0 }, ...vowels];
+    const near = all.reduce((a, b) => (Math.hypot(b.q1 - t.q1, b.q2 - t.q2) < Math.hypot(a.q1 - t.q1, a.q2 - t.q2) ? b : a));
+    return Math.hypot(near.q1 - t.q1, near.q2 - t.q2) < 1.2 ? `as in /${near.name}/` : `${t.q1.toFixed(1)}, ${t.q2.toFixed(1)}`;
+  }
+  /** Peak-to-peak mouth pressure in the latest trace (Pa). */
+  const mouthSwing = $derived.by(() => {
+    if (!trace) return 0;
+    let lo = Infinity, hi = -Infinity;
+    for (let i = trace.mouth.length - 2048; i < trace.mouth.length; i++) {
+      lo = Math.min(lo, trace.mouth[i]);
+      hi = Math.max(hi, trace.mouth[i]);
+    }
+    return hi - lo;
+  });
   const hz = (f: number) => `${f < 100 ? f.toFixed(1) : Math.round(f)} Hz`;
   const slideMarks = $derived(
     preset.control.kind === "slide" ? preset.control.positions.map((v, i) => ({ value: v, label: String(i + 1) })) : [],
@@ -284,25 +327,45 @@
   </div>
 
   <div class="hw1-window">
-    {#if engine && fit}
-      <Stage3D
+    {#if engine && fit && airway}
+      <Player3D
+        {engine}
         {preset}
         {profile}
         {valves}
-        added={length - preset.baseLength}
+        {slide}
         {strobe}
         {level}
         mouthLevel={mouthPressure / preset.pressureMax}
+        {area}
+        tractProfile={airwayOn ? airway.profile : null}
+        tractOptions={AIRWAY_OPTIONS}
+        boreOptions={OPTIONS}
         {soundSpeed}
+        {view}
       />
     {:else}
       <p class="hw1-loading">{error || "Loading the engine"}</p>
     {/if}
-    <p class="hw1-tag hw1-tag-mouth">
-      Mouth, cut through the middle. Opening drawn {OPENING_X[valve.kind]} times larger.
-      {#if slowdown}One real cycle, {Math.round(slowdown)} times slower.{/if}
+    <p class="hw1-tag">
+      {#if view === "bell"}
+        Sound in the room, in the cut plane: pressure times distance, so the waves keep their strength as they spread
+        (the real pressure falls as 1/distance). Orange is above the mean, blue below. One wavelength is {(soundSpeed / (pitch ?? 440)).toFixed(2)} m.
+      {:else}
+        Cut through the middle. {lips ? "Lip" : "Reed"} opening drawn {OPENING_X[valve.kind]} times larger, the air's sound motion {MOTION_X} times.
+        Orange air is pressure above the mean, blue below. Drag to turn, scroll to zoom.
+      {/if}
     </p>
-    <p class="hw1-tag hw1-tag-horn">Air column, unrolled. Radius drawn {RADIUS_X} times larger. Drag to turn.</p>
+  </div>
+  <div class="hw1-bar">
+    <div class="hw1-views" role="radiogroup" aria-label="View">
+      {#each [["player", "player"], ["mouth", "mouth"], ["bell", "sound"]] as [v, name] (v)}
+        <button class="key key-small" role="radio" aria-checked={view === v} onclick={() => (view = v as View)}>{name}</button>
+      {/each}
+    </div>
+    <div class="hw1-slow">
+      <Fader bind:value={slow} min={50} max={1500} label="slow motion" display={`${Math.round(slow)} times slower`} />
+    </div>
   </div>
 
   <div class="hw1-display">
@@ -385,6 +448,32 @@
       {/if}
       <p class="hw1-note-text">
         {lips ? "Tune the lips near a resonance: up and down arrow keys, or drag the dial." : "The reed sounds far below its own resonance: the bore sets the note."}
+      </p>
+    </section>
+
+    <section class="hw1-col" aria-label="Mouth">
+      <h3>mouth</h3>
+      <div class="hw1-mouth">
+        <Pad
+          bind:x={tongue.q1}
+          bind:y={tongue.q2}
+          xRange={[-6.5, 7]}
+          yRange={[-4, 3]}
+          label="tongue"
+          display={vowelName(tongue)}
+          xLabels={["front", "back"]}
+          yLabels={["round", "open"]}
+          marks={[{ x: 0, y: 0, label: "ə" }, ...vowels.map((v) => ({ x: v.q1, y: v.q2, label: v.name }))]}
+        />
+        <div class="hw1-mouth-side">
+          <button class="key key-small key-lamp" aria-pressed={airwayOn} onclick={() => (airwayOn = !airwayOn)}>
+            <i class="lamp" class:on={airwayOn}></i>airway
+          </button>
+          <Fader bind:value={glottis} min={0.1} max={2.0} label="glottis" display={`${glottis.toFixed(1)} cm²`} />
+        </div>
+      </div>
+      <p class="hw1-note-text">
+        {#if airwayOn}Airway resonances {tractPeaks.slice(0, 3).map((f) => Math.round(f)).join(", ")} Hz. Mouth pressure swings {kPa(mouthSwing)}.{:else}Airway off: an ideal reservoir, the mouth pressure stays the breath pressure.{/if}
       </p>
     </section>
 

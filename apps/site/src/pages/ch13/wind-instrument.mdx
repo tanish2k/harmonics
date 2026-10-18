@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Mdx.astro
 title: "HW 1 wind instrument"
-description: "A playable physical model of lip-driven and reed-driven wind instruments, with a slow-motion view of the lips (F&R chapters 13-15)."
+description: "A playable physical model of a wind player and instrument: airway, lips, bore and the sound in the room (F&R chapters 6-8, 13-15)."
 wide: true
 ---
 
@@ -9,10 +9,11 @@ import WindDevice from "../../components/wind/WindDevice.svelte";
 
 # HW 1 wind instrument
 
-A wind instrument is a valve that the player blows through, joined to an air column. The valve
-is the lips (brass) or a cane reed (clarinet). The air column decides which notes can sound; the
-valve decides which of them sounds. This page is a playable model of that pair. Every sample of
-sound comes from the `harmonics-core` Rust engine, in an AudioWorklet.
+A wind instrument is a valve between two air columns. Behind the valve is the player's airway:
+lungs, trachea, throat and mouth. In front of it is the instrument's bore. The valve is the lips
+(brass) or a cane reed (clarinet). This page is a playable model of all three, in one space. Every
+sample of sound comes from the `harmonics-core` Rust engine, in an AudioWorklet. The 3D view shows
+the same model: the lips move, the air moves and the sound leaves the bell as the engine computes.
 
 <WindDevice client:only="svelte" />
 
@@ -25,14 +26,18 @@ sound comes from the `harmonics-core` Rust engine, in an AudioWorklet.
    not buzz. Higher resonances need more pressure.
 4. On the trumpet, hold valve keys **1**, **2** and **3**. On the trombone, move the slide or
    press **1** to **7**. Each valve and each position adds tube, so every resonance moves down.
-5. Watch the mouth on the left. It replays one real vibration cycle of the lips, a few hundred
-   times slower. The air leaves the lips in puffs. In the narrow throat of the mouthpiece the
-   same flow moves faster.
+5. Choose **mouth**. The view replays one real vibration cycle of the lips, a few hundred times
+   slower (set it with **slow motion**). Orange particles are your breath: they leave the lips in
+   puffs and slow down in the cup. Grey particles are tracers in the air: in the instrument they
+   mostly swing back and forth with the sound, and they drift only slowly with the breath.
+6. Move the **tongue** on the pad. The markers are three vowels measured by MRI. The airway's
+   resonances change; on the didgeridoo you hear them as a formant in the drone.
+7. Choose **sound**: the waves leave the bell and fill the room.
 
 ## The model
 
-The model has three parts. Each part is one module of the engine, with tests against the book's
-equations or an independent method.
+The model has four parts. Each part is one module of the engine, with tests against the book's
+equations, measurements or an independent method.
 
 **The valve** (F&R section 13.2). The opening $x$ of the lips or the reed is one mass on a spring:
 
@@ -60,8 +65,30 @@ Each term is one mode of the air column, so the bore runs in real time as a set 
 The flow out of the bell uses the same modes. The sound at 1 m is
 $p_\mathrm{rad} = \frac{\rho}{4\pi}\,\frac{dU_\mathrm{out}}{dt}$.
 
-Each sample, the engine solves the flow and the mouthpiece pressure together (a quadratic in
-$|U|$), then advances every resonator with its exact one-step solution.
+**The player's airway** (F&R section 13.3). The breath pressure $p_b$ is set in the lungs. The
+airway between the lungs and the lips has an impedance $Z_t$, so the mouth pressure is
+$p_m = p_b - Z_t U$ (F&R Eq. 13.9), and $Z_t$ acts in series with the bore (Eq. 13.11). The airway
+is a duct of 44 sections whose areas come from MRI scans of one speaker (Story 2005 and 2008); the
+tongue pad blends the measured vowel shapes. Below the glottis an open duct of 19.5 cm stands for
+the trachea and the bronchi (Hanna et al. 2018). The walls are soft tissue: each square metre is a
+mass of 15 kg on a spring with damping (Ishizaka et al. 1975; values from Hanna et al. 2016).
+
+Each sample, the engine solves the flow, the mouthpiece pressure and the mouth pressure together
+(a quadratic in $|U|$), then advances every resonator with its exact one-step solution.
+
+## Air and sound in the 3D view
+
+In a steady note every quantity repeats once per cycle, so it is a sum of harmonics. For each
+harmonic the airway and the bore are linear: from the flow that enters them, their transfer
+matrices give the pressure and the air's velocity at every point (F&R ch. 8). The view adds the
+harmonics of the real simulated cycle:
+
+- The strip inside each duct is the acoustic pressure: orange above the mean, blue below.
+- The grey tracers move with the air: the steady flow of the breath ($U/S$, very slow in the wide
+  parts) plus the sound's back-and-forth motion, drawn 30 times larger.
+- Outside the bell, the room shows the sound as it spreads (F&R ch. 6 and 7): each harmonic of the
+  flow out of the bell radiates as a small source, with the directivity of a piston in a baffle
+  and a smooth fall-off behind the bell.
 
 ## The displays
 
@@ -91,11 +118,26 @@ The tests in `crates/harmonics-core/tests/wind.rs` and `tests/pitch.rs` measure 
 | Trumpet: resonances 2 to 8 | within 6 cents rms of a harmonic series |
 | Breath stops, or a breath of 0.001 Pa | silent (no self-oscillation) |
 | Pitch reader | within 0.5 cent on sine tones |
+| Airway: formants of Story's measured vowels | within 2-6 % of his calculated F1-F3 |
+| Airway below the glottis: Sg1-Sg3 | 492, 1369, 2265 Hz; measured 554, 1327, 2179 Hz (Lulich et al. 2012) |
+| Airway, glottis closed, seen from the lips | peaks 197, 1152, 2381, 3448 Hz; measured 210, 940, 2075, 3105 Hz (Hanna et al. 2016, other speakers) |
+| Airway while playing, glottis open | peaks at 292 and 597 Hz, inside the ranges measured in trombonists (200-325 and 513-985 Hz, Boutin et al. 2015) |
+| Trumpet with the airway, lips at 0.8 times the resonance | modes 2-4 sound +18, +14, +11 cents above their resonances; players +15 on average (Eveno et al. 2014) |
+| Trumpet: start pressure per Hz of the note | 6.0, 8.3, 11.7 Pa/Hz; players 4-8 (Fletcher and Tarnopolsky 1999) |
+| Mouth pressure swing over mouthpiece swing | 0.02-0.07; up to about a quarter in players (F&R ch. 14) |
+| Didgeridoo with the airway | drones from 0.5 to 3 kPa; players 0.8-2 kPa (Tarnopolsky et al. 2006) |
 
 ## Limits of this model
 
-- **One-mass lips sound sharp.** Real players sound within a few cents of the resonances.
-  This model sounds 20 to 40 cents above them. A two-mass lip model is the known refinement.
+- **One-mass lips.** Real lips have at least two mechanical resonances with low Q (Newton et al.
+  2008). With the lips set below the resonance this model sounds as sharp as players do, but its
+  lip Q (10) is that of artificial lips. The "swept flow" (the air the moving lips push, measured
+  as up to 45 % of the flow) makes this model sharper, so it is off by default.
+- **Airway peaks are too high while playing.** With the glottis open the model's first two peaks
+  are 5.4 and 2.2 MPa s/m³; trombonists' are 1.6 and 1.3 on average. The wall damping is fitted to
+  a closed-glottis measurement.
+- **The head is a drawing.** The airway inside it is data; the outline of the face is not. The
+  instruments' bends are drawings too: the acoustics is one-dimensional.
 - **The clarinet has no tone holes.** Tone holes come with chapter 15. Here the reed plays the
   first resonance, or a higher one when the reed is stiff and the pressure is high.
 - **High frequencies are simplified.** Above the bell's cutoff the impedance has only weak
@@ -110,3 +152,4 @@ The tests in `crates/harmonics-core/tests/wind.rs` and `tests/pitch.rs` measure 
 | Up, down | lip tension one semitone up or down (with Shift: 10 cents) |
 | 1, 2, 3 | trumpet valves (hold) |
 | 1 to 7 | trombone slide positions |
+| Arrow keys on the tongue pad | move the tongue |

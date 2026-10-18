@@ -19,7 +19,7 @@ class WindProcessor extends AudioWorkletProcessor {
     this.e = new WebAssembly.Instance(new WebAssembly.Module(wasmBytes), {}).exports;
     this.voice = this.e.wind_new(sampleRate, temperature);
     this.capacity = 128;
-    this.bufs = [0, 1, 2, 3].map(() => this.e.hm_alloc_f32(this.capacity));
+    this.bufs = [0, 1, 2, 3, 4].map(() => this.e.hm_alloc_f32(this.capacity));
     this.modesPtr = 0;
     this.modesCap = 0;
     /** @type {Float64Array | null} the bore modes in use (flat form) */
@@ -27,7 +27,7 @@ class WindProcessor extends AudioWorkletProcessor {
     /** @type {{from: Float64Array, to: Float64Array, block: number, blocks: number} | null} */
     this.glide = null;
     this.gain = 1;
-    this.rings = [0, 1, 2, 3].map(() => new Float32Array(TRACE));
+    this.rings = [0, 1, 2, 3, 4].map(() => new Float32Array(TRACE));
     this.write = 0;
     this.sincePost = 0;
     this.levelSum = 0;
@@ -65,8 +65,18 @@ class WindProcessor extends AudioWorkletProcessor {
         this.modes = to;
         break;
       }
+      case "tract": {
+        /** @type {Float64Array} */
+        const flat = msg.flat;
+        const n = Math.max(1, flat.length);
+        const ptr = e.hm_alloc_f64(n);
+        new Float64Array(e.memory.buffer, ptr, flat.length).set(flat);
+        e.wind_set_tract(this.voice, ptr, (flat.length - 1) / 6);
+        e.hm_free_f64(ptr, n);
+        break;
+      }
       case "valve":
-        e.wind_set_valve(this.voice, msg.kind === "reed" ? 1 : 0, msg.frequency, msg.q, msg.mu, msg.width, msg.restOpening);
+        e.wind_set_valve(this.voice, msg.kind === "reed" ? 1 : 0, msg.frequency, msg.q, msg.mu, msg.width, msg.restOpening, msg.sweptArea ?? 0);
         break;
       case "breath":
         e.wind_set_breath(this.voice, msg.pressure, msg.rise, msg.fall);
@@ -96,15 +106,15 @@ class WindProcessor extends AudioWorkletProcessor {
     if (n > this.capacity) {
       this.bufs.forEach((b) => e.hm_free_f32(b, this.capacity));
       this.capacity = n;
-      this.bufs = [0, 1, 2, 3].map(() => e.hm_alloc_f32(n));
+      this.bufs = [0, 1, 2, 3, 4].map(() => e.hm_alloc_f32(n));
     }
     if (this.glide) {
       this.glide.block++;
       this.setModes(this.glideNow());
       if (this.glide.block >= this.glide.blocks) this.glide = null;
     }
-    const [r, o, p, u] = this.bufs;
-    e.wind_process(this.voice, n, this.gain, r, o, p, u);
+    const [r, o, p, u, m] = this.bufs;
+    e.wind_process(this.voice, n, this.gain, r, o, p, u, m);
     const views = this.bufs.map((b) => new Float32Array(e.memory.buffer, b, n));
     const rad = views[0];
     for (let i = 0; i < n; i++) {
@@ -115,8 +125,8 @@ class WindProcessor extends AudioWorkletProcessor {
     this.levelCount += n;
     for (const channel of out) channel.set(rad);
 
-    // Trace rings: order (radiated, opening, p, u); `write` is the next index.
-    for (let k = 0; k < 4; k++) {
+    // Trace rings: order (radiated, opening, p, u, mouth); `write` is the next index.
+    for (let k = 0; k < 5; k++) {
       const ring = this.rings[k], src = views[k];
       for (let i = 0; i < n; i++) ring[(this.write + i) % TRACE] = src[i];
     }
@@ -141,6 +151,7 @@ class WindProcessor extends AudioWorkletProcessor {
           opening: ordered[1],
           p: ordered[2],
           u: ordered[3],
+          mouth: ordered[4],
           pMouth: e.wind_mouth_pressure(this.voice),
           level,
         },

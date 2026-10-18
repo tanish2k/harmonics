@@ -55,7 +55,7 @@ export const PRESETS: Record<PresetId, Preset> = {
     id: "trumpet",
     name: "Trumpet",
     about: "B♭ trumpet: a cylinder and a Bessel bell, three valves",
-    valve: lips(310),
+    valve: lips(276), // 0.8 x mode 3 (345 Hz)
     pre: [
       { shape: "cylinder", length: 0.0035, r: 0.008 }, // cup
       { shape: "cylinder", length: 0.007, r: 0.0018 }, // throat
@@ -73,8 +73,8 @@ export const PRESETS: Record<PresetId, Preset> = {
     fMax: 3000,
     dial: [60, 1300],
     valveRange: [60, 1100],
-    pressureMax: 10000,
-    pressure: 3000,
+    pressureMax: 15000,
+    pressure: 4500,
     gain: 0.4,
     finish: "metal",
   },
@@ -82,7 +82,7 @@ export const PRESETS: Record<PresetId, Preset> = {
     id: "trombone",
     name: "Trombone",
     about: "B♭ tenor trombone: a slide with seven positions",
-    valve: { ...lips(156), width: 0.012 },
+    valve: { ...lips(138), width: 0.012 }, // 0.8 x mode 3 (173 Hz)
     pre: [
       { shape: "cylinder", length: 0.009, r: 0.0125 },
       { shape: "cylinder", length: 0.008, r: 0.0033 },
@@ -109,7 +109,7 @@ export const PRESETS: Record<PresetId, Preset> = {
     id: "alphorn",
     name: "Alphorn",
     about: "Alphorn: a long cone with a wide bell",
-    valve: { ...lips(170), width: 0.012 },
+    valve: { ...lips(150), width: 0.012 }, // 0.8 x mode 4 (188 Hz)
     pre: [
       { shape: "cylinder", length: 0.006, r: 0.01 },
       { shape: "cylinder", length: 0.007, r: 0.0025 },
@@ -126,7 +126,7 @@ export const PRESETS: Record<PresetId, Preset> = {
     dial: [35, 900],
     valveRange: [35, 800],
     pressureMax: 6000,
-    pressure: 1500,
+    pressure: 2000,
     gain: 1.6,
     finish: "matte",
   },
@@ -134,7 +134,9 @@ export const PRESETS: Record<PresetId, Preset> = {
     id: "didgeridoo",
     name: "Didgeridoo",
     about: "Didgeridoo: a wide cone, 3 to 8.4 cm, no mouthpiece",
-    valve: { ...lips(76), width: 0.02 },
+    // Heavier, more damped, wider lips: with the airway they drone from 0.5 to 3 kPa, as players
+    // do at 0.8-2 kPa (Tarnopolsky et al. 2006).
+    valve: { ...lips(66), mu: 12, q: 5, width: 0.025 },
     pre: [],
     radius: 0.015,
     baseLength: 0,
@@ -143,8 +145,8 @@ export const PRESETS: Record<PresetId, Preset> = {
     fMax: 2500,
     dial: [40, 900],
     valveRange: [40, 500],
-    pressureMax: 2000,
-    pressure: 300,
+    pressureMax: 4000,
+    pressure: 1200,
     gain: 4,
     finish: "matte",
   },

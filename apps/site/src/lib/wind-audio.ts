@@ -10,7 +10,8 @@ export type WindMessage =
   | ({ type: "valve" } & ValveParams)
   | { type: "breath"; pressure: number; rise: number; fall: number }
   | { type: "noise"; level: number }
-  | { type: "gain"; gain: number };
+  | { type: "gain"; gain: number }
+  | { type: "tract"; flat: Float64Array };
 
 export interface WindTrace {
   fs: number;
@@ -22,6 +23,8 @@ export interface WindTrace {
   p: Float32Array;
   /** Flow through the valve (m^3/s). */
   u: Float32Array;
+  /** Mouth pressure behind the valve (Pa): breath pressure minus the vocal tract's response. */
+  mouth: Float32Array;
   /** Mouth pressure now (Pa). */
   pMouth: number;
   /** RMS of the output since the last trace (before the limiter). */
