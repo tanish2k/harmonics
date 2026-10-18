@@ -1,0 +1,59 @@
+---
+layout: ../../layouts/Mdx.astro
+title: "Pipe and horn lab"
+description: "Input impedance, resonances, standing waves and reflection of pipes and horns (F&R chapter 8)."
+---
+
+import BoreLab from "../../components/BoreLab.svelte";
+
+# Pipe and horn lab
+
+The air column is the resonator of every wind instrument. Its acoustics is fully described by
+the **input impedance** $Z_\mathrm{in} = p/U$ at the end where the player excites it: the ratio
+of sound pressure to volume flow at each frequency.
+
+## What sets the resonances
+
+- A reed or the player's lips is a pressure-controlled valve. It sounds at **maxima** of
+  $|Z_\mathrm{in}|$. A flute's air jet is flow-controlled. It sounds at **maxima of the admittance**
+  $1/|Z_\mathrm{in}|$. The lab shows either view.
+- A cylinder open at the far end and driven by a reed has peaks at odd multiples of $c/4L$
+  (F&R Eq. 8.25): the clarinet's odd-harmonic series. With an air jet, the same tube has all
+  multiples of $c/2L$: the flute.
+- A complete cone has peaks at all multiples of $c/2L$, like an open pipe, although it is driven
+  at its narrow end. A truncated cone moves its peaks slightly (Eq. 8.55): $kL = n\pi - \tan^{-1} kx_1$.
+- A real open end is not a perfect node: the air beyond it adds an **end correction**
+  of about $0.61a$ for a thin pipe without a flange and $8a/3\pi \approx 0.85a$ in a flange (Eqs. 8.32,
+  8.33). It also radiates more at high frequency, so the high peaks get weaker.
+- **Wall losses** in the viscous and thermal boundary layers lower the peaks and slow the wave
+  by about $1.65 \times 10^{-3} / (a\sqrt{f})$ (Eq. 8.14). Narrow bores lose more.
+- Brass instruments join a cylinder to a flaring bell. The bell's shape moves the peaks until
+  they lie close to a harmonic series (Section 8.9, Fig. 8.18). Try "Cylinder + Bessel bell" and
+  change the flare and the cylindrical fraction.
+
+## Try it
+
+1. Keep **Cylinder** and **reed or lips**. The peak table shows ratios 1 : 3 : 5 : 7. Switch the
+   driver to **air jet**: now 1 : 2 : 3 : 4. Press **Tap the bore** and **Breathe through it**.
+2. Choose **Cone**: the ratios become nearly 1 : 2 : 3 with a reed.
+3. Choose **Cylinder + Bessel bell**. Watch the "nearest harmonic" column while you move the flare ε
+   and the cylindrical part. Real brass instruments tune these peaks with the bell and the mouthpiece.
+4. Click a row to see that mode's standing wave: pressure nodes and antinodes along the bore, in 2D
+   and on the 3D bore.
+5. The reflection function shows the echo of a pulse sent into the bore. For a cylinder it is a
+   negative pulse after the round trip $2L/c$ (Eq. 8.82), smoothed by losses and radiation.
+
+<BoreLab client:only="svelte" />
+
+## How it works
+
+- `acoustics::Bore` in the Rust engine multiplies transfer matrices of cylindrical and conical
+  segments. The cone matrix is exact for spherical waves. Horns are chains of short cones.
+- Wall losses use Keefe's (1984) expansion of the boundary-layer theory behind Eqs. 8.10-8.15.
+  The open end uses the Silva et al. (2009) fit to the Levine-Schwinger solution, or the exact
+  flanged piston.
+- Tests compare the engine with the book's equations, a direct numerical solution of the wave
+  equation, and the independent openwind solver (Inria): the impedance curves agree to about
+  1 part in 100 000.
+- The sound is the bore's radiated impulse response, computed by the same engine and played or
+  convolved with noise by Web Audio.

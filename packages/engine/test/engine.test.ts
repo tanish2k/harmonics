@@ -95,3 +95,35 @@ group("SdofStepper", () => {
     s.free();
   });
 });
+
+group("bores (F&R ch. 8)", () => {
+  const o = { temperature: 20, radiation: "open" as const, wallLosses: false };
+
+  test("an ideally open, lossless cylinder has impedance peaks at odd multiples of c/4L (Eq. 8.25)", () => {
+    const L = 0.6;
+    const prof = engine.boreShape("cylinder", L, 0.01, 0.01, 0, 50);
+    const c = engine.airC(20);
+    const peaks = engine.borePeaks(prof, o, 30, 1500);
+    peaks.slice(0, 4).forEach((p, i) => expect(p.frequency / (((2 * i + 1) * c) / (4 * L))).toBeCloseTo(1, 6));
+  });
+
+  test("the reflection function of an ideal open pipe is an echo of -1 at 2L/c (Eq. 8.81)", () => {
+    const fs = 48000;
+    const c = engine.airC(20);
+    const L = (96 * c) / (2 * fs); // 96 samples
+    const r = engine.boreReflection(engine.boreShape("cylinder", L, 0.01, 0.01, 0, 10), o, fs, 1024);
+    expect(r[96]).toBeCloseTo(-1, 9);
+  });
+
+  test("impedance, field and impulse response are finite and consistent", () => {
+    const prof = engine.boreShape("bessel", 1.2, 0.006, 0.06, 0.7, 120);
+    const opts = { temperature: 20, radiation: "unflanged" as const, wallLosses: true };
+    const { re, im } = engine.boreImpedance(prof, opts, new Float64Array([100, 400]));
+    expect(re.every(Number.isFinite) && im.every(Number.isFinite)).toBe(true);
+    const field = engine.boreField(prof, opts, 300, 80);
+    expect(field[0].uAbs).toBeCloseTo(1, 9); // unit input flow
+    expect(field.length).toBeGreaterThan(40);
+    const ir = engine.boreImpulseResponse(prof, opts, 48000, 4096);
+    expect(ir.some((v) => v !== 0) && ir.every(Number.isFinite)).toBe(true);
+  });
+});

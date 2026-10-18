@@ -24,6 +24,41 @@ interface Exports {
   sdof_free_response(m: number, k: number, r: number, x0: number, v0: number, fs: number, n: number, out: number): void;
   sdof_receptance(m: number, k: number, r: number, omega: number, n: number, mag: number, phase: number): void;
   sdof_impedance(m: number, k: number, r: number, omega: number, n: number, re: number, im: number): void;
+  bore_shape(kind: number, length: number, rIn: number, rOut: number, eps: number, nOut: number, out: number): number;
+  bore_impedance(pts: number, nPts: number, temp: number, rad: number, los: number, freqs: number, n: number, re: number, im: number): void;
+  bore_peaks(pts: number, nPts: number, temp: number, rad: number, los: number, adm: number, fLo: number, fHi: number, max: number, out: number): number;
+  bore_field(pts: number, nPts: number, temp: number, rad: number, los: number, freq: number, maxRows: number, out: number): number;
+  bore_impulse_response(pts: number, nPts: number, temp: number, rad: number, los: number, fs: number, n: number, out: number): void;
+  bore_reflection(pts: number, nPts: number, temp: number, rad: number, los: number, fs: number, n: number, out: number): void;
+  bore_z0(temp: number, rIn: number): number;
+  air_c(temp: number): number;
+}
+
+export type Radiation = "closed" | "open" | "unflanged" | "flanged";
+export type ShapeKind = "cylinder" | "cone" | "exponential" | "bessel";
+
+/** Acoustic conditions of a bore computation (F&R ch. 8). */
+export interface BoreOptions {
+  temperature: number;
+  radiation: Radiation;
+  wallLosses: boolean;
+}
+
+const RADIATION_CODE: Record<Radiation, number> = { closed: 0, open: 1, unflanged: 2, flanged: 3 };
+const SHAPE_CODE: Record<ShapeKind, number> = { cylinder: 0, cone: 1, exponential: 2, bessel: 3 };
+
+export interface Peak {
+  frequency: number;
+  height: number;
+  q: number;
+}
+
+export interface FieldRow {
+  x: number;
+  pAbs: number;
+  pArg: number;
+  uAbs: number;
+  uArg: number;
 }
 
 export class Engine {
@@ -45,6 +80,84 @@ export class Engine {
     } finally {
       ptrs.forEach((p) => e.hm_free_f64(p, n));
     }
+  }
+
+  /** Copy `data` into fresh f64 buffers, run `fn` with their pointers, free them. */
+  private withInputs<T>(data: Float64Array[], outSizes: number[], fn: (inPtrs: number[], outPtrs: number[]) => T): { result: T; outs: Float64Array[] } {
+    const e = this.exports;
+    const ins = data.map((d) => {
+      const ptr = e.hm_alloc_f64(Math.max(1, d.length));
+      new Float64Array(e.memory.buffer, ptr, d.length).set(d);
+      return ptr;
+    });
+    const outs = outSizes.map((n) => e.hm_alloc_f64(Math.max(1, n)));
+    try {
+      const result = fn(ins, outs);
+      return { result, outs: outs.map((ptr, i) => new Float64Array(e.memory.buffer, ptr, outSizes[i]).slice()) };
+    } finally {
+      ins.forEach((ptr, i) => e.hm_free_f64(ptr, Math.max(1, data[i].length)));
+      outs.forEach((ptr, i) => e.hm_free_f64(ptr, Math.max(1, outSizes[i])));
+    }
+  }
+
+  /** Profile points (x0, r0, x1, r1, ...) of a standard bore shape (F&R Eqs. 8.48, 8.58). */
+  boreShape(kind: ShapeKind, length: number, rIn: number, rOut: number, epsilon = 0.7, n = 200): Float64Array {
+    const { result, outs } = this.withInputs([], [2 * n], (_, [out]) =>
+      this.exports.bore_shape(SHAPE_CODE[kind], length, rIn, rOut, epsilon, n, out),
+    );
+    return outs[0].subarray(0, 2 * result);
+  }
+
+  /** Input impedance (Pa s/m^3) of a profile at frequencies in Hz (F&R Eqs. 8.23, 8.51). */
+  boreImpedance(profile: Float64Array, o: BoreOptions, freqs: Float64Array): { re: Float64Array; im: Float64Array } {
+    const n = freqs.length;
+    const { outs } = this.withInputs([profile, freqs], [n, n], ([pts, f], [re, im]) =>
+      this.exports.bore_impedance(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, f, n, re, im),
+    );
+    return { re: outs[0], im: outs[1] };
+  }
+
+  /** Peaks of |Z_in| (or of the admittance |1/Z_in|) with their Q. */
+  borePeaks(profile: Float64Array, o: BoreOptions, fLo: number, fHi: number, admittance = false, max = 24): Peak[] {
+    const { result, outs } = this.withInputs([profile], [3 * max], ([pts], [out]) =>
+      this.exports.bore_peaks(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, +admittance, fLo, fHi, max, out),
+    );
+    return Array.from({ length: result }, (_, i) => ({ frequency: outs[0][3 * i], height: outs[0][3 * i + 1], q: outs[0][3 * i + 2] }));
+  }
+
+  /** Pressure and flow along the bore for unit input flow at `freq` (standing waves). */
+  boreField(profile: Float64Array, o: BoreOptions, freq: number, maxRows = 200): FieldRow[] {
+    const { result, outs } = this.withInputs([profile], [5 * maxRows], ([pts], [out]) =>
+      this.exports.bore_field(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, freq, maxRows, out),
+    );
+    const v = outs[0];
+    return Array.from({ length: result }, (_, i) => ({ x: v[5 * i], pAbs: v[5 * i + 1], pArg: v[5 * i + 2], uAbs: v[5 * i + 3], uArg: v[5 * i + 4] }));
+  }
+
+  /** Far-field pressure for a unit flow impulse at the input: the "tap" sound. n is a power of two. */
+  boreImpulseResponse(profile: Float64Array, o: BoreOptions, fs: number, n: number): Float64Array {
+    const { outs } = this.withInputs([profile], [n], ([pts], [out]) =>
+      this.exports.bore_impulse_response(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fs, n, out),
+    );
+    return outs[0];
+  }
+
+  /** Reflection function r(t) at the input (F&R Eqs. 8.77-8.82). n is a power of two. */
+  boreReflection(profile: Float64Array, o: BoreOptions, fs: number, n: number): Float64Array {
+    const { outs } = this.withInputs([profile], [n], ([pts], [out]) =>
+      this.exports.bore_reflection(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fs, n, out),
+    );
+    return outs[0];
+  }
+
+  /** rho c / S at the input radius. */
+  boreZ0(temperature: number, rIn: number): number {
+    return this.exports.bore_z0(temperature, rIn);
+  }
+
+  /** Speed of sound (m/s) at a temperature. */
+  airC(temperature: number): number {
+    return this.exports.air_c(temperature);
   }
 
   /** A stepper of the same voice the AudioWorklet runs, for animations on the main thread. */

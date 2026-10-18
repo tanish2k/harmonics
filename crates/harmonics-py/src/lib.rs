@@ -249,6 +249,36 @@ fn air(temperature: f64) -> (f64, f64, f64, f64, f64) {
     (a.rho, a.c, a.eta, a.gamma, a.nu)
 }
 
+/// Wall-loss propagation in a tube (F&R Eqs. 8.10-8.15): (r_v, alpha 1/m, v/c, Re z, Im z) per frequency.
+#[pyfunction]
+#[pyo3(signature = (freqs, radius, temperature=26.85))]
+fn propagation(freqs: Vec<f64>, radius: f64, temperature: f64) -> Vec<(f64, f64, f64, f64, f64)> {
+    let a = Air::at(temperature);
+    freqs
+        .iter()
+        .map(|&f| {
+            let w = 2.0 * std::f64::consts::PI * f;
+            let (g, z) = harmonics_core::acoustics::losses::propagation(&a, Losses::Keefe, w, radius);
+            (a.r_v(w, radius), g.re, w / g.im / a.c, z.re, z.im)
+        })
+        .collect()
+}
+
+/// Radiation impedance Z / (rho c / S) at ka values for an end type: (real, imaginary).
+#[pyfunction]
+fn radiation_impedance(ka: Vec<f64>, kind: &str) -> PyResult<(Vec<f64>, Vec<f64>)> {
+    let (a, r) = (Air::at(20.0), 0.01);
+    let rad = radiation(kind)?;
+    let z0 = a.rho_c() / (std::f64::consts::PI * r * r);
+    Ok(ka
+        .iter()
+        .map(|&x| match rad.load(&a, x / r * a.c, r) {
+            harmonics_core::acoustics::Load::Impedance(z) => (z.re / z0, z.im / z0),
+            harmonics_core::acoustics::Load::Infinite => (f64::INFINITY, f64::INFINITY),
+        })
+        .unzip())
+}
+
 #[pyfunction]
 fn bessel_j1(x: Vec<f64>) -> Vec<f64> {
     x.into_iter().map(harmonics_core::special::bessel_j1).collect()
@@ -264,6 +294,8 @@ fn harmonics_engine(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_class::<PySdof>()?;
     m.add_class::<PyBore>()?;
     m.add_function(wrap_pyfunction!(air, m)?)?;
+    m.add_function(wrap_pyfunction!(propagation, m)?)?;
+    m.add_function(wrap_pyfunction!(radiation_impedance, m)?)?;
     m.add_function(wrap_pyfunction!(bessel_j1, m)?)?;
     m.add_function(wrap_pyfunction!(struve_h1, m)?)?;
     m.add_function(wrap_pyfunction!(free_displacement, m)?)?;

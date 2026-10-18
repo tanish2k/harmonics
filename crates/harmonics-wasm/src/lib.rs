@@ -226,3 +226,164 @@ pub unsafe extern "C" fn sdof_impedance(
         im[i] = z.im;
     }
 }
+
+// ---- bores: pipes and horns (F&R ch. 8) ---------------------------------------------------
+//
+// A bore is passed as `n_points` (x, r) pairs (f64, metres), x increasing: a piecewise-linear
+// profile. `radiation`: 0 closed, 1 ideal open, 2 unflanged, 3 flanged. `losses`: 0 none,
+// 1 Keefe wall losses. Cones longer than 5 mm are split so the losses follow the radius.
+
+use harmonics_core::acoustics::{Air, Bore, Losses, Radiation};
+use harmonics_core::analysis::resonance;
+use std::f64::consts::PI;
+
+unsafe fn bore_from(points: *const f64, n_points: usize) -> Bore {
+    let p = std::slice::from_raw_parts(points, 2 * n_points);
+    let pts: Vec<(f64, f64)> = p.chunks(2).map(|c| (c[0], c[1].max(1e-5))).collect();
+    Bore::from_points(&pts).subdivided(0.005)
+}
+
+fn rad(code: u32) -> Radiation {
+    match code {
+        0 => Radiation::Closed,
+        1 => Radiation::Open,
+        3 => Radiation::Flanged,
+        _ => Radiation::Unflanged,
+    }
+}
+
+fn los(code: u32) -> Losses {
+    if code == 0 { Losses::None } else { Losses::Keefe }
+}
+
+/// Points (x, r) of a standard shape into `out` (2 * n_out f64); returns the number of points.
+/// kind: 0 cylinder, 1 cone, 2 exponential, 3 Bessel (exponent `epsilon`, F&R Eq. 8.58).
+/// # Safety
+/// `out` points to 2 * n_out writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn bore_shape(kind: u32, length: f64, r_in: f64, r_out: f64, epsilon: f64, n_out: usize, out: *mut f64) -> usize {
+    let n = n_out.max(2) - 1;
+    let bore = match kind {
+        0 => Bore::cylinder(length, r_in).subdivided(length / n as f64),
+        1 => Bore::cone(length, r_in, r_out).subdivided(length / n as f64),
+        2 => Bore::exponential(length, r_in, r_out, n),
+        _ => Bore::bessel(length, r_in, r_out, epsilon.max(0.05), n),
+    };
+    let out = std::slice::from_raw_parts_mut(out, 2 * n_out);
+    let mut x = 0.0;
+    out[0] = 0.0;
+    out[1] = bore.input_radius();
+    for (i, s) in bore.segments.iter().enumerate().take(n_out - 1) {
+        x += s.length;
+        out[2 * (i + 1)] = x;
+        out[2 * (i + 1) + 1] = s.r_out;
+    }
+    bore.segments.len().min(n_out - 1) + 1
+}
+
+/// Input impedance at `n_freqs` frequencies (Hz) into `re` and `im` (Pa s / m^3).
+/// # Safety
+/// Pointers to the stated numbers of f64.
+#[no_mangle]
+pub unsafe extern "C" fn bore_impedance(
+    points: *const f64, n_points: usize, temperature: f64, radiation: u32, losses: u32,
+    freqs: *const f64, n_freqs: usize, re: *mut f64, im: *mut f64,
+) {
+    let bore = bore_from(points, n_points);
+    let air = Air::at(temperature);
+    let f = std::slice::from_raw_parts(freqs, n_freqs);
+    let (re, im) = (std::slice::from_raw_parts_mut(re, n_freqs), std::slice::from_raw_parts_mut(im, n_freqs));
+    for i in 0..n_freqs {
+        let z = bore.input_impedance(&air, los(losses), rad(radiation), 2.0 * PI * f[i]);
+        re[i] = z.re;
+        im[i] = z.im;
+    }
+}
+
+/// Maxima of |Z_in| (admittance = 0) or of |1/Z_in| (admittance = 1) between f_lo and f_hi:
+/// up to `max_peaks` (frequency, height, Q) triples into `out`. Returns the number found.
+/// # Safety
+/// `out` points to 3 * max_peaks writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn bore_peaks(
+    points: *const f64, n_points: usize, temperature: f64, radiation: u32, losses: u32,
+    admittance: u32, f_lo: f64, f_hi: f64, max_peaks: usize, out: *mut f64,
+) -> usize {
+    let bore = bore_from(points, n_points);
+    let air = Air::at(temperature);
+    let (r, l) = (rad(radiation), los(losses));
+    let mag = |f: f64| {
+        let z = bore.input_impedance(&air, l, r, 2.0 * PI * f).abs();
+        if admittance != 0 { 1.0 / z } else { z }
+    };
+    let found = resonance::peaks(mag, f_lo, f_hi, 3000);
+    let out = std::slice::from_raw_parts_mut(out, 3 * max_peaks);
+    for (i, p) in found.iter().take(max_peaks).enumerate() {
+        out[3 * i] = p.frequency;
+        out[3 * i + 1] = p.magnitude;
+        out[3 * i + 2] = p.q;
+    }
+    found.len().min(max_peaks)
+}
+
+/// Pressure and flow along the bore for unit input flow at `freq`: up to `max_rows` rows of
+/// (x, |p|, arg p, |U|, arg U) into `out`. Returns the number of rows.
+/// # Safety
+/// `out` points to 5 * max_rows writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn bore_field(
+    points: *const f64, n_points: usize, temperature: f64, radiation: u32, losses: u32,
+    freq: f64, max_rows: usize, out: *mut f64,
+) -> usize {
+    let bore = bore_from(points, n_points);
+    let rows = bore.field(&Air::at(temperature), los(losses), rad(radiation), 2.0 * PI * freq, 1);
+    let step = (rows.len() as f64 / max_rows as f64).ceil().max(1.0) as usize;
+    let out = std::slice::from_raw_parts_mut(out, 5 * max_rows);
+    let mut n = 0;
+    for (x, p, u) in rows.iter().step_by(step).chain(rows.last()) {
+        if n == max_rows {
+            break;
+        }
+        out[5 * n..5 * n + 5].copy_from_slice(&[*x, p.abs(), p.arg(), u.abs(), u.arg()]);
+        n += 1;
+    }
+    n
+}
+
+/// Radiated far-field pressure for a unit flow impulse at the input: `n` samples at `fs`.
+/// # Safety
+/// `out` points to n writable f64; n must be a power of two.
+#[no_mangle]
+pub unsafe extern "C" fn bore_impulse_response(
+    points: *const f64, n_points: usize, temperature: f64, radiation: u32, losses: u32,
+    fs: f64, n: usize, out: *mut f64,
+) {
+    let bore = bore_from(points, n_points);
+    let ir = bore.radiated_impulse_response(&Air::at(temperature), los(losses), rad(radiation), fs, n);
+    std::slice::from_raw_parts_mut(out, n).copy_from_slice(&ir);
+}
+
+/// Reflection function r(t) at the input (F&R Eqs. 8.77-8.82): `n` samples at `fs`.
+/// # Safety
+/// `out` points to n writable f64; n must be a power of two.
+#[no_mangle]
+pub unsafe extern "C" fn bore_reflection(
+    points: *const f64, n_points: usize, temperature: f64, radiation: u32, losses: u32,
+    fs: f64, n: usize, out: *mut f64,
+) {
+    let bore = bore_from(points, n_points);
+    let r = bore.reflection_function(&Air::at(temperature), los(losses), rad(radiation), fs, n);
+    std::slice::from_raw_parts_mut(out, n).copy_from_slice(&r);
+}
+
+/// Characteristic impedance rho c / S of the input, for normalising Z_in.
+#[no_mangle]
+pub extern "C" fn bore_z0(temperature: f64, r_in: f64) -> f64 {
+    Air::at(temperature).rho_c() / (PI * r_in * r_in)
+}
+
+/// Speed of sound at a temperature.
+#[no_mangle]
+pub extern "C" fn air_c(temperature: f64) -> f64 {
+    Air::at(temperature).c
+}
