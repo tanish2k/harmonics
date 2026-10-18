@@ -91,7 +91,9 @@ def assemble_chapter(ch: Chapter, meta: dict, pages_by_pdf: dict[int, dict]) -> 
     dups = sorted({t for t in tags if tags.count(t) > 1})
     if dups:
         warnings.append(f"duplicate equation tags: {dups}")
-    main = [t for t in tags if not t.startswith("A")]
+    # Order check on this chapter's plain numbers only: the book also has primed
+    # variants ("3.18'") and re-prints from other chapters ("2.73'").
+    main = [t for t in tags if re.fullmatch(rf"{ch.number}\.\d+[a-z]?", t)]
     if main != sorted(main, key=_tag_key):
         warnings.append("equation tags are out of order")
     figs_path = d / "figures" / "figures.json"
