@@ -159,6 +159,7 @@ $$
 \tilde{a} = - \omega_0^2 \tilde{A} e^{j \omega_0 t} = - \omega_0^2 \tilde{x}.
 \tag{1.12}
 $$
+<!-- note: i -> j in the exponent -->
 
 Each of these complex quantities can be thought of as a rotating vector or phasor rotating in the complex plane with angular velocity $\omega_0$ , as shown in Fig. 1.3. The real time dependence of each quantity can be obtained from the projection on the real axis of the corresponding complex quantities as they rotate with angular velocity $\omega_0$ .
 
@@ -386,6 +387,7 @@ $$
 (\gamma^2 + 2 \alpha \gamma + \omega_0^2) \widetilde{A} e^{\gamma t} = 0.
 \tag{1.33}
 $$
+<!-- note: square belongs on omega_0, not on the bracket -->
 
 This requires that $\gamma^2 + 2\alpha \gamma + \omega_0^2 = 0$ or that
 
@@ -514,14 +516,14 @@ Note that the smaller the neck diameter, the lower the natural frequency of vibr
 The Helmholtz resonator in Fig. 1.7(c) has no neck to delineate the vibrating mass, but the effective length can be estimated by taking twice the “end correction” of a flanged tube (which is $8/3\pi \cong 0.85$ times the radius a). Thus,
 
 $$
-m = \rho S L = \rho(\pi a^2) \left(\frac{1 6 a}{3 \pi}\right) = 5. 3 3 \rho a^3.
+m = \rho S L = \rho(\pi a^2) \left(\frac{16 a}{3 \pi}\right) = 5.33 \rho a^3.
 \tag{1.46}
 $$
 
 The natural frequency of a neckless Helmholtz resonator with a large face is thus expressed as
 
 $$
-f_0 = \frac{c}{2 \pi} \sqrt{\frac{1 . 8 5 a}{V}}.
+f_0 = \frac{c}{2 \pi} \sqrt{\frac{1 . 85 a}{V}}.
 \tag{1.47}
 $$
 
@@ -599,11 +601,11 @@ Several combinations of masses and springs are shown in Fig. 1.9, along with the
 
 ### 1.6.6. Longitudinal and Transverse Oscillations of a Mass-Spring System
 
-Consider the vibrating system shown in Fig. 1.10. Each spring has a spring constant $K$, a relaxed length $a_0$, and a stretched length $a$. Thus, each spring exerts a tension $K(a - a_0)$ on the mass when it is in its equilibrium position
+Consider the vibrating system shown in Fig. 1.10. Each spring has a spring constant $K$, a relaxed length $a_0$, and a stretched length $a$. Thus, each spring exerts a tension $K(a - a_0)$ on the mass when it is in its equilibrium position <!-- page: book 16 / pdf 31 --> $(x = 0)$. When the mass is displaced a distance $x$, the net restoring force is the difference between the two tensions:
 
 ![Fig. 1.10](figures/fig-1-10.png)
 
-**Fig. 1.10.** Longitudinal (a) and transverse (b) oscillations of a mass–spring system. <!-- page: book 16 / pdf 31 --> $(x = 0)$. When the mass is displaced a distance $x$, the net restoring force is the difference between the two tensions:
+**Fig. 1.10.** Longitudinal (a) and transverse (b) oscillations of a mass–spring system.
 
 $$
 F_x = K (a - x - a_0) - K (a + x - a_0) = - 2 K x.
@@ -663,6 +665,7 @@ $$
 m \ddot{\tilde{x}} + R \dot{\tilde{x}} + K \tilde{x} = F e^{j \omega t}.
 \tag{1.58}
 $$
+<!-- note: double dot and dot over x-tilde lost; i -> j (F has no tilde in print) -->
 
 Since this equation is linear in x and the right-hand side is a harmonic function with angular frequency $\omega$ , in the steady state the left-hand side should be harmonic with the same frequency. Thus, we replace $\tilde{x}$ by $\widetilde{A}e^{j\omega t}$ and obtain
 
@@ -745,11 +748,11 @@ When a driving force is first applied to an oscillator, the motion can be quite 
 
 In Section 1.5, the $Q$ factor was defined by the equation $Q = \omega_0 / 2\alpha = \omega_0\tau / 2$, where $\tau$ is the time required for the amplitude of a free damped oscillator to decrease to $1 / e (= 0.37)$ of its initial value. Thus, the decay time $\tau$ encompasses $Q / \pi$ cycles of vibration. For $Q = 10$, for example, the amplitude falls to $37\%$ of its initial value in just over three cycles, and it reaches $14\%$ after six cycles, as shown in Fig. 1.14.
 
-If we suddenly apply a sinusoidal excitation with frequency $f$ to an oscillator at rest, we observe aspects of both the impulsive response illustrated in Fig. 1.14 and the steady-state response discussed in Section 1.7. The shock of the start of the vibration excites the natural oscillation of the system with frequency $f_0$, and this dies away with a characteristic decay time $\tau$. Simultaneously, there is present the forced oscillation at frequency $f$, and the resulting motion is a superposition of these two components. The simplest case is that in which the exciting frequency $f$ is the same as the resonance
+If we suddenly apply a sinusoidal excitation with frequency $f$ to an oscillator at rest, we observe aspects of both the impulsive response illustrated in Fig. 1.14 and the steady-state response discussed in Section 1.7. The shock of the start of the vibration excites the natural oscillation of the system with frequency $f_0$, and this dies away with a characteristic decay time $\tau$. Simultaneously, there is present the forced oscillation at frequency $f$, and the resulting motion is a superposition of these two components. The simplest case is that in which the exciting frequency $f$ is the same as the resonance <!-- page: book 21 / pdf 36 --> frequency $f_0$, for the whole motion then builds steadily toward its final amplitude with time constant $\tau$. More generally, however, we expect to see the presence of both frequencies $f$ and $f_0$ during the duration $\tau$ of the attack transient and, if $f$ is close to $f_0$, these may combine to produce beats at frequency $|f - f_0|$. These possibilities are illustrated in Fig. 1.15.
 
 ![Fig. 1.14](figures/fig-1-14.png)
 
-**Fig. 1.14.** Response of a damped oscillator (Q = 10) to impulsive excitation (by the application of a large force for a very short time, for example). The amplitude falls to 37% of its initial value in time $\tau$ , which corresponds to $Q/\pi$ cycles. <!-- page: book 21 / pdf 36 --> frequency $f_0$, for the whole motion then builds steadily toward its final amplitude with time constant $\tau$. More generally, however, we expect to see the presence of both frequencies $f$ and $f_0$ during the duration $\tau$ of the attack transient and, if $f$ is close to $f_0$, these may combine to produce beats at frequency $|f - f_0|$. These possibilities are illustrated in Fig. 1.15.
+**Fig. 1.14.** Response of a damped oscillator (Q = 10) to impulsive excitation (by the application of a large force for a very short time, for example). The amplitude falls to 37% of its initial value in time $\tau$ , which corresponds to $Q/\pi$ cycles.
 
 ![Fig. 1.15](figures/fig-1-15.png)
 
@@ -899,14 +902,15 @@ $$
 \left| \begin{array}{cc} \omega^2 - 2 \omega_0^2 & \omega_0^2 \\ \omega_0^2 & \omega^2 - 2 \omega_0^2 \end{array} \right| = 0 = \omega^4 - 4 \omega_0^2 \omega^2 + 4 \omega_0^4 - \omega_0^4,
 \tag{1.74}
 $$
+<!-- note: spurious \boxed frame removed (no box in print) -->
 
 from which $\omega^2 = 2\omega_0^2 \pm \omega_0^2$ and $\omega = \omega_0, \sqrt{3}\omega_0$.
 
-It is easy to deduce the nature of these normal modes. The one with angular frequency $\omega_0 (= K / m)$ describes the two masses moving together in the same
+It is easy to deduce the nature of these normal modes. The one with angular frequency $\omega_0 (= K / m)$ describes the two masses moving together in the same <!-- page: book 26 / pdf 41 --> direction $(x_1 = x_2)$ so that the center spring is not stretched. Thus, each mass is acted on by one spring, and the frequency is the same as the one-mass system in Fig. 1.1. The normal mode of higher frequency $\sqrt{3}\omega_0$ consists of the masses moving in opposite directions $(x_1 = -x_2)$, so that the center spring is stretched twice as much as either of the end springs.
 
 ![Fig. 1.20](figures/fig-1-20.png)
 
-**Fig. 1.20.** Oscillating systems consisting of two masses and three springs. In (a) the masses move in a line; in (b) they move in a plane, so transverse oscillations are possible as well as longitudinal oscillations. <!-- page: book 26 / pdf 41 --> direction $(x_1 = x_2)$ so that the center spring is not stretched. Thus, each mass is acted on by one spring, and the frequency is the same as the one-mass system in Fig. 1.1. The normal mode of higher frequency $\sqrt{3}\omega_0$ consists of the masses moving in opposite directions $(x_1 = -x_2)$, so that the center spring is stretched twice as much as either of the end springs.
+**Fig. 1.20.** Oscillating systems consisting of two masses and three springs. In (a) the masses move in a line; in (b) they move in a plane, so transverse oscillations are possible as well as longitudinal oscillations.
 
 This result can be obtained in a more formal way by substituting each value of $\omega$ into the Eq. (1.73), in turn, and solving for $A_1$ and $A_2$:
 
@@ -963,7 +967,7 @@ $$
 Integration of Eq. (1.78) gives
 
 $$
-x_2 = \left(\frac{K A}{m \omega^2} + \frac{3 b A^3}{4 m \omega^2} + \frac{F_0}{m \omega^2}\right) \cos \omega t + \frac{b A^3}{3 6 m \omega^2} \cos 3 \omega t.
+x_2 = \left(\frac{K A}{m \omega^2} + \frac{3 b A^3}{4 m \omega^2} + \frac{F_0}{m \omega^2}\right) \cos \omega t + \frac{b A^3}{36 m \omega^2} \cos 3 \omega t.
 \tag{1.79}
 $$
 
@@ -1045,6 +1049,7 @@ Comparison with Eq. (1.3) gives the relationships
 $$
 \begin{array}{l} B = A \cos \phi , \\ C = - A \sin \phi , \end{array}
 $$
+<!-- note: spurious \left| \right| bars removed (no bars in print) -->
 
 and
 

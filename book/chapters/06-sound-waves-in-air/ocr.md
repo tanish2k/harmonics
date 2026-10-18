@@ -560,42 +560,7 @@ pressure p at frequency w is applied to one end only and we calculate the
 resulting volume flow. If S is the cross section and L the length of the tube,
 then the enclosed air behaves like a simple slug of air of mass pLS under the
 
-<!-- page: book 152 / pdf 165 -->
-
-and the acoustic impedance of the cavity is
-Zc = (p~2)j~ (6.57)
-By analogy with the electrical case, such an impedance is capacitive or, more
-properly, compliant. The compliance is Vjpc 2 •
-The third case we consider is acoustic flow through a perforated plate or
-a plug of wool fiber, the dimensions ofthe passages of which are small, ideally
-less than the boundary layer thicknesses bv and bt defined in Eq. (6.44). The
-flow is then dominated by viscous and thermal losses and is in phase with
-the driving pressure, so that
-p=RU, (6.58)
-where R is determined by the number, size, and length of the aperture channels.
-For this case,
-Zr= R, (6.59)
-and the behavior is simply resistive.
-All common small acoustic components can be described by a combination
-of Ztube, Zcavity, and Zresist. To illustrate this, we consider two configurations
-of a simple combination of the three elements in the form of a Helmholtz
-resonator, as shown in Fig. 6.3. This was discussed briefly in Section 1.6.2.
-In Fig. 6.3(a), the resonator is driven by an external sound wave, while in
-Fig. 6.3(b), it is driven by the motion of a part of the wall. In each case, we
-U,p, U
-t ~
-s
-U, = -dV
-(a) (b)
-(c) (d)
-Fig. 6.3. Two versions of the Helmholtz resonator. In (a), the resonator is excited by
-an external acoustic wave of pressure PI' while in (b), it is excited by the motion of a
-small piston of area SI' The network describing case (a) is shown in (c), and the network
-describing case (b) is shown in (d).
-
-![Fig. 6.3](figures/fig-6-03.png)
-
-<!-- page: book 153 / pdf 166 -->
+<!-- page: book 152 / pdf 166 -->
 
 action of a force pS, so that we write
 or
@@ -638,6 +603,41 @@ _ pe 2 f d _ (pe 2 ) U
 p - V U t - V jw'
 (6.55)
 (6.56)
+
+<!-- page: book 153 / pdf 165 -->
+
+and the acoustic impedance of the cavity is
+Zc = (p~2)j~ (6.57)
+By analogy with the electrical case, such an impedance is capacitive or, more
+properly, compliant. The compliance is Vjpc 2 •
+The third case we consider is acoustic flow through a perforated plate or
+a plug of wool fiber, the dimensions ofthe passages of which are small, ideally
+less than the boundary layer thicknesses bv and bt defined in Eq. (6.44). The
+flow is then dominated by viscous and thermal losses and is in phase with
+the driving pressure, so that
+p=RU, (6.58)
+where R is determined by the number, size, and length of the aperture channels.
+For this case,
+Zr= R, (6.59)
+and the behavior is simply resistive.
+All common small acoustic components can be described by a combination
+of Ztube, Zcavity, and Zresist. To illustrate this, we consider two configurations
+of a simple combination of the three elements in the form of a Helmholtz
+resonator, as shown in Fig. 6.3. This was discussed briefly in Section 1.6.2.
+In Fig. 6.3(a), the resonator is driven by an external sound wave, while in
+Fig. 6.3(b), it is driven by the motion of a part of the wall. In each case, we
+U,p, U
+t ~
+s
+U, = -dV
+(a) (b)
+(c) (d)
+Fig. 6.3. Two versions of the Helmholtz resonator. In (a), the resonator is excited by
+an external acoustic wave of pressure PI' while in (b), it is excited by the motion of a
+small piston of area SI' The network describing case (a) is shown in (c), and the network
+describing case (b) is shown in (d).
+
+![Fig. 6.3](figures/fig-6-03.png)
 
 <!-- page: book 154 / pdf 167 -->
 

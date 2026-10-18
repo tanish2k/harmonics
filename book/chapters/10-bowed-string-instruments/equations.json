@@ -1,0 +1,86 @@
+[
+  {
+    "tag": "10.1",
+    "latex": "y (x, t) = \\sum_{n = 1}^{\\infty} a_n \\sin \\frac{n \\pi x}{L} \\sin n \\omega t.",
+    "book_page": 239,
+    "pdf_page": 251,
+    "section": "10.4. Motion of Bowed Strings"
+  },
+  {
+    "tag": "10.2",
+    "latex": "y_{\\mathrm{m}} = \\frac{1}{8 f} \\frac{v_{\\mathrm{b}}}{x_{\\mathrm{b}}} \\quad \\text{and} \\quad F_{\\mathrm{m}} = \\mu c \\frac{v_{\\mathrm{b}}}{x_{\\mathrm{b}}}.",
+    "book_page": 242,
+    "pdf_page": 254,
+    "section": "10.4.2. Bowing Speed and Bowing Force"
+  },
+  {
+    "tag": "2.75",
+    "latex": "c_{\\mathrm{T}} = \\sqrt{\\frac{G K_{\\mathrm{T}}}{\\rho I}},",
+    "book_page": 245,
+    "pdf_page": 257,
+    "section": "10.4.4. Longitudinal and Torsional Motion"
+  },
+  {
+    "tag": "10.3",
+    "latex": "c_{\\mathrm{T}} = \\sqrt{\\frac{G}{\\rho}}.",
+    "book_page": 245,
+    "pdf_page": 257,
+    "section": "10.4.4. Longitudinal and Torsional Motion"
+  },
+  {
+    "tag": "2.76",
+    "latex": "G = \\frac{E}{2 (1 + \\nu)},",
+    "book_page": 245,
+    "pdf_page": 257,
+    "section": "10.4.4. Longitudinal and Torsional Motion"
+  },
+  {
+    "tag": "10.4",
+    "latex": "v_{\\mathrm{s}} = v_{\\mathrm{b}} - \\omega a,",
+    "book_page": 246,
+    "pdf_page": 258,
+    "section": "10.4.5. Physical Properties of Commercial Strings"
+  },
+  {
+    "tag": "10.5",
+    "latex": "\\theta = \\operatorname{arc} \\sin \\frac{c}{v (f)},",
+    "book_page": 262,
+    "pdf_page": 274,
+    "section": "10.7.2. Radiation at Higher Frequencies"
+  },
+  {
+    "tag": "10.6",
+    "latex": "K = \\frac{L_1}{L_2} = \\frac{f_2}{f_1}.",
+    "book_page": 280,
+    "pdf_page": 292,
+    "section": "10.13. A New Violin Family"
+  },
+  {
+    "tag": "1.28",
+    "latex": "f = \\frac{c}{2 \\pi} \\sqrt{\\frac{A}{V l}}.",
+    "book_page": 280,
+    "pdf_page": 292,
+    "section": "10.13. A New Violin Family"
+  },
+  {
+    "tag": "10.7",
+    "latex": "f_0^{\\prime} = \\frac{c}{2 \\pi} \\sqrt{\\frac{K^2 A}{(K^3 V) (K l)}} = \\frac{C}{2 \\pi K} \\sqrt{\\frac{A}{V l}} = \\frac{1}{K} f_0.",
+    "book_page": 280,
+    "pdf_page": 292,
+    "section": "10.13. A New Violin Family"
+  },
+  {
+    "tag": "3.17",
+    "latex": "f_{11} = 0.0459 V_L h \\left[ \\frac{1}{L_{\\mathrm{x}}^2} + \\frac{1}{L_{\\mathrm{y}}^2} \\right].",
+    "book_page": 281,
+    "pdf_page": 293,
+    "section": "10.13. A New Violin Family"
+  },
+  {
+    "tag": "10.8",
+    "latex": "f_{11}^{\\prime} = \\frac{1}{K} f_{11}.",
+    "book_page": 281,
+    "pdf_page": 293,
+    "section": "10.13. A New Violin Family"
+  }
+]

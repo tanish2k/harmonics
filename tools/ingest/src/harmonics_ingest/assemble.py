@@ -10,12 +10,18 @@ from __future__ import annotations
 import json
 import re
 
-from .book import PDF_SHA256, Chapter, chapter_dir
+from .book import PDF_SHA256, Chapter, chapter_dir, reading_order
 
 CONTINUES = "<!-- continues -->"
 TAG_RE = re.compile(r"\\tag\{([^}]*)\}")
 FIG_RE = re.compile(r"!\[[^\]]*\]\(figures/([^)]+)\)")
 HEADING_RE = re.compile(r"^(#{2,3}) (.+)$")
+
+
+def _is_prose(line: str) -> bool:
+    """A paragraph line, not markup (heading, figure, caption, math, list, comment, table)."""
+    t = line.strip()
+    return bool(t) and not t.startswith(("#", "![", "**Fig.", "**Table", "$$", "\\tag", "<", "- ", "|")) and t != "$$"
 
 
 def _tag_key(tag: str) -> tuple:
@@ -43,7 +49,7 @@ def assemble_chapter(ch: Chapter, meta: dict, pages_by_pdf: dict[int, dict]) -> 
     ]
     equations: list[dict] = []
     section = None
-    for pdf_page in range(meta["pdf_start"], meta["pdf_end"] + 1):
+    for pdf_page in reading_order(meta, pages_by_pdf):
         book_page = pages_by_pdf[pdf_page]["book"]
         marker = f"<!-- page: book {book_page} / pdf {pdf_page} -->"
         path = d / "pages" / f"pdf-{pdf_page:04d}.md"
@@ -55,14 +61,15 @@ def assemble_chapter(ch: Chapter, meta: dict, pages_by_pdf: dict[int, dict]) -> 
             body = body[1:]
             while body and not body[0].strip():
                 body.pop(0)
-            # Join onto the last paragraph line of the previous page.
+            # Join onto the last paragraph line of the previous page. Skip back over a
+            # figure, caption or equation printed at the foot of that page.
             while out and not out[-1].strip():
                 out.pop()
-            if body:
-                out[-1] = f"{out[-1]} {marker} {body[0]}"
+            prose = next((i for i in range(len(out) - 1, -1, -1) if _is_prose(out[i])), None)
+            if body and prose is not None:
+                out[prose] = f"{out[prose]} {marker} {body[0]}"
                 body = body[1:]
-            else:
-                out.append(marker)
+            out += ["", marker if prose is None else "", ""]
         else:
             out += ["", marker, ""]
         out += body

@@ -1,0 +1,275 @@
+[
+  {
+    "tag": "4.1",
+    "latex": "f_1 = \\frac{1}{2 \\pi} \\sqrt{\\frac{g}{l}} \\quad \\text{and} \\quad f_2 = \\frac{1}{2 \\pi} \\sqrt{\\left(\\frac{g}{l} + \\frac{2 K_{\\mathrm{c}}}{m}\\right)},",
+    "book_page": 95,
+    "pdf_page": 110,
+    "section": "4.1. Coupling Between Two Identical Vibrators"
+  },
+  {
+    "tag": "4.2a",
+    "latex": "m \\ddot{x}_{\\mathrm{A}} + \\frac{m g}{l} x_{\\mathrm{A}} + K (x_{\\mathrm{A}} - x_{\\mathrm{B}}) = 0,",
+    "book_page": 96,
+    "pdf_page": 111,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.2b",
+    "latex": "m \\ddot{x}_{\\mathrm{B}} + \\frac{m g}{l} x_{\\mathrm{B}} + K (x_{\\mathrm{B}} - x_{\\mathrm{A}}) = 0.",
+    "book_page": 96,
+    "pdf_page": 111,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.3a",
+    "latex": "\\ddot{x}_{\\mathrm{A}} + (\\omega_0^2 + \\omega_{\\mathrm{c}}^2) x_{\\mathrm{A}} - \\omega_{\\mathrm{c}}^2 x_{\\mathrm{B}} = 0,",
+    "book_page": 96,
+    "pdf_page": 111,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.3b",
+    "latex": "\\ddot{x}_{\\mathbf{B}} + (\\omega_0^2 + \\omega_{\\mathrm{c}}^2) x_{\\mathbf{B}} - \\omega_{\\mathrm{c}}^2 x_{\\mathbf{A}} = 0.",
+    "book_page": 96,
+    "pdf_page": 111,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.4a",
+    "latex": "\\frac{d^2}{d t^2} (x_{\\mathrm{A}} + x_{\\mathrm{B}}) + \\omega_0^2 (x_{\\mathrm{A}} + x_{\\mathrm{B}}) = 0.",
+    "book_page": 96,
+    "pdf_page": 111,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.4b",
+    "latex": "\\frac{d^2}{d t^2} (x_{\\mathrm{A}} - x_{\\mathrm{B}}) + (\\omega_0^2 + 2 \\omega_{\\mathrm{c}}^2) (x_{\\mathrm{A}} - x_{\\mathrm{B}}) = 0.",
+    "book_page": 96,
+    "pdf_page": 111,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.5a",
+    "latex": "x_{\\mathrm{A}} = \\frac{Q_1}{\\sqrt{2}} \\cos \\omega_1 t + \\frac{Q_2}{\\sqrt{2}} \\cos \\omega_2 t,",
+    "book_page": 97,
+    "pdf_page": 112,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.5b",
+    "latex": "x_{\\mathrm{B}} = \\frac{Q_1}{\\sqrt{2}} \\cos \\omega_1 t - \\frac{Q_2}{\\sqrt{2}} \\cos \\omega_2 t.",
+    "book_page": 97,
+    "pdf_page": 112,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.6a",
+    "latex": "x_{\\mathrm{A}} = \\frac{A_0}{2} (\\cos \\omega_1 t + \\cos \\omega_2 t),",
+    "book_page": 97,
+    "pdf_page": 112,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.6b",
+    "latex": "x_{\\mathrm{B}} = \\frac{A_0}{2} (\\cos \\omega_1 t - \\cos \\omega_2 t).",
+    "book_page": 97,
+    "pdf_page": 112,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.7a",
+    "latex": "x_{\\mathrm{A}} = A_0 \\cos \\left(\\frac{\\omega_2 - \\omega_1}{2} t\\right) \\cos \\left(\\frac{\\omega_2 + \\omega_1}{2} t\\right),",
+    "book_page": 97,
+    "pdf_page": 112,
+    "section": "4.2. Normal Modes"
+  },
+  {
+    "tag": "4.7b",
+    "latex": "x_{\\mathrm{B}} = A_0 \\sin \\left(\\frac{\\omega_2 - \\omega_1}{2} t\\right) \\sin \\left(\\frac{\\omega_2 + \\omega_1}{2} t\\right).",
+    "book_page": 98,
+    "pdf_page": 113,
+    "section": "4.3. Weak and Strong Coupling"
+  },
+  {
+    "tag": "4.8",
+    "latex": "\\bar{f} = \\frac{\\omega_2 + \\omega_1}{4 \\pi} = \\frac{1}{4 \\pi} (\\sqrt{\\omega_0^2 + 2 \\omega_{\\mathrm{c}}^2} + \\omega_0),",
+    "book_page": 98,
+    "pdf_page": 113,
+    "section": "4.3. Weak and Strong Coupling"
+  },
+  {
+    "tag": "4.9a",
+    "latex": "\\bar{f} = \\frac{1}{4 \\pi} \\Bigg[ \\omega_0 \\bigg(1 + \\frac{2 \\omega_{\\mathrm{c}}^2}{\\omega_0^2} \\bigg)^{1 / 2} + \\omega_0 \\Bigg ] \\simeq \\frac{\\omega_0}{2 \\pi} \\bigg(1 + \\frac{\\omega_{\\mathrm{c}}^2}{2 \\omega_0^2} \\bigg),",
+    "book_page": 98,
+    "pdf_page": 113,
+    "section": "4.3. Weak and Strong Coupling"
+  },
+  {
+    "tag": "4.9b",
+    "latex": "f_m = \\frac{1}{4 \\pi} \\left[ \\omega_0 \\left(1 + \\frac{2 \\omega_{\\mathrm{c}}^2}{\\omega_0^2}\\right)^{1 / 2} - \\omega_0 \\right] \\simeq \\frac{\\omega_{\\mathrm{c}}^2}{4 \\pi \\omega_0}.",
+    "book_page": 98,
+    "pdf_page": 113,
+    "section": "4.3. Weak and Strong Coupling"
+  },
+  {
+    "tag": "4.10a",
+    "latex": "\\ddot{x}_{\\mathrm{A}} + (\\omega_0^2 + \\omega_{\\mathrm{c}}^2) x_{\\mathrm{A}} - \\omega_{\\mathrm{c}}^2 x_{\\mathrm{B}} = \\frac{F_0}{m} \\cos \\omega t,",
+    "book_page": 100,
+    "pdf_page": 115,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.10b",
+    "latex": "\\ddot{x}_{\\mathbf{B}} + (\\omega_0^2 + \\omega_{\\mathbf{c}}^2) x_{\\mathbf{B}} - \\omega_{\\mathbf{c}}^2 x_{\\mathbf{A}} = 0.",
+    "book_page": 100,
+    "pdf_page": 115,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.11a",
+    "latex": "\\ddot{q}_1 + \\omega_1^2 q_1 = \\frac{F_0}{m} \\cos \\omega t,",
+    "book_page": 100,
+    "pdf_page": 115,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.11b",
+    "latex": "\\ddot{q}_2 + \\omega_2^2 q_2 = \\frac{F_0}{m} \\cos \\omega t,",
+    "book_page": 100,
+    "pdf_page": 115,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.12a",
+    "latex": "q_1 = \\frac{F_0 / m}{\\omega_1^2 - \\omega^2} \\cos \\omega t,",
+    "book_page": 100,
+    "pdf_page": 115,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.12b",
+    "latex": "q_2 = \\frac{F_0 / m}{\\omega_2^2 - \\omega^2} \\cos \\omega t.",
+    "book_page": 100,
+    "pdf_page": 115,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.13a",
+    "latex": "\\begin{array}{l} x_{\\mathrm{A}} = \\frac{q_1 + q_2}{2} = \\frac{F_0}{2 m} \\frac{\\omega_1^2 - \\omega^2 + \\omega_2^2 - \\omega^2}{(\\omega_1^2 - \\omega^2) (\\omega_2^2 - \\omega^2)} \\cos \\omega t \\\\ = \\frac{F_0}{m} \\frac{(\\omega_1^2 + \\omega_{\\mathrm{c}}^2) - \\omega^2}{(\\omega_1^2 - \\omega^2) (\\omega_2^2 - \\omega^2)} \\cos \\omega t, \\end{array}",
+    "book_page": 101,
+    "pdf_page": 116,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.13b",
+    "latex": "\\begin{array}{l} x_{\\mathrm{B}} = \\frac{q_1 - q_2}{2} = \\frac{F_0}{2 m} \\frac{\\omega_2^2 - \\omega^2 - \\omega_1^2 + \\omega^2}{(\\omega_1^2 - \\omega^2) (\\omega_2^2 - \\omega^2)} \\cos \\omega t \\\\ = \\frac{F_0}{m} \\frac{\\omega_{\\mathrm{c}}^2}{(\\omega_1^2 - \\omega^2) (\\omega_2^2 - \\omega^2)} \\cos \\omega t. \\end{array}",
+    "book_page": 101,
+    "pdf_page": 116,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.14",
+    "latex": "\\omega^2 = \\omega_1^2 + \\omega_{\\mathbf{c}}^2 = \\omega_{\\mathbf{A}}^2 = \\omega_2^2 - \\omega_{\\mathbf{c}}^2.",
+    "book_page": 101,
+    "pdf_page": 116,
+    "section": "4.4. Forced Vibrations"
+  },
+  {
+    "tag": "4.15",
+    "latex": "L_{\\mathrm{b}} \\frac{d i_{\\mathrm{b}}}{d t} + M \\frac{d i_{\\mathrm{a}}}{d t} + R_{\\mathrm{b}} i_{\\mathrm{b}} + \\frac{1}{C_{\\mathrm{b}}} \\int i_{\\mathrm{b}} d t = 0.",
+    "book_page": 104,
+    "pdf_page": 119,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.16",
+    "latex": "(\\omega^2 - \\omega_{\\mathrm{b}}^2) I_{\\mathrm{b}} = - \\omega^2 \\frac{M}{L_{\\mathrm{b}}} I_{\\mathrm{a}}.",
+    "book_page": 104,
+    "pdf_page": 119,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.17",
+    "latex": "(\\omega^2 - \\omega_{\\mathrm{a}}^2) (\\omega^2 - \\omega_{\\mathrm{b}}^2) = \\omega^4 \\frac{\\mathbf{M}^2}{L_{\\mathrm{a}} L_{\\mathrm{b}}} = k^2 \\omega^4,",
+    "book_page": 104,
+    "pdf_page": 119,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.18",
+    "latex": "\\omega_1 = \\frac{\\omega_{\\mathrm{a}}}{\\sqrt{1 + k}} \\quad \\text{and} \\quad \\omega_2 = \\frac{\\omega_{\\mathrm{a}}}{\\sqrt{1 - k}}",
+    "book_page": 104,
+    "pdf_page": 119,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.19",
+    "latex": "\\omega_1 = \\frac{1}{\\sqrt{C (L + M)}} \\quad \\text{and} \\quad \\omega_2 = \\frac{1}{\\sqrt{C (L - M)}}.",
+    "book_page": 105,
+    "pdf_page": 120,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.20",
+    "latex": "L_{\\mathrm{b}} \\ddot{i}_{\\mathrm{b}} + \\frac{1}{C_{\\mathrm{b}}} i_{\\mathrm{b}} + \\frac{1}{C_{\\mathrm{c}}} (i_{\\mathrm{b}} - i_{\\mathrm{a}}) = 0.",
+    "book_page": 106,
+    "pdf_page": 121,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.21",
+    "latex": "(\\omega^2 - \\omega_{\\mathrm{b}}^2) I_{\\mathrm{b}} = - \\omega_{\\mathrm{bc}}^2 I_{\\mathrm{a}},",
+    "book_page": 106,
+    "pdf_page": 121,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.22",
+    "latex": "(\\omega^2 - \\omega_{\\mathrm{a}}^2) (\\omega^2 - \\omega_{\\mathrm{b}}^2) = \\frac{1}{L_{\\mathrm{a}} L_{\\mathrm{b}} C_{\\mathrm{c}}^2} = \\omega_{\\mathrm{ac}}^2 \\omega_{\\mathrm{bc}}^2.",
+    "book_page": 106,
+    "pdf_page": 121,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.23",
+    "latex": "\\omega_2 = \\sqrt{\\omega_{\\mathrm{a}}^2 + \\omega_{\\mathrm{c}}^2} = \\omega_{\\mathrm{a}} \\sqrt{1 + k}.",
+    "book_page": 106,
+    "pdf_page": 121,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.24",
+    "latex": "\\omega_2 = \\sqrt{\\omega_0^2 + 2 \\omega_{\\mathrm{c}}^2},",
+    "book_page": 106,
+    "pdf_page": 121,
+    "section": "4.5. Coupled Electrical Circuits"
+  },
+  {
+    "tag": "4.25a",
+    "latex": "\\begin{array}{r l} X_1 & = \\frac{(K_2 - \\omega^2 m_2) F_0}{(K_1 + K_2 - \\omega^2 m_1) (K_2 - \\omega^2 m_2) - K_2^2} \\\\ & = \\frac{F_0 (\\omega_2^2 - \\omega^2)}{m_1 [ \\omega_1^2 (1 + K_2 / K_1) - \\omega^2 ] (\\omega_2^2 - \\omega^2) - K_2 \\omega_2^2}, \\end{array}",
+    "book_page": 108,
+    "pdf_page": 123,
+    "section": "4.6. Forced Vibration of a Two-Mass System"
+  },
+  {
+    "tag": "4.25b",
+    "latex": "\\begin{array}{r l} X_2 & = \\frac{k_2 F_0}{(K_1 + K_2 - \\omega^2 m_1) (K_2 - \\omega^2 m_2) - K_2^2} \\\\ & = \\frac{F_0 \\omega_2^2}{m_1 [ \\omega_1^2 (1 + K_2 / K_1) - \\omega^2 ] (\\omega_2^2 - \\omega^2) - K_2 \\omega_2^2}. \\end{array}",
+    "book_page": 108,
+    "pdf_page": 123,
+    "section": "4.6. Forced Vibration of a Two-Mass System"
+  },
+  {
+    "tag": "4.26",
+    "latex": "m_4 \\ddot{x}_4 + K_4 (x_4 - x_3) + K_5 x_4 = F_4.",
+    "book_page": 109,
+    "pdf_page": 124,
+    "section": "4.7. Systems with Many Masses"
+  },
+  {
+    "tag": "4.27",
+    "latex": "\\sum_{i = 1}^4 m_i \\ddot{x}_i = \\sum_{i = 1}^4 F_i - K_1 x_1 - K_5 x_4.",
+    "book_page": 109,
+    "pdf_page": 124,
+    "section": "4.7. Systems with Many Masses"
+  }
+]

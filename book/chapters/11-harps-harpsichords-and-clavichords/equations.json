@@ -1,0 +1,65 @@
+[
+  {
+    "tag": "11.1",
+    "latex": "f_n \\approx 6 n^{1.7}, \\quad n = 1, 2, 3, \\dots",
+    "book_page": 293,
+    "pdf_page": 305,
+    "section": "11.3. The Harpsichord"
+  },
+  {
+    "tag": "11.2",
+    "latex": "f_n \\approx 103 n,",
+    "book_page": 293,
+    "pdf_page": 305,
+    "section": "11.3. The Harpsichord"
+  },
+  {
+    "tag": "11.3",
+    "latex": "E = \\frac{1}{2} F a \\approx \\frac{F^2 \\beta L}{2 T},",
+    "book_page": 298,
+    "pdf_page": 310,
+    "section": "11.4. Harpsichord Design Considerations"
+  },
+  {
+    "tag": "11.4",
+    "latex": "E \\approx \\frac{2 F^2 \\beta L}{\\pi s d^2}.",
+    "book_page": 298,
+    "pdf_page": 310,
+    "section": "11.4. Harpsichord Design Considerations"
+  },
+  {
+    "tag": "11.5",
+    "latex": "d \\propto L^{1 / 2} \\propto f^{- 1 / 2}",
+    "book_page": 298,
+    "pdf_page": 310,
+    "section": "11.4. Harpsichord Design Considerations"
+  },
+  {
+    "tag": "11.6",
+    "latex": "d \\propto f^{- 1}.",
+    "book_page": 298,
+    "pdf_page": 310,
+    "section": "11.4. Harpsichord Design Considerations"
+  },
+  {
+    "tag": "11.7",
+    "latex": "P \\propto \\beta^2 F^2 G,",
+    "book_page": 299,
+    "pdf_page": 311,
+    "section": "11.5. Harpsichord Characteristics"
+  },
+  {
+    "tag": "11.8",
+    "latex": "\\tau_1 = \\frac{E}{P} \\propto \\frac{L}{\\mathrm{sd}^2 \\beta G}.",
+    "book_page": 299,
+    "pdf_page": 311,
+    "section": "11.5. Harpsichord Characteristics"
+  },
+  {
+    "tag": "11.9",
+    "latex": "\\tau^{- 1} = \\tau_1^{- 1} + \\tau_2^{- 1}.",
+    "book_page": 299,
+    "pdf_page": 311,
+    "section": "11.5. Harpsichord Characteristics"
+  }
+]

@@ -29,13 +29,19 @@ The cropper finds each `Fig. N.M.` caption and crops the art above it, down to t
 text. It finds 396 figures in the book. Known gaps (fix them with `figures/overrides.json` in
 the stage-2 figure check):
 
-- Not found (caption OCR is damaged or the caption is not at the left margin): 4.19, 4.20,
-  10.29, 12.12, 12.29, 15.8, 16.3, 16.15, 18.10, 19.3.
-- Crop failed: 18.12, 19.6.
+- Not found or failed (fix in the stage-2 figure check): A4.1, A4.2, 10.29, 12.29, 15.8, 16.3,
+  16.15, 18.10, 18.12, 19.6. `import-mineru` lists them as warnings.
 
 ## Status by chapter
 
 | Ch | Title | Stage 1 | Stage 2 |
 |---|---|---|---|
-| 1 | Free and Forced Vibrations of Simple Systems | done | done: MinerU, 118 equations checked (5 fixed), 1 figure override, summary |
-| 2-21 | | done | MinerU conversion running; checks and summaries not started |
+| 1 | Free and Forced Vibrations of Simple Systems | done | checked: 118 equations (5 fixed), 1 figure override, summary |
+| 2 | Continuous Systems in One Dimension: Strings and Bars | done | checked: 104 equations (8 fixed), 2 figure overrides, summary |
+| 3 | Two-Dimensional Systems: Membranes and Plates | done | checked: 56 equations (14 fixed, 6 print errors noted), summary |
+| 4-21 | | done | imported and assembled (MinerU); checks and summaries not started |
+
+Notes:
+- The scan has printed pages 152 and 153 in the wrong order (pdf 166 and 165). The manifest marks
+  them `header-swapped`, and `ocr.md` and `chapter.md` follow the printed order.
+- Chapters 9, 19 and 21 have no numbered equations in the book.

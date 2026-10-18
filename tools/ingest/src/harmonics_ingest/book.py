@@ -96,3 +96,10 @@ def get_chapter(number: int) -> Chapter:
 
 def chapter_dir(ch: Chapter) -> Path:
     return CHAPTERS_DIR / ch.slug
+
+
+def reading_order(meta: dict, pages_by_pdf: dict[int, dict]) -> list[int]:
+    """PDF pages of a chapter in printed order. The scan has pages out of order
+    (pdf 165/166 hold printed 153/152), so sort by the printed page number."""
+    pdf_pages = range(meta["pdf_start"], meta["pdf_end"] + 1)
+    return sorted(pdf_pages, key=lambda p: (pages_by_pdf[p]["book"] or 0, p))

@@ -8,6 +8,7 @@ Commands
   sheet     write a contact sheet of a chapter's figures (for visual checks)
   import-mineru  write stage-2 pages/*.md from MinerU output (book/.cache/mineru/chNN)
   assemble  join stage-2 pages/*.md into chapter.md and equations.json
+  eqsheet   montages of equation crops with their keys, for the math check (book/.cache/eqsheets/)
   index     build the full-text search index (book/.cache/search.sqlite)
   search    search the book: harmonics-ingest search "helmholtz resonator" [-n 10] [--kind figure]
   all       manifest, figures, ocr
@@ -21,6 +22,7 @@ import sys
 
 from .assemble import assemble_chapter
 from .book import CACHE_DIR, CHAPTERS, PDF_PATH, PDF_SHA256, chapter_dir, get_chapter
+from .eqsheet import make_sheets
 from .figures import contact_sheet, extract_chapter_figures
 from .manifest import load_manifest, write_manifest
 from .mineru_import import import_chapter
@@ -42,7 +44,7 @@ def _check_source() -> None:
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="harmonics-ingest", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["manifest", "figures", "ocr", "render", "sheet", "import-mineru", "assemble", "index", "search", "all"])
+    ap.add_argument("command", choices=["manifest", "figures", "ocr", "render", "sheet", "import-mineru", "assemble", "eqsheet", "index", "search", "all"])
     ap.add_argument("query", nargs="?", help="search query (FTS5 syntax: AND, OR, NEAR, \"phrase\")")
     ap.add_argument("-n", type=int, default=10, help="number of search results")
     ap.add_argument("--kind", choices=["page", "figure", "equation"], help="limit search results")
@@ -96,6 +98,9 @@ def main(argv: list[str] | None = None) -> None:
                 continue
             warnings = assemble_chapter(ch, cm, pages_by_pdf)
             print(f"ch{n:02d} chapter.md assembled" + "".join(f"\n  WARNING: {w}" for w in warnings))
+        if args.command == "eqsheet":
+            paths = make_sheets(n)
+            print(f"ch{n:02d}: {len(paths)} equation sheets in book/.cache/eqsheets/")
         if args.command == "sheet":
             import json
             recs = json.loads((chapter_dir(ch) / "figures" / "figures.json").read_text())

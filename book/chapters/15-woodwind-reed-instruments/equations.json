@@ -1,0 +1,205 @@
+[
+  {
+    "tag": "15.1",
+    "latex": "S (x) = a x^{\\varepsilon}, \\quad 0 \\leq x \\leq L,",
+    "book_page": 395,
+    "pdf_page": 406,
+    "section": "15.1. Woodwind Bore Shapes"
+  },
+  {
+    "tag": "15.2",
+    "latex": "p (x) = A x^{(1 - \\varepsilon) / 2} J_{- (1 - \\varepsilon) / 2} (k x),",
+    "book_page": 395,
+    "pdf_page": 406,
+    "section": "15.1. Woodwind Bore Shapes"
+  },
+  {
+    "tag": "15.3",
+    "latex": "J_{- (1 - \\varepsilon) / 2} \\left(\\frac{\\omega L}{c}\\right) = 0.",
+    "book_page": 395,
+    "pdf_page": 406,
+    "section": "15.1. Woodwind Bore Shapes"
+  },
+  {
+    "tag": "15.4",
+    "latex": "Z_{\\mathrm{IN}} \\approx j Z_0 \\tan k L^{\\prime},",
+    "book_page": 396,
+    "pdf_page": 407,
+    "section": "15.1. Woodwind Bore Shapes"
+  },
+  {
+    "tag": "15.5",
+    "latex": "\\omega_n = (n - \\frac{1}{2}) \\frac{\\pi c}{L^{\\prime}}.",
+    "book_page": 396,
+    "pdf_page": 407,
+    "section": "15.1. Woodwind Bore Shapes"
+  },
+  {
+    "tag": "15.6",
+    "latex": "Z_{\\mathrm{IN}} \\approx j Z_1 \\frac{\\sin k L^{\\prime} \\sin k \\theta_1}{\\sin k (L^{\\prime} + \\theta_1)},",
+    "book_page": 396,
+    "pdf_page": 407,
+    "section": "15.1. Woodwind Bore Shapes"
+  },
+  {
+    "tag": "15.7",
+    "latex": "\\omega_n = \\frac{n \\pi c}{L^{\\prime} + x_1}.",
+    "book_page": 396,
+    "pdf_page": 407,
+    "section": "15.1. Woodwind Bore Shapes"
+  },
+  {
+    "tag": "15.8",
+    "latex": "Z = j Z_0 \\tan k L^{\\prime},",
+    "book_page": 397,
+    "pdf_page": 408,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.9",
+    "latex": "Y = Y_{\\text{hole}} + Y_{\\text{pipe}} = - j \\frac{S_1}{\\rho c} \\cot k l - j \\frac{S}{\\rho c} \\cot k (D + \\Delta),",
+    "book_page": 397,
+    "pdf_page": 408,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.10",
+    "latex": "Y \\approx - \\frac{j}{\\rho \\omega} \\bigg(\\frac{S_1}{l} + \\frac{S}{D + \\Delta} \\bigg),",
+    "book_page": 397,
+    "pdf_page": 408,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.11",
+    "latex": "Z \\approx j \\rho \\omega \\left[ \\frac{l (D + \\Delta)}{S_1 (D + \\Delta) + S l} \\right].",
+    "book_page": 398,
+    "pdf_page": 409,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.12",
+    "latex": "Z \\approx \\frac{j \\rho \\omega \\Delta^{\\prime}}{S},",
+    "book_page": 398,
+    "pdf_page": 409,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.13",
+    "latex": "\\Delta^{\\prime} \\approx \\frac{S l (D + \\Delta)}{S_1 (D + \\Delta) + S l}.",
+    "book_page": 398,
+    "pdf_page": 409,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.14",
+    "latex": "D + \\Delta - \\Delta^{\\prime} = \\frac{S_1 (D + \\Delta)^2}{S_1 (D + \\Delta) + S l}.",
+    "book_page": 398,
+    "pdf_page": 409,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.15",
+    "latex": "D + \\frac{\\Delta^2}{D + 2 \\Delta}.",
+    "book_page": 398,
+    "pdf_page": 409,
+    "section": "15.2. Finger Holes"
+  },
+  {
+    "tag": "15.16",
+    "latex": "p_1 = Z_{11} U_1 + Z_{12} U_2,",
+    "book_page": 402,
+    "pdf_page": 413,
+    "section": "15.3. Impedance Curves"
+  },
+  {
+    "tag": "15.17",
+    "latex": "p_2 = Z_{21} U_1 + Z_{22} U_2,",
+    "book_page": 402,
+    "pdf_page": 413,
+    "section": "15.3. Impedance Curves"
+  },
+  {
+    "tag": "15.18",
+    "latex": "\\left| Z_2 = \\frac{p_2}{U_2} \\right|",
+    "book_page": 402,
+    "pdf_page": 413,
+    "section": "15.3. Impedance Curves"
+  },
+  {
+    "tag": "15.19",
+    "latex": "Z_1 = \\frac{p_1}{U_1}",
+    "book_page": 402,
+    "pdf_page": 413,
+    "section": "15.3. Impedance Curves"
+  },
+  {
+    "tag": "15.20",
+    "latex": "Z_1 = Z_{11} + \\frac{Z_{12}^2}{Z_2 - Z_{22}},",
+    "book_page": 403,
+    "pdf_page": 414,
+    "section": "15.3. Impedance Curves"
+  },
+  {
+    "tag": "15.21",
+    "latex": "Z_{\\mathrm{s}} = \\left(\\frac{\\rho c}{\\pi a^2}\\right) \\left(\\frac{a}{b}\\right)^2 \\times \\left\\{\\begin{array}{l l} (- j \\cot k t) & \\text{(closed)} \\\\ j k t_e & \\text{(open)} \\end{array} \\right.,",
+    "book_page": 403,
+    "pdf_page": 414,
+    "section": "15.3. Impedance Curves"
+  },
+  {
+    "tag": "15.22",
+    "latex": "\\boxed{Z_{\\mathrm{a}} = \\left(\\frac{\\rho c}{\\pi a^2}\\right) \\left(\\frac{a}{b}\\right)^2 \\times(- j k t_{\\mathrm{a}}) \\quad(\\text{closed or open}).}",
+    "book_page": 403,
+    "pdf_page": 414,
+    "section": "15.3. Impedance Curves"
+  },
+  {
+    "tag": "15.23",
+    "latex": "f_{\\mathrm{c}} \\approx 0.11 c \\left(\\frac{b}{a}\\right) \\left(\\frac{1}{s l}\\right)^{1 / 2}",
+    "book_page": 407,
+    "pdf_page": 418,
+    "section": "15.4. Reed and Air Column Interaction"
+  },
+  {
+    "tag": "15.24",
+    "latex": "Y_{\\mathrm{r}} (\\omega) + Y_{\\mathrm{s}} (\\omega) + Y_{\\mathrm{p}} (\\omega) = 0.",
+    "book_page": 408,
+    "pdf_page": 419,
+    "section": "15.4. Reed and Air Column Interaction"
+  },
+  {
+    "tag": "15.25",
+    "latex": "B_{\\mathrm{r}} (\\omega) + B_{\\mathrm{s}} (\\omega) + B_{\\mathrm{p}} (\\omega) = 0,",
+    "book_page": 408,
+    "pdf_page": 419,
+    "section": "15.4. Reed and Air Column Interaction"
+  },
+  {
+    "tag": "15.26",
+    "latex": "- G_{\\mathrm{r}} (\\omega) - G_{\\mathrm{s}} (\\omega) \\geq G_{\\mathrm{p}} (\\omega),",
+    "book_page": 409,
+    "pdf_page": 420,
+    "section": "15.4. Reed and Air Column Interaction"
+  },
+  {
+    "tag": "15.27",
+    "latex": "B_{\\mathrm{p}} (\\omega) \\approx - Y_0 \\cot k L,",
+    "book_page": 409,
+    "pdf_page": 420,
+    "section": "15.4. Reed and Air Column Interaction"
+  },
+  {
+    "tag": "15.28",
+    "latex": "U = \\gamma_2 p_0^{\\beta} (p_{\\mathrm{e}} - p_0)^{\\alpha},",
+    "book_page": 412,
+    "pdf_page": 423,
+    "section": "15.6. Performance Technique"
+  },
+  {
+    "tag": "15.29",
+    "latex": "p_0^{(\\mathrm{A})} = \\frac{\\beta p_{\\mathrm{c}}}{\\alpha + \\beta} \\approx \\frac{p_{\\mathrm{c}}}{3}.",
+    "book_page": 412,
+    "pdf_page": 423,
+    "section": "15.6. Performance Technique"
+  }
+]

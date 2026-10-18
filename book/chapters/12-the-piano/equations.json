@@ -1,0 +1,58 @@
+[
+  {
+    "tag": "12.1",
+    "latex": "F = F_{\\mathrm{s}} + I_{\\mathrm{k}} (0.018 a_{\\mathrm{p}}) + m_{\\mathrm{a}} (\\frac{13}{18} a_{\\mathrm{p}}) + m_{\\mathrm{h}} (5.5 a_{\\mathrm{p}}).",
+    "book_page": 312,
+    "pdf_page": 324,
+    "section": "12.2.3. Key Dynamics"
+  },
+  {
+    "tag": "12.2",
+    "latex": "a_{\\mathrm{p}} = \\frac{d v_{\\mathrm{p}}}{d t} = \\frac{F - F_{\\mathrm{s}}}{0 . 054 + 0 . 012 + 0 . 240} = \\frac{F - 0 . 44}{0 . 300}.",
+    "book_page": 312,
+    "pdf_page": 324,
+    "section": "12.2.3. Key Dynamics"
+  },
+  {
+    "tag": "12.3",
+    "latex": "T_{\\mathrm{s}} = \\sqrt{\\frac{2 (F - 0 . 44) (0 . 009)}{0 . 300}} = 0.245 \\sqrt{F - 0 . 44}.",
+    "book_page": 312,
+    "pdf_page": 324,
+    "section": "12.2.3. Key Dynamics"
+  },
+  {
+    "tag": "12.4",
+    "latex": "V_0 = 5.5 a_{\\mathrm{p}} T_{\\mathrm{s}} = 0.817 (F - 0.44)^{3 / 2},",
+    "book_page": 312,
+    "pdf_page": 324,
+    "section": "12.2.3. Key Dynamics"
+  },
+  {
+    "tag": "12.5",
+    "latex": "I_{\\mathrm{n}} = B n^2,",
+    "book_page": 316,
+    "pdf_page": 328,
+    "section": "12.3. Piano Strings"
+  },
+  {
+    "tag": "12.6",
+    "latex": "B = \\frac{\\pi^2\\beta^2}{8} = \\frac{\\pi^3a^4E}{8L^2T}",
+    "book_page": 316,
+    "pdf_page": 328,
+    "section": "12.3. Piano Strings"
+  },
+  {
+    "tag": "12.7",
+    "latex": "\\text{Single - wound:} \\quad B = B_{\\text{core}} + B_{\\text{end} 1} + B_{\\text{end} 2},",
+    "book_page": 318,
+    "pdf_page": 330,
+    "section": "Tension, pounds"
+  },
+  {
+    "tag": "12.8",
+    "latex": "B = B_{\\text{core}} + B_{\\text{end} 1} + B_{\\text{end} 2} + B_{\\text{step} 1} + B_{\\text{step} 2},",
+    "book_page": 318,
+    "pdf_page": 330,
+    "section": "Tension, pounds"
+  }
+]

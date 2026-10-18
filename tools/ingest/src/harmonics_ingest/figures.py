@@ -31,6 +31,7 @@ OCR_DIGITS = str.maketrans("SIlLO", "81110")
 EQ_TAG_RE = re.compile(r"\(\d{1,2}\.\d{1,3}[a-z]?\)[.,]?$")
 HEADING_RE = re.compile(r"^\d{1,2}\.\d{1,2}(\.\d{1,2})?\.\s+[A-Z]")
 HEADER_MAX_Y = 62.0
+TOP_MARGIN = 24.0  # points; above this the scan holds no print
 TEXT_X0, TEXT_X1 = 50.0, 392.0  # text block of the printed page, in points
 ART_MARGIN = 22.0  # figure art can reach past the text block (axis labels)
 LINE_GAP = 3.5  # max gap between two lines of the same paragraph or equation
@@ -223,7 +224,8 @@ def find_figures(page: Page, chapter: int) -> list[Figure]:
             method = "side"
         else:
             above = [ln for k, ln in enumerate(lines[:first]) if flags[k]]
-            top = _end_of_attached_ink(page, above[-1], cap.y0) if above else HEADER_MAX_Y
+            # No text above (a page without a running header): start at the top margin.
+            top = _end_of_attached_ink(page, above[-1], cap.y0) if above else TOP_MARGIN
             box = (TEXT_X0 - ART_MARGIN, top, TEXT_X1 + ART_MARGIN, cap.y0 - 1.0)
             method = "below"
         figures.append(Figure(fig_id, label, page.number, caption, box, method))

@@ -1,0 +1,100 @@
+[
+  {
+    "tag": "17.1",
+    "latex": "L^{\\prime} = \\frac{c}{2 f},",
+    "book_page": 474,
+    "pdf_page": 485,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.2",
+    "latex": "L^{\\prime} = L_0 + \\Delta_{\\mathrm{e}} + \\Delta_{\\mathrm{m}}.",
+    "book_page": 474,
+    "pdf_page": 485,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.3",
+    "latex": "L^{\\prime \\prime} = L_{\\mathrm{s}} + \\Delta_{\\mathrm{m}}.",
+    "book_page": 474,
+    "pdf_page": 485,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.4",
+    "latex": "\\left| \\begin{array}{c c} \\Delta_e \\approx 0.6 a & (k a \\ll 1), \\\\ \\approx 0 & (k a > 4), \\end{array} \\right.",
+    "book_page": 474,
+    "pdf_page": 485,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.5",
+    "latex": "\\Delta_{\\mathrm{m}}\\approx \\frac{2.3a^2}{(lb)^{1 / 2}}",
+    "book_page": 475,
+    "pdf_page": 486,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.6",
+    "latex": "\\frac{\\Delta_{\\mathrm{m}}^0}{L} \\propto \\frac{a^2}{(l b)^{1 / 2} L} \\approx \\frac{2 a^2}{b L} = g,",
+    "book_page": 475,
+    "pdf_page": 486,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.7",
+    "latex": "a (f_1) = b_0 + \\left(\\frac{f_0}{f_1}\\right) a_0",
+    "book_page": 476,
+    "pdf_page": 487,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.8",
+    "latex": "a (f_1) = \\left(\\frac{f_0}{f_1}\\right)^x a_0,",
+    "book_page": 476,
+    "pdf_page": 487,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.9",
+    "latex": "D = (A^{\\prime} a^4 f^2 + B^{\\prime} a L f^{1 / 2}) v^2,",
+    "book_page": 476,
+    "pdf_page": 487,
+    "section": "17.3. Flue Pipe Ranks"
+  },
+  {
+    "tag": "17.10",
+    "latex": "E = C a^2 L v^2,",
+    "book_page": 477,
+    "pdf_page": 488,
+    "section": "17.4. Characteristic Flue Pipes"
+  },
+  {
+    "tag": "17.11",
+    "latex": "Q = \\frac{2 \\pi f E}{D} = (A^{\\prime \\prime} L^{- 1} a^2 f + B^{\\prime \\prime} a^{- 1} f^{- 1 / 2})^{- 1},",
+    "book_page": 477,
+    "pdf_page": 488,
+    "section": "17.4. Characteristic Flue Pipes"
+  },
+  {
+    "tag": "17.12",
+    "latex": "Q_n = (A a^2 n f_1^2 + B a^{- 1} n^{- 1 / 2} f_1^{- 1 / 2})^{- 1}.",
+    "book_page": 477,
+    "pdf_page": 488,
+    "section": "17.4. Characteristic Flue Pipes"
+  },
+  {
+    "tag": "17.13",
+    "latex": "Q_n = (A f_0^{2 x} f_1^{2 - 2 x} a_0^2 + B f_0^{- n} x^{- 1 / 2} f_1^{x - (1 / 2)} a_0^{- 1})^{- 1}.",
+    "book_page": 477,
+    "pdf_page": 488,
+    "section": "17.4. Characteristic Flue Pipes"
+  },
+  {
+    "tag": "17.14",
+    "latex": "\\begin{array}{c} I (\\theta) = [ \\cos(k L \\sin \\theta) + (- 1)^{n + 1} ]^2 + \\sin^2 (k L \\sin \\theta) \\\\ = 2 [ 1 - (- 1)^n \\cos(k L \\sin \\theta) ], \\end{array}",
+    "book_page": 482,
+    "pdf_page": 493,
+    "section": "17.7. Sound Radiation from Flue Pipes"
+  }
+]

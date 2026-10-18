@@ -1,0 +1,240 @@
+[
+  {
+    "tag": "3.1",
+    "latex": "\\frac{\\partial^2 z}{\\partial t^2} = \\frac{T}{\\sigma} \\left(\\frac{\\partial^2 z}{\\partial x^2} + \\frac{\\partial^2 z}{\\partial y^2}\\right) = c^2 \\nabla^2 z.",
+    "book_page": 66,
+    "pdf_page": 81,
+    "section": "3.1. Wave Equation for a Rectangular Membrane"
+  },
+  {
+    "tag": "3.2",
+    "latex": "\\frac{1}{T} \\frac{d^2 T}{d t^2} = \\frac{c^2}{X} \\frac{d^2 X}{d x^2} + \\frac{c^2}{Y} \\frac{d^2 Y}{d y^2}.",
+    "book_page": 66,
+    "pdf_page": 81,
+    "section": "3.1. Wave Equation for a Rectangular Membrane"
+  },
+  {
+    "tag": "3.3",
+    "latex": "\\begin{array}{l} z_{m n} = A \\sin \\frac{m \\pi x}{L_{\\mathrm{x}}} C \\sin \\frac{n \\pi y}{L_{\\mathrm{y}}} (E \\sin \\omega t + F \\cos \\omega t) \\\\ \\quad = \\sin \\frac{m \\pi x}{L_{\\mathrm{x}}} \\sin \\frac{n \\pi y}{L_{\\mathrm{y}}} (M \\sin \\omega t + N \\cos \\omega t), \\qquad m = 1, 2, \\dots . \\end{array}",
+    "book_page": 67,
+    "pdf_page": 82,
+    "section": "3.1. Wave Equation for a Rectangular Membrane"
+  },
+  {
+    "tag": "3.4",
+    "latex": "f_{m n} = \\frac{1}{2 \\pi} \\sqrt{\\frac{T}{\\sigma}} \\sqrt{\\frac{m^2}{L_{\\mathrm{x}}^2} + \\frac{n^2}{L_{\\mathrm{y}}^2}}, \\quad m, n = 1, 2, \\dots .",
+    "book_page": 67,
+    "pdf_page": 82,
+    "section": "3.1. Wave Equation for a Rectangular Membrane"
+  },
+  {
+    "tag": "3.5",
+    "latex": "z (x, y, t) = (a z_{m n} + b z_{n m}) \\cos \\omega_{m n t} \\quad \\text{where} \\quad a^2 + b^2 = 1.",
+    "book_page": 68,
+    "pdf_page": 83,
+    "section": "3.2. Square Membranes: Degeneracy"
+  },
+  {
+    "tag": "3.6",
+    "latex": "z = \\frac{2 F}{T} \\ln \\frac{a}{r},",
+    "book_page": 69,
+    "pdf_page": 84,
+    "section": "3.3. Circular Membranes"
+  },
+  {
+    "tag": "3.7",
+    "latex": "\\frac{\\partial^2 z}{\\partial t^2} = c^2 \\left(\\frac{\\partial^2 z}{\\partial r^2} + \\frac{1}{r} \\frac{\\partial z}{\\partial r} + \\frac{1}{r^2} \\frac{\\partial^2 z}{\\partial \\phi^2}\\right).",
+    "book_page": 69,
+    "pdf_page": 84,
+    "section": "3.3. Circular Membranes"
+  },
+  {
+    "tag": "3.8",
+    "latex": "\\frac{d^2 \\Phi}{d \\phi^2} + m^2 \\Phi = 0.",
+    "book_page": 69,
+    "pdf_page": 84,
+    "section": "3.3. Circular Membranes"
+  },
+  {
+    "tag": "3.9",
+    "latex": "c_{\\mathrm{L}} = \\sqrt{\\frac{E}{\\rho(1 - \\nu^2)}},",
+    "book_page": 71,
+    "pdf_page": 86,
+    "section": "3.5. Waves in a Thin Plate"
+  },
+  {
+    "tag": "3.10",
+    "latex": "c_{\\mathrm{L}}^{\\prime} = \\sqrt{\\frac{E (1 - \\nu)}{\\rho(1 + \\nu) (1 - 2 \\nu)}}.",
+    "book_page": 71,
+    "pdf_page": 86,
+    "section": "3.5. Waves in a Thin Plate"
+  },
+  {
+    "tag": "3.11",
+    "latex": "\\frac{\\partial^2 z}{\\partial t^2} + \\frac{E h^2}{1 2 \\rho(1 - \\nu^2)} \\nabla^4 z = 0,",
+    "book_page": 72,
+    "pdf_page": 87,
+    "section": "3.6. Circular Plates"
+  },
+  {
+    "tag": "3.12",
+    "latex": "\\nabla^4 Z - \\frac{1 2 \\rho(1 - \\nu^2) \\omega^2}{E h^2} Z = \\nabla^4 Z - k^4 Z = 0,",
+    "book_page": 72,
+    "pdf_page": 87,
+    "section": "3.6. Circular Plates"
+  },
+  {
+    "tag": "3.13",
+    "latex": "v (f) = \\omega / k = \\sqrt{\\omega h c_{\\mathrm{L}} / \\sqrt{12}} = \\sqrt{1 . 8 f h c_{\\mathrm{L}}}.",
+    "book_page": 72,
+    "pdf_page": 87,
+    "section": "3.6. Circular Plates"
+  },
+  {
+    "tag": "3.14",
+    "latex": "f = \\omega / 2 \\pi = 0.0459 h c_{\\mathrm{L}} k^2.",
+    "book_page": 72,
+    "pdf_page": 87,
+    "section": "3.6. Circular Plates"
+  },
+  {
+    "tag": "3.15",
+    "latex": "Z (r, \\phi) = \\cos(m \\phi + \\alpha) [ A J_m (k r) + B I_m (k r) ].",
+    "book_page": 72,
+    "pdf_page": 87,
+    "section": "3.6. Circular Plates"
+  },
+  {
+    "tag": "3.16",
+    "latex": "f \\approx \\frac{0 . 291 c_{\\mathrm{L}} h}{a^2} \\sqrt{1 + \\frac{2}{3} \\left(\\frac{a}{b}\\right)^2 + \\left(\\frac{a}{b}\\right)^4},",
+    "book_page": 74,
+    "pdf_page": 89,
+    "section": "3.7. Elliptical Plates"
+  },
+  {
+    "tag": "3.17",
+    "latex": "Z = A \\sin \\frac{(m + 1) \\pi x}{L_{\\mathrm{x}}} \\sin \\frac{(n + 1) \\pi y}{L_{\\mathrm{y}}},",
+    "book_page": 75,
+    "pdf_page": 90,
+    "section": "3.8.2. Free Edges"
+  },
+  {
+    "tag": "3.18",
+    "latex": "f_{m n} = 0.453 c_{\\mathrm{L}} h \\left[ \\left(\\frac{m + 1}{L_{\\mathrm{x}}}\\right)^2 + \\left(\\frac{n + 1}{L_{\\mathrm{y}}}\\right)^2 \\right].",
+    "book_page": 75,
+    "pdf_page": 90,
+    "section": "3.8.2. Free Edges"
+  },
+  {
+    "tag": "3.19",
+    "latex": "f_n = \\frac{0 . 113 h}{L^2} \\sqrt{\\frac{E}{\\rho}} [ 3.0112^2, 5^2, \\dots , (2 n + 1)^2 ].",
+    "book_page": 76,
+    "pdf_page": 91,
+    "section": "3.8.2. Free Edges"
+  },
+  {
+    "tag": "3.20",
+    "latex": "\\frac{f +}{f -} = \\sqrt{\\frac{1 + 0 . 7 2 0 5 \\nu}{1 - 0 . 7 2 0 5 \\nu}}.",
+    "book_page": 79,
+    "pdf_page": 94,
+    "section": "3.9. Square Plates"
+  },
+  {
+    "tag": "3.21",
+    "latex": "f_{1 1} = \\frac{c_{\\mathrm{T}}}{2 L_{\\mathrm{y}}} = \\frac{h}{L_{\\mathrm{x}} L_{\\mathrm{y}}} \\sqrt{\\frac{G}{\\rho}} = \\frac{h}{L^2} \\sqrt{\\frac{E}{2 \\rho(1 + \\nu)}} = \\frac{h c_{\\mathrm{L}}}{L^2} \\sqrt{\\frac{1 - \\nu}{2}},",
+    "book_page": 79,
+    "pdf_page": 94,
+    "section": "3.9. Square Plates"
+  },
+  {
+    "tag": "3.18'",
+    "latex": "f_{m n} = 0.453 h \\Bigg[ c_{\\mathrm{x}} \\bigg(\\frac{m + 1}{L_{\\mathrm{x}}} \\bigg)^2 + c_{\\mathrm{y}} \\bigg(\\frac{n + 1}{L_{\\mathrm{y}}} \\bigg)^2 \\Bigg ],",
+    "book_page": 84,
+    "pdf_page": 99,
+    "section": "3.11. Rectangular Wood Plates"
+  },
+  {
+    "tag": "3.19'",
+    "latex": "f_n = \\frac{0 . 113 h}{L^2} c_{\\mathrm{x}}, c_{\\mathrm{y}} [ (3.0112)^2, 5^2, \\dots , (2 n + 1)^2 ].",
+    "book_page": 84,
+    "pdf_page": 99,
+    "section": "3.11. Rectangular Wood Plates"
+  },
+  {
+    "tag": "3.21'",
+    "latex": "f_{1 1} = \\frac{h}{L_{\\mathrm{x}} L_{\\mathrm{y}}} \\sqrt{\\frac{G}{p}} \\approx \\frac{h c_{\\mathrm{y}} c_{\\mathrm{x}}}{L_{\\mathrm{y}} L_{\\mathrm{x}}} \\sqrt{\\frac{1 - \\sqrt{V_{\\mathrm{yx}} V_{\\mathrm{xy}}}}{2}}.",
+    "book_page": 85,
+    "pdf_page": 100,
+    "section": "3.12. Bending Stiffness in a Membrane"
+  },
+  {
+    "tag": "2.73'",
+    "latex": "G = \\frac{\\sqrt{E_{\\mathrm{x}} E_{\\mathrm{y}}}}{2 (1 + \\sqrt{\\nu_{\\mathrm{x}} \\nu_{\\mathrm{y}}})}.",
+    "book_page": 85,
+    "pdf_page": 100,
+    "section": "3.12. Bending Stiffness in a Membrane"
+  },
+  {
+    "tag": "3.22",
+    "latex": "\\frac{\\partial^2 z}{\\partial t^2} = \\frac{T}{\\sigma} \\nabla^2 z - \\frac{h^2 E}{1 2 \\rho(1 - \\nu^2)} \\nabla^4 z = c^2 \\nabla^2 z - S^4 \\nabla^4 z,",
+    "book_page": 85,
+    "pdf_page": 100,
+    "section": "3.12. Bending Stiffness in a Membrane"
+  },
+  {
+    "tag": "3.23",
+    "latex": "k^2 + \\frac{k^2 S^4}{c^4} - \\frac{\\omega^2}{c^2} = 0.",
+    "book_page": 85,
+    "pdf_page": 100,
+    "section": "3.12. Bending Stiffness in a Membrane"
+  },
+  {
+    "tag": "3.24",
+    "latex": "f = \\frac{\\omega}{2 \\pi} = \\frac{c k}{2 \\pi} \\sqrt{1 + \\frac{k^2 S^4}{c^2}}.",
+    "book_page": 86,
+    "pdf_page": 101,
+    "section": "3.13. Shallow Spherical Shells"
+  },
+  {
+    "tag": "3.25",
+    "latex": "\\frac{\\partial^2 z}{\\partial t^2} + \\frac{E h^2}{12 \\rho(1 - \\nu^2)} \\nabla^4 z + \\frac{\\nabla^2 F}{R} = 0.",
+    "book_page": 87,
+    "pdf_page": 102,
+    "section": "3.13. Shallow Spherical Shells"
+  },
+  {
+    "tag": "3.26",
+    "latex": "\\nabla^4 F - \\frac{hE\\nabla^2z}{R} = 0.",
+    "book_page": 87,
+    "pdf_page": 102,
+    "section": "3.13. Shallow Spherical Shells"
+  },
+  {
+    "tag": "3.27",
+    "latex": "f \\simeq f_0 \\left[ 1 + 0.16 \\left(\\frac{A}{h}\\right)^2 \\right].",
+    "book_page": 88,
+    "pdf_page": 103,
+    "section": "3.14. Nonlinear Vibrations in Plates and Shallow Shells"
+  },
+  {
+    "tag": "3.28",
+    "latex": "Z_1^{\\prime} = Z_1 + j \\omega m.",
+    "book_page": 90,
+    "pdf_page": 105,
+    "section": "3.15.1. Impedance of Infinite Bars and Thin Plates"
+  },
+  {
+    "tag": "3.29",
+    "latex": "\\tilde{Z} (f) = \\mu v (f) \\frac{1 + j}{2}.",
+    "book_page": 90,
+    "pdf_page": 105,
+    "section": "3.15.1. Impedance of Infinite Bars and Thin Plates"
+  },
+  {
+    "tag": "3.30",
+    "latex": "Z = 8 \\sqrt{B \\sigma} = 8 \\sqrt{\\frac{E \\sigma}{1 - \\nu^2} \\frac{h^3}{1 2}},",
+    "book_page": 91,
+    "pdf_page": 106,
+    "section": "3.15.2. Impedance of Finite Bars and Plates"
+  }
+]

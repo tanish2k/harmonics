@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import re
 
-from .book import Chapter, chapter_dir
+from .book import Chapter, chapter_dir, reading_order
 from .pdf import Page, clean_text
 
 HEADER_MAX_Y = 62.0
@@ -48,7 +48,7 @@ def write_chapter_ocr(doc, ch: Chapter, meta: dict, pages_by_pdf: dict[int, dict
         f"# Chapter {ch.number}. {ch.title}",
         "",
     ]
-    for pdf_page in range(meta["pdf_start"], meta["pdf_end"] + 1):
+    for pdf_page in reading_order(meta, pages_by_pdf):
         book_page = pages_by_pdf[pdf_page]["book"]
         parts.append(f"<!-- page: book {book_page} / pdf {pdf_page} -->")
         parts.append("")

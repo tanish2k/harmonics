@@ -66,6 +66,16 @@ def build_page_map(doc) -> list[dict]:
         if num is not None:
             printed[i], source[i] = num, "opener"
 
+    # The scan has some pages in the wrong order (pdf 165/166 hold printed 153/152).
+    # Two adjacent header numbers that fit their neighbours only after a swap are a swap.
+    for i in range(1, n - 2):
+        a, b = printed[i], printed[i + 1]
+        before, after = printed[i - 1], printed[i + 2]
+        if None in (a, b, before, after) or source[i] != "header" or source[i + 1] != "header":
+            continue
+        if a == b + 1 and before + 1 == b and a + 1 == after:
+            source[i] = source[i + 1] = "header-swapped"
+
     # Reject header numbers that disagree with both neighbours (OCR misreads).
     offsets = [(i + 1 - p) if p is not None else None for i, p in enumerate(printed)]
     for i in range(n):

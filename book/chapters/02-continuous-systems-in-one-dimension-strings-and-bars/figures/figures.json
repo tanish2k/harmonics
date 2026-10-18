@@ -89,12 +89,12 @@
     "pdf_page": 56,
     "caption_ocr": "Fig. 2.7. Spectrum of a string plucked one-fifth of the distance from one end.",
     "box_pt": [
-      28.0,
-      62.0,
-      414.0,
-      173.3
+      28,
+      45,
+      414,
+      168
     ],
-    "method": "below",
+    "method": "override",
     "file": "fig-2-07.png"
   },
   {
@@ -257,12 +257,12 @@
     "pdf_page": 72,
     "caption_ocr": "Fig. 2.19. Three different end conditions for a bar.",
     "box_pt": [
-      28.0,
-      430.5,
-      414.0,
-      599.4
+      28,
+      508,
+      414,
+      594
     ],
-    "method": "below",
+    "method": "override",
     "file": "fig-2-19.png"
   },
   {

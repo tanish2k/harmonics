@@ -1,0 +1,520 @@
+[
+  {
+    "tag": "2.1",
+    "latex": "d F_{\\mathrm{y}} = \\left[ (T \\sin \\theta)_x + \\frac{\\partial(T \\sin \\theta)}{\\partial x} d x \\right] - (T \\sin \\theta)_x = \\frac{\\partial(T \\sin \\theta)}{\\partial x} d x.",
+    "book_page": 35,
+    "pdf_page": 50,
+    "section": "2.2. Transverse Wave Equation for a String"
+  },
+  {
+    "tag": "2.2",
+    "latex": "d F_{\\mathrm{y}} = \\frac{\\partial(T \\partial y / \\partial x)}{\\partial x} d x = T \\frac{\\partial^2 y}{\\partial x^2} d x.",
+    "book_page": 36,
+    "pdf_page": 51,
+    "section": "2.4. Reflection at Fixed and Free Ends"
+  },
+  {
+    "tag": "2.3",
+    "latex": "T \\frac{\\partial^2 y}{\\partial x^2} d x = (\\mu d s) \\frac{\\partial^2 y}{\\partial t^2}.",
+    "book_page": 36,
+    "pdf_page": 51,
+    "section": "2.4. Reflection at Fixed and Free Ends"
+  },
+  {
+    "tag": "2.4",
+    "latex": "\\frac{\\partial^2 y}{\\partial t^2} = \\frac{T}{\\mu} \\frac{\\partial^2 y}{\\partial x^2} = c^2 \\frac{\\partial^2 y}{\\partial x^2}.",
+    "book_page": 36,
+    "pdf_page": 51,
+    "section": "2.4. Reflection at Fixed and Free Ends"
+  },
+  {
+    "tag": "2.5",
+    "latex": "y = f_1 (c t - x) + f_2 (c t + x).",
+    "book_page": 36,
+    "pdf_page": 51,
+    "section": "2.4. Reflection at Fixed and Free Ends"
+  },
+  {
+    "tag": "2.6",
+    "latex": "\\begin{array}{c} \\partial y / \\partial x = - f_1^{\\prime} + f_2^{\\prime}, \\\\ \\partial y / \\partial t = c (f_1^{\\prime} + f_2^{\\prime}), \\end{array}",
+    "book_page": 36,
+    "pdf_page": 51,
+    "section": "2.4. Reflection at Fixed and Free Ends"
+  },
+  {
+    "tag": "2.7",
+    "latex": "f_1 (c t) = - f_2 (c t).",
+    "book_page": 37,
+    "pdf_page": 52,
+    "section": "2.5. Simple Harmonic Solutions to the Wave Equation"
+  },
+  {
+    "tag": "2.8a",
+    "latex": "f_1^{\\prime} (c t) = f_2^{\\prime} (c t).",
+    "book_page": 37,
+    "pdf_page": 52,
+    "section": "2.5. Simple Harmonic Solutions to the Wave Equation"
+  },
+  {
+    "tag": "2.8b",
+    "latex": "f_1 (c t) = f_2 (c t).",
+    "book_page": 37,
+    "pdf_page": 52,
+    "section": "2.5. Simple Harmonic Solutions to the Wave Equation"
+  },
+  {
+    "tag": "2.9",
+    "latex": "\\begin{array}{r l} y (x, t) & = A \\sin \\frac{\\omega}{c} (c t - x) + B \\cos \\frac{\\omega}{c} (c t - x) + C \\sin \\frac{\\omega}{c} (c t + x) \\\\ & \\quad + D \\cos \\frac{\\omega}{c} (c t + x) = A \\sin(\\omega t - k x) + B \\cos(\\omega t - k x) \\\\ & \\quad + C \\sin(\\omega t + k x) + D \\cos(\\omega t + k x), \\end{array}",
+    "book_page": 38,
+    "pdf_page": 53,
+    "section": "2.6. Standing Waves"
+  },
+  {
+    "tag": "2.10",
+    "latex": "\\tilde{y} (x, t) = \\tilde{A} e^{j (\\omega t - k x)} + \\tilde{B} e^{j (\\omega t + k x)},",
+    "book_page": 38,
+    "pdf_page": 53,
+    "section": "2.6. Standing Waves"
+  },
+  {
+    "tag": "2.11",
+    "latex": "y + A [ \\sin(\\omega t - k x) - \\sin(\\omega t + k x) ] + B [ \\cos(\\omega t - k x) - \\cos(\\omega t + k x) ].",
+    "book_page": 38,
+    "pdf_page": 53,
+    "section": "2.6. Standing Waves"
+  },
+  {
+    "tag": "2.12",
+    "latex": "\\begin{array}{c} y = 2 A \\sin k x \\cos \\omega t - 2 B \\sin k x \\sin \\omega t \\\\ = 2 [ A \\cos \\omega t - B \\sin \\omega t ] \\sin k x. \\end{array}",
+    "book_page": 38,
+    "pdf_page": 53,
+    "section": "2.6. Standing Waves"
+  },
+  {
+    "tag": "2.13",
+    "latex": "y_n (x, t) = (A_n \\sin \\omega_n t + B_n \\cos \\omega_n t) \\sin \\frac{\\omega_n x}{c}.",
+    "book_page": 38,
+    "pdf_page": 53,
+    "section": "2.6. Standing Waves"
+  },
+  {
+    "tag": "2.14",
+    "latex": "y = \\sum_n (A_n \\sin \\omega_n t + B_n \\cos \\omega_n t) \\sin k_n x,",
+    "book_page": 38,
+    "pdf_page": 53,
+    "section": "2.6. Standing Waves"
+  },
+  {
+    "tag": "2.15",
+    "latex": "y = \\sum_n C_n \\sin(\\omega_n t + \\phi_n) \\sin k_n x,",
+    "book_page": 38,
+    "pdf_page": 53,
+    "section": "2.6. Standing Waves"
+  },
+  {
+    "tag": "2.16",
+    "latex": "E_n = \\frac{\\omega_n^2 \\mu L}{4} (A_n^2 + B_n^2) = \\frac{\\omega_n^2 \\mu L}{4} C_n^2.",
+    "book_page": 39,
+    "pdf_page": 54,
+    "section": "2.8. Plucked String: Time and Frequency Analyses"
+  },
+  {
+    "tag": "2.17",
+    "latex": "A_n = \\frac{2}{\\omega_n L} \\int_0^L \\dot{y} (x, 0) \\sin \\frac{n \\pi x}{L} d x,",
+    "book_page": 42,
+    "pdf_page": 57,
+    "section": "2.9. Struck String"
+  },
+  {
+    "tag": "2.18",
+    "latex": "B_n = \\frac{2}{L} \\int_0^L y (x, 0) \\sin \\frac{n \\pi x}{L} d x.",
+    "book_page": 42,
+    "pdf_page": 57,
+    "section": "2.9. Struck String"
+  },
+  {
+    "tag": "2.19",
+    "latex": "\\begin{array}{ll} \\dot{y}(x, 0) = 0, & \\\\ y(x, 0) = \\frac{5 h}{L} x, & 0 \\leq x \\geq L / 5, \\\\ = \\frac{5 h}{4} \\left(1 - \\frac{x}{L}\\right), & L / 5 \\leq x \\geq L. \\end{array}",
+    "book_page": 42,
+    "pdf_page": 57,
+    "section": "2.9. Struck String"
+  },
+  {
+    "tag": "2.20",
+    "latex": "\\begin{array}{l} B_n = \\frac{2}{L} \\int_0^{L / 5} \\frac{5 h}{L} x \\sin \\frac{n \\pi x}{L} d x + \\frac{2}{L} \\int_{L / 5}^L \\left(1 - \\frac{x}{L}\\right) \\sin \\frac{n \\pi x}{L} d x \\\\ = \\frac{25 h}{2 n^2 \\pi^2} \\sin \\frac{n \\pi}{5}. \\end{array}",
+    "book_page": 42,
+    "pdf_page": 57,
+    "section": "2.9. Struck String"
+  },
+  {
+    "tag": "2.21",
+    "latex": "M \\frac{\\partial^2 y}{\\partial t^2} = T \\Delta \\left(\\frac{\\partial y}{\\partial x}\\right),",
+    "book_page": 43,
+    "pdf_page": 58,
+    "section": "2.9. Struck String"
+  },
+  {
+    "tag": "2.22",
+    "latex": "v (t) = V e^{- t / \\tau},",
+    "book_page": 43,
+    "pdf_page": 58,
+    "section": "2.9. Struck String"
+  },
+  {
+    "tag": "2.23",
+    "latex": "y (t) = V \\tau(1 - e^{- t / \\tau})",
+    "book_page": 43,
+    "pdf_page": 58,
+    "section": "2.9. Struck String"
+  },
+  {
+    "tag": "2.24",
+    "latex": "\\tilde{F} = - T \\sin \\theta \\cong - T (\\partial \\tilde{y} / \\partial x) \\quad x = 0.",
+    "book_page": 47,
+    "pdf_page": 62,
+    "section": "2.11. Driven String: Impedance"
+  },
+  {
+    "tag": "2.25",
+    "latex": "\\widetilde{A} = F / j k T,",
+    "book_page": 47,
+    "pdf_page": 62,
+    "section": "2.11. Driven String: Impedance"
+  },
+  {
+    "tag": "2.26",
+    "latex": "\\tilde{u} (x, t) = \\frac{F \\omega}{k T} e^{j (\\omega t - k x)} = \\frac{F c}{T} e^{j (\\omega t - k x)}.",
+    "book_page": 47,
+    "pdf_page": 62,
+    "section": "2.11. Driven String: Impedance"
+  },
+  {
+    "tag": "2.27",
+    "latex": "Z_{\\mathrm{in}} = \\frac{\\tilde{f} (t)}{\\tilde{u} (0 , t)}.",
+    "book_page": 47,
+    "pdf_page": 62,
+    "section": "2.11. Driven String: Impedance"
+  },
+  {
+    "tag": "2.28",
+    "latex": "Z_0 = \\frac{T}{c} = \\sqrt{T \\mu} = \\mu c.",
+    "book_page": 48,
+    "pdf_page": 63,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.29",
+    "latex": "\\tilde{y} (x, t) = \\tilde{A} e^{j (\\omega t - k x)} + \\tilde{B} e^{j (\\omega t - k x)}.",
+    "book_page": 48,
+    "pdf_page": 63,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.30",
+    "latex": "F e^{j \\omega t} = T (j k \\widetilde{A} - j k \\widetilde{B}) e^{j \\omega t}.",
+    "book_page": 48,
+    "pdf_page": 63,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.31",
+    "latex": "0 = \\widetilde{A} e^{- j k L} + \\widetilde{B} e^{j k L}.",
+    "book_page": 48,
+    "pdf_page": 63,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.32",
+    "latex": "\\tilde{y} (x, t) = \\frac{F}{k T} \\frac{\\sin k (L - x)}{\\cos k L} e^{j \\omega t},",
+    "book_page": 48,
+    "pdf_page": 63,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.33",
+    "latex": "\\tilde{u} (x, t) = \\frac{j \\omega F}{k T} \\frac{\\sin k (L - x)}{\\cos k L} e^{j \\omega t}.",
+    "book_page": 48,
+    "pdf_page": 63,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.34",
+    "latex": "\\tilde{Z}_{\\mathrm{in}} = f (t) / \\tilde{u} (x, t) = \\frac{- j k T}{\\omega} \\cot k L = - j Z_0 \\cot k L.",
+    "book_page": 48,
+    "pdf_page": 63,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.35",
+    "latex": "- T (\\partial \\tilde{y} / \\partial x)_L = m (\\partial^2 \\tilde{y} / \\partial t^2)_L.",
+    "book_page": 49,
+    "pdf_page": 64,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.36",
+    "latex": "0 = \\tilde{A} e^{j \\omega t} + \\tilde{B} e^{j \\omega t},",
+    "book_page": 49,
+    "pdf_page": 64,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.37",
+    "latex": "\\tilde{y} (x, t) = \\tilde{A} (- e^{- k x} + e^{k x}) e^{j \\omega t} = \\tilde{A} \\sin k x e^{j \\omega t}.",
+    "book_page": 49,
+    "pdf_page": 64,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.38",
+    "latex": "\\cot k L = \\frac{\\omega^2 m}{k T} = \\frac{k y^2 m}{T} \\frac{k m}{\\mu} = \\frac{m}{M} k L,",
+    "book_page": 49,
+    "pdf_page": 64,
+    "section": "2.12. Motion of the End Supports"
+  },
+  {
+    "tag": "2.39",
+    "latex": "F_{\\mathrm{r}} = 2 \\pi^2 \\rho_{\\mathrm{a}} f v n^2 L \\left(\\frac{\\sqrt{2}}{M} + \\frac{1}{2 M^2}\\right),",
+    "book_page": 50,
+    "pdf_page": 65,
+    "section": "2.13.1. Air Damping"
+  },
+  {
+    "tag": "2.40",
+    "latex": "\\tau_1 = \\frac{\\rho}{2 \\pi \\rho_{\\mathrm{a}} f} \\frac{2 M^2}{2 \\sqrt{2} M + 1}.",
+    "book_page": 50,
+    "pdf_page": 65,
+    "section": "2.13.1. Air Damping"
+  },
+  {
+    "tag": "2.41",
+    "latex": "E = E_1 + iE_2.",
+    "book_page": 51,
+    "pdf_page": 66,
+    "section": "2.13.3. Energy Loss Through the Supports"
+  },
+  {
+    "tag": "2.42",
+    "latex": "\\tau_2 = \\frac{1}{\\pi f} \\frac{E_1}{E_2}.",
+    "book_page": 51,
+    "pdf_page": 66,
+    "section": "2.13.3. Energy Loss Through the Supports"
+  },
+  {
+    "tag": "2.43",
+    "latex": "v_n = \\alpha G F_n,",
+    "book_page": 51,
+    "pdf_page": 66,
+    "section": "2.13.3. Energy Loss Through the Supports"
+  },
+  {
+    "tag": "2.44",
+    "latex": "\\tau_3 = (8 \\mu L f^2 G)^{- 1}.",
+    "book_page": 52,
+    "pdf_page": 67,
+    "section": "2.13.3. Energy Loss Through the Supports"
+  },
+  {
+    "tag": "2.45",
+    "latex": "1 / \\tau = 1 / \\tau_1 + 1 / \\tau_2 + 1 / \\tau_3.",
+    "book_page": 52,
+    "pdf_page": 67,
+    "section": "2.13.3. Energy Loss Through the Supports"
+  },
+  {
+    "tag": "2.46",
+    "latex": "\\frac{f}{S} = E \\frac{\\partial w}{\\partial x}.",
+    "book_page": 53,
+    "pdf_page": 68,
+    "section": "2.14. Longitudinal Vibrations of a String or Thin Bar"
+  },
+  {
+    "tag": "2.47",
+    "latex": "d f = f (x + d x) - f (x) = \\frac{\\partial f}{\\partial x} d x = S E \\frac{\\partial^2 w}{\\partial x^2} d x.",
+    "book_page": 53,
+    "pdf_page": 68,
+    "section": "2.14. Longitudinal Vibrations of a String or Thin Bar"
+  },
+  {
+    "tag": "2.48",
+    "latex": "\\frac{\\partial^2 w}{\\partial t^2} = \\frac{E}{\\rho} \\frac{\\partial^2 w}{\\partial x^2} = c_L^2 \\frac{\\partial^2 w}{\\partial x^2}.",
+    "book_page": 53,
+    "pdf_page": 68,
+    "section": "2.14. Longitudinal Vibrations of a String or Thin Bar"
+  },
+  {
+    "tag": "2.49",
+    "latex": "w = f_1 (c_L t - x) + f_2 (c_L t + x).",
+    "book_page": 54,
+    "pdf_page": 69,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.50",
+    "latex": "f_n = n \\frac{c_{\\mathrm{L}}}{2 L} \\quad n = 1, 2, 3, \\dots ,",
+    "book_page": 54,
+    "pdf_page": 69,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.51",
+    "latex": "f_m = m \\frac{c_{\\mathrm{L}}}{4 L} \\quad m = 1, 3, 5, \\dots .",
+    "book_page": 54,
+    "pdf_page": 69,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.52",
+    "latex": "E d S z \\frac{d \\phi}{d x},",
+    "book_page": 54,
+    "pdf_page": 69,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.53",
+    "latex": "M = \\int d M = E \\frac{d \\phi}{d x} \\int z^2 d S.",
+    "book_page": 55,
+    "pdf_page": 70,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.54",
+    "latex": "K^2 = \\frac{1}{S} \\int z^2 d S,",
+    "book_page": 55,
+    "pdf_page": 70,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.55",
+    "latex": "M = E \\frac{d \\phi}{d x} S K^2 \\cong - E S K^2 \\frac{\\partial^2 y}{\\partial x^2},",
+    "book_page": 55,
+    "pdf_page": 70,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.56",
+    "latex": "\\begin{array}{c} \\left(\\frac{\\partial F}{\\partial x}\\right) d x = (\\rho S d x) \\frac{\\partial^2 y}{\\partial t^2} \\\\ - E S K^2 \\frac{\\partial^4 y}{\\partial x^4} = \\rho S \\frac{\\partial^2 y}{\\partial t^2} \\\\ \\frac{\\partial^2 y}{\\partial t^2} = - \\frac{E K^2}{\\rho} \\frac{\\partial^4 y}{\\partial x^4}. \\end{array}",
+    "book_page": 56,
+    "pdf_page": 71,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.57",
+    "latex": "\\gamma = \\pm \\frac{\\omega}{v} \\quad \\text{or} \\quad \\pm j \\frac{\\omega}{v}.",
+    "book_page": 56,
+    "pdf_page": 71,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.58",
+    "latex": "\\tilde{y} (x, t) = e^{j \\omega t} (\\tilde{A} e^{\\omega x / v} + \\tilde{B} e^{- \\omega x / v} + \\tilde{C} e^{j \\omega x / v} + \\tilde{D} e^{- j \\omega x / v}).",
+    "book_page": 56,
+    "pdf_page": 71,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.59",
+    "latex": "y = \\cos(\\omega t + \\phi) \\left[ A \\cosh \\frac{\\omega x}{v} + B \\sinh \\frac{\\omega x}{v} + C \\cos \\frac{\\omega x}{v} + D \\sin \\frac{\\omega x}{v} \\right],",
+    "book_page": 56,
+    "pdf_page": 71,
+    "section": "2.15. Bending Waves in a Bar"
+  },
+  {
+    "tag": "2.60",
+    "latex": "y (x, t) = \\cos(\\omega t + \\phi) \\left[ A \\left(\\cosh \\frac{\\omega x}{v} + \\cos \\frac{\\omega x}{v}\\right) + B \\left(\\sinh \\frac{\\omega x}{v} + \\sin \\frac{\\omega x}{v}\\right) \\right].",
+    "book_page": 57,
+    "pdf_page": 72,
+    "section": "2.16. Bars with Fixed and Free Ends"
+  },
+  {
+    "tag": "2.61",
+    "latex": "\\cosh \\frac{\\omega L}{v} = \\frac{1}{\\cos \\omega L / v}.",
+    "book_page": 58,
+    "pdf_page": 73,
+    "section": "2.16. Bars with Fixed and Free Ends"
+  },
+  {
+    "tag": "2.62",
+    "latex": "\\tan \\frac{\\omega L}{2 v} = \\pm \\tanh \\frac{\\omega L}{2 v}.",
+    "book_page": 58,
+    "pdf_page": 73,
+    "section": "2.16. Bars with Fixed and Free Ends"
+  },
+  {
+    "tag": "2.63",
+    "latex": "f_n = \\frac{\\pi K}{8 L^2} \\sqrt{\\frac{E}{\\rho}} [ 3.011^2, 5^2, 7^2, \\dots , (2 n + 1)^2 ].",
+    "book_page": 58,
+    "pdf_page": 73,
+    "section": "2.16. Bars with Fixed and Free Ends"
+  },
+  {
+    "tag": "2.64",
+    "latex": "f_n = \\frac{\\pi K}{8 L^2} \\sqrt{\\frac{E}{\\rho}} [ 1.194^2, 2.988^2, 5^2, \\dots , (2 n - 1)^2 ].",
+    "book_page": 59,
+    "pdf_page": 74,
+    "section": "2.16. Bars with Fixed and Free Ends"
+  },
+  {
+    "tag": "2.65",
+    "latex": "f_n = \\frac{2 \\pi K}{2 L^2} \\sqrt{\\frac{E}{\\rho}} m^2 \\quad m = 1, 2, 3, \\dots .",
+    "book_page": 60,
+    "pdf_page": 75,
+    "section": "2.17. Vibrations of Thick Bars: Rotary Inertia and Shear Deformation"
+  },
+  {
+    "tag": "2.66",
+    "latex": "\\mu \\frac{\\partial^2 y}{\\partial t^2} = T \\frac{\\partial^2 y}{\\partial x^2} - E S K^2 \\frac{\\partial^4 y}{\\partial x^4}.",
+    "book_page": 61,
+    "pdf_page": 76,
+    "section": "2.19. Dispersion in Stiff and Loaded Strings: Cutoff Frequency"
+  },
+  {
+    "tag": "2.67",
+    "latex": "f_n = n f_1^{\\circ} [ 1 + \\beta + \\beta^2 + \\frac{n^2 \\pi^2}{8} \\beta^2 ],",
+    "book_page": 61,
+    "pdf_page": 76,
+    "section": "2.19. Dispersion in Stiff and Loaded Strings: Cutoff Frequency"
+  },
+  {
+    "tag": "2.68",
+    "latex": "\\begin{array}{l} \\omega_n = 2 \\pi \\frac{n}{2 L} \\sqrt{\\frac{T}{\\rho}} \\bigg(1 + \\beta + \\beta^2 + \\frac{4 k^2}{8 L^2} \\frac{E S}{T} n^2 \\bigg) \\\\ = k \\sqrt{\\frac{T}{\\rho}} \\bigg(1 + \\beta + \\beta^2 + \\frac{K^2 E S}{2 T} k^2 \\bigg) \\\\ = k \\sqrt{\\frac{T}{\\rho}} \\bigg(1 + \\beta + \\beta^2 + \\alpha k^2 \\bigg). \\end{array}",
+    "book_page": 62,
+    "pdf_page": 77,
+    "section": "2.19. Dispersion in Stiff and Loaded Strings: Cutoff Frequency"
+  },
+  {
+    "tag": "2.69",
+    "latex": "v_{\\phi} = \\omega / k \\quad \\text{and} \\quad v_{\\mathrm{g}} = d \\omega / d k.",
+    "book_page": 62,
+    "pdf_page": 77,
+    "section": "2.19. Dispersion in Stiff and Loaded Strings: Cutoff Frequency"
+  },
+  {
+    "tag": "2.70",
+    "latex": "\\omega(k) = 2 \\sqrt{\\frac{T}{m a}} \\sin k a,",
+    "book_page": 62,
+    "pdf_page": 77,
+    "section": "2.19. Dispersion in Stiff and Loaded Strings: Cutoff Frequency"
+  },
+  {
+    "tag": "2.71",
+    "latex": "f_{\\mathrm{c}} = \\frac{1}{\\pi} \\sqrt{\\frac{T}{m a}}.",
+    "book_page": 62,
+    "pdf_page": 77,
+    "section": "2.19. Dispersion in Stiff and Loaded Strings: Cutoff Frequency"
+  },
+  {
+    "tag": "2.72",
+    "latex": "c_{\\mathrm{T}} = \\sqrt{\\frac{G K_{\\mathrm{T}}}{\\rho I}},",
+    "book_page": 63,
+    "pdf_page": 78,
+    "section": "2.20. Torsional Vibrations of a Bar"
+  },
+  {
+    "tag": "2.73",
+    "latex": "G = \\frac{E}{2 (1 + \\nu)}.",
+    "book_page": 63,
+    "pdf_page": 78,
+    "section": "2.20. Torsional Vibrations of a Bar"
+  }
+]

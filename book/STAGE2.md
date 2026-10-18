@@ -36,9 +36,12 @@ Input: `book/.cache/mineru/chNN/equations.check.json`. Each entry has `key` (the
 `"1.58"`, or `"p0040.e3"` for the 3rd display equation on PDF page 40 when it has no number),
 `latex`, and `image` (MinerU's crop of that equation from the page).
 
-1. For each entry, open `image` and compare it with `latex`, symbol by symbol: dots and double
-   dots, tildes, hats, primes, subscripts and superscripts, signs, fractions, roots, brackets,
-   Greek letters, and `j` (the book's imaginary unit) versus `i`.
+1. Run `uv run harmonics-ingest eqsheet -c N`. It writes `book/.cache/eqsheets/chNN-XX.png`, each
+   with up to 8 equation crops labeled `[key]`. For each crop, compare it with the `latex` of the
+   same key in `equations.check.json`, symbol by symbol: dots and double dots, tildes, hats, primes,
+   subscripts and superscripts, signs, fractions, roots, brackets, Greek letters, and `j` (the
+   book's imaginary unit) versus `i`. Symbol rule: write `\nu` where the print shows ν (Poisson's
+   ratio) and `v` where it shows v (velocity); the two glyphs look alike.
 2. If the crop is cut or unclear, open the page image (`uv run harmonics-ingest render -c N`,
    then `book/.cache/pages/pdf-NNNN.png`).
 3. When the LaTeX is wrong, add an entry to `book/chapters/<slug>/equations.review.json`:
@@ -50,7 +53,12 @@ Input: `book/.cache/mineru/chNN/equations.check.json`. Each entry has `key` (the
    }
    ```
 
-   `latex` is the full corrected equation without `\tag`. `note` says what changed.
+   `latex` is the full corrected equation without `\tag`. `note` says what changed and appears
+   in `chapter.md` as `<!-- note: ... -->` below the equation. Other entry forms:
+
+   - `{"note": "as printed; Eq. (3.4) has 1/2pi where 1/2 is meant"}`: keep MinerU's LaTeX, add the note
+     (use it for print errors in the book);
+   - `{"drop": true, "note": "row (c) of Fig. 3.12"}`: remove a block that is not an equation.
    When the book prints an earlier equation again (often in an appendix), the second copy has
    the key `<tag>@p<page>`, for example `"1.2@p0044"`.
 4. Do not "improve" correct LaTeX (spacing, `\mathrm`, `aligned` vs `array` are fine as they are).
@@ -142,3 +150,35 @@ Things that are unclear or that need checks.
 - [ ] Every figure in `figures.json` appears once in `chapter.md`, and every crop is correct.
 - [ ] `summary.md` follows the format above and is in your own words.
 - [ ] `book/README.md` status table is updated.
+
+## Known tool gaps
+
+Found in the chapter 2 and 3 checks. Items 1-6, 8 and 9 are fixed (review `drop` and note-only
+entries, caption paragraphs and panel labels, running headers, continuation joins, table math,
+digit spacing, top-of-page crops, `eqsheet`). Item 7 is open. The list stays as a record.
+
+1. **Figure content read as equations.** MinerU reads the three rows of Fig. 2.19 (p. 57) as
+   text ("Free end", ...) and display equations (`p0072.e5`-`e7`). They show in `chapter.md`
+   next to the crop. `equations.review.json` cannot remove an equation. Fix: accept
+   `{"drop": true}` in a review entry, or skip MinerU blocks that are inside a figure box.
+2. **Missed caption leaves text behind.** When MinerU misses a caption (Figs. 2.19 and 2.21),
+   the caption stays as a plain paragraph, panel labels "(a)", "(b)", "(c)" stay as paragraphs,
+   and the crop goes to the end of the page with the OCR caption. The OCR caption of Fig. 2.21
+   is damaged ("(nK/L2 )JEiP"). Fix: use a text block that starts with `Fig. N.M.` as the
+   caption, put the crop there, and drop the panel-label paragraphs.
+3. **Running header kept.** pdf 73 keeps the header "2. Continuous Systems in One Dimension:
+   Strings and Bars" as a paragraph.
+4. **Continued paragraph joined to a caption.** pdf 64/65: the text that continues on the next
+   page is added to the end of the Fig. 2.14 caption.
+5. **Table math.** Table 2.1 cells keep MinerU `<eq>...</eq>` tags instead of `$...$`.
+6. **Digit spacing.** `tidy_latex` leaves `3. 0 1 1^2` in Eqs. (2.63) and (2.64). It renders
+   correctly, but search for "3.011" fails. Fix: join spaced digit runs.
+7. **Display line read as inline math.** On p. 58, the printed display line after "Cross
+   multiply" (the $\cosh^2 \dots = \sinh^2 \dots$ line before Eq. (2.61)) became an inline
+   `$...$` paragraph, so it is not in the check list.
+8. **Figure at the page top is cut.** When no text is above a figure, the cropper uses
+   `HEADER_MAX_Y` as the top. Fig. 2.7 (pdf 56, no running header) starts above it, so the top
+   was cut. Fix: on such pages, search up for ink to the top margin. (Override added for now.)
+9. **Check aids.** Two helpers made the check faster: (a) labeled montages of 6 equation crops
+   per image, (b) page images with the `figures.json` boxes drawn on them. A command such as
+   `harmonics-ingest eqsheet -c N` and `sheet --boxes` would give every agent the same aids.

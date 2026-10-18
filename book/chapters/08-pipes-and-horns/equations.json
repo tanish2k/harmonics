@@ -1,0 +1,604 @@
+[
+  {
+    "tag": "8.1",
+    "latex": "p (x, t) = p \\exp[ j (- k x + \\omega t) ],",
+    "book_page": 172,
+    "pdf_page": 185,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.2",
+    "latex": "U (x, t) = \\left(\\frac{S p}{\\rho c}\\right) \\exp[ j (- k x + \\omega t) ],",
+    "book_page": 172,
+    "pdf_page": 185,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.3",
+    "latex": "Z_0 (x) = \\frac{p (x , t)}{U (x , t)} = \\frac{\\rho c}{S}.",
+    "book_page": 173,
+    "pdf_page": 186,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.4",
+    "latex": "\\frac{\\partial p}{\\partial r} = 0 \\qquad \\text{at} \\qquad r = a,",
+    "book_page": 173,
+    "pdf_page": 186,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.5",
+    "latex": "\\frac{1}{r} \\frac{\\partial}{\\partial r} \\left(r \\frac{\\partial p}{\\partial r}\\right) + \\frac{1}{r^2} \\frac{\\partial^2 p}{\\partial \\phi^2} + \\frac{\\partial^2 p}{\\partial x^2} = \\frac{1}{c^2} \\frac{\\partial^2 p}{\\partial t^2},",
+    "book_page": 173,
+    "pdf_page": 186,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.6",
+    "latex": "p_{m n} (r, \\phi , x) = p_{\\sin}^{\\cos} (m \\phi) J_m \\left(\\frac{\\pi q_{m n} r}{a}\\right) \\exp[ j (- k_{m n} x + \\omega t) ],",
+    "book_page": 173,
+    "pdf_page": 186,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.7",
+    "latex": "k_{m n}^2 = \\left(\\frac{\\omega}{c}\\right)^2 - \\left(\\frac{\\pi q_{m n}}{a}\\right)^2.",
+    "book_page": 174,
+    "pdf_page": 187,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.8",
+    "latex": "\\omega_c = \\frac{\\pi q_{m n} c}{a}.",
+    "book_page": 174,
+    "pdf_page": 187,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.9",
+    "latex": "u = \\frac{j}{\\rho \\omega} \\nabla p",
+    "book_page": 174,
+    "pdf_page": 187,
+    "section": "8.1. Infinite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.10",
+    "latex": "r_{\\mathrm{v}} = \\left(\\frac{\\omega \\rho}{\\eta}\\right)^{1 / 2} a.",
+    "book_page": 176,
+    "pdf_page": 189,
+    "section": "8.2. Wall Losses"
+  },
+  {
+    "tag": "8.11",
+    "latex": "r_{\\mathrm{t}} = \\left(\\frac{\\omega \\rho C_{\\mathrm{p}}}{\\kappa}\\right)^{1 / 2} a,",
+    "book_page": 176,
+    "pdf_page": 189,
+    "section": "8.2. Wall Losses"
+  },
+  {
+    "tag": "8.12",
+    "latex": "r_{\\mathrm{v}} \\approx 632.8 a f^{1 / 2} (1 - 0.0029 \\Delta T),",
+    "book_page": 176,
+    "pdf_page": 189,
+    "section": "8.2. Wall Losses"
+  },
+  {
+    "tag": "8.13",
+    "latex": "r_{\\mathrm{t}} \\approx 532.2 a f^{1 / 2} (1 - 0.0031 \\Delta T),",
+    "book_page": 176,
+    "pdf_page": 189,
+    "section": "8.2. Wall Losses"
+  },
+  {
+    "tag": "8.14",
+    "latex": "v \\approx c \\left[ 1 - \\frac{1}{r_{\\mathrm{v}} \\sqrt{2}} - \\frac{(\\gamma - 1)}{r_{\\mathrm{t}} \\sqrt{2}} \\right] \\approx c \\left[ 1 - \\frac{1 . 65 \\times 10^{- 3}}{a f^{1 / 2}} \\right],",
+    "book_page": 177,
+    "pdf_page": 190,
+    "section": "8.2. Wall Losses"
+  },
+  {
+    "tag": "8.15",
+    "latex": "\\left| \\alpha \\approx \\frac{\\omega}{c} \\left[ \\frac{1}{r_{\\mathrm{v}} \\sqrt{2}} + \\frac{(\\gamma - 1)}{r_{\\mathrm{t}} \\sqrt{2}} \\right] \\approx \\frac{3 \\times 10^{- 5} f^{1 / 2}}{a}, \\right.",
+    "book_page": 177,
+    "pdf_page": 190,
+    "section": "8.2. Wall Losses"
+  },
+  {
+    "tag": "8.16",
+    "latex": "p (x, t) = [ A e^{- j k x} + B e^{j k x} ] e^{i \\omega t}.",
+    "book_page": 178,
+    "pdf_page": 191,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.17",
+    "latex": "U (x, t) = \\left(\\frac{S}{\\rho c}\\right) \\left[ A e^{- j k x} - B e^{j k x} \\right] e^{j \\omega t}.",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.18",
+    "latex": "\\frac{p (L , t)}{U (L , t)} = Z_{\\mathrm{L}},",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.19",
+    "latex": "Z_0 = \\rho c / S",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.20",
+    "latex": "\\frac{B}{A} = e^{- 2 j k L} \\left[ \\frac{(Z_{\\mathrm{L}} - Z_0)}{(Z_{\\mathrm{L}} + Z_0)} \\right],",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.21",
+    "latex": "R = \\left| \\frac{B}{A} \\right|^2 = \\left| \\frac{Z_{\\mathrm{L}} - Z_0}{Z_{\\mathrm{L}} + Z_0} \\right|^2.",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.22",
+    "latex": "Z_{\\mathrm{IN}} = Z_0 \\left[ \\frac{A + B}{A - B} \\right],",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.23",
+    "latex": "Z_{\\mathrm{IN}} = Z_0 \\left[ \\frac{Z_{\\mathrm{L}} \\cos k L + j Z_0 \\sin k L}{j Z_{\\mathrm{L}} \\sin k L + Z_0 \\cos k L} \\right].",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.24",
+    "latex": "Z_{\\mathrm{IN}}^{(\\mathsf{S T})} = - j Z_0 \\cot k L.",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.25",
+    "latex": "Z_{\\mathrm{IN}}^{(\\mathrm{OP})} = j Z_0 \\tan k L.",
+    "book_page": 179,
+    "pdf_page": 192,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.26",
+    "latex": "\\omega^{(\\mathrm{ST})} = \\frac{(2 n - 1) \\pi c}{2 L},",
+    "book_page": 180,
+    "pdf_page": 193,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.27",
+    "latex": "\\omega^{(\\mathrm{OP})} = \\frac{n \\pi c}{L},",
+    "book_page": 180,
+    "pdf_page": 193,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.28",
+    "latex": "Z^{(\\mathrm{F})} = R + j X,",
+    "book_page": 180,
+    "pdf_page": 193,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.29",
+    "latex": "R = Z_0 \\left[ \\frac{(k a)^2}{2} - \\frac{(k a)^4}{2^2 \\cdot 3} + \\frac{(k a)^6}{2^2 \\cdot 3^2 \\cdot 4} - \\dots \\right],",
+    "book_page": 180,
+    "pdf_page": 193,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.30",
+    "latex": "X = \\frac{Z_0}{\\pi k^2 a^2} \\left[ \\frac{(2 k a)^3}{3} - \\frac{(2 k a)^5}{3^2 \\cdot 5} + \\frac{(2 k a)^7}{3^2 \\cdot 5^2 \\cdot 7} - \\dots \\right],",
+    "book_page": 180,
+    "pdf_page": 193,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.31",
+    "latex": "Z^{(\\mathrm{F})} \\approx j Z_0 k \\left(\\frac{8 a}{3 \\pi}\\right).",
+    "book_page": 180,
+    "pdf_page": 193,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.32",
+    "latex": "\\Delta^{(\\mathbf{F})} = \\frac{8 a}{3 \\pi} \\approx 0.85 a.",
+    "book_page": 181,
+    "pdf_page": 194,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.33",
+    "latex": "\\Delta^{(0)} \\approx 0.61 a.",
+    "book_page": 181,
+    "pdf_page": 194,
+    "section": "8.3. Finite Cylindrical Pipes"
+  },
+  {
+    "tag": "8.34",
+    "latex": "\\left[ \\frac{2 J_1 (k a \\sin \\theta)}{k a \\sin \\theta} \\right]^2.",
+    "book_page": 183,
+    "pdf_page": 196,
+    "section": "8.5. Impedance Curves"
+  },
+  {
+    "tag": "8.35",
+    "latex": "Z_{\\mathrm{IN}} = Z_0 \\left[ \\frac{\\tanh \\alpha L + j \\tan(\\omega L / v)}{1 + j \\tanh \\alpha L \\tan(\\omega L / v)} \\right].",
+    "book_page": 183,
+    "pdf_page": 196,
+    "section": "8.5. Impedance Curves"
+  },
+  {
+    "tag": "8.36",
+    "latex": "\\nabla^2 p = \\frac{1}{c^2} \\frac{\\partial^2 p}{\\partial t^2},",
+    "book_page": 186,
+    "pdf_page": 199,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.37",
+    "latex": "\\nabla^2 p + k^2 p = 0,",
+    "book_page": 186,
+    "pdf_page": 199,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.38",
+    "latex": "\\frac{1}{S} \\frac{\\partial}{\\partial x} \\left(S \\frac{\\partial p}{\\partial x}\\right) = \\frac{1}{c^2} \\frac{\\partial^2 p}{\\partial t^2},",
+    "book_page": 188,
+    "pdf_page": 201,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.39",
+    "latex": "p = \\psi S^{- 1 / 2}",
+    "book_page": 189,
+    "pdf_page": 202,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.40",
+    "latex": "S = \\pi a^2,",
+    "book_page": 189,
+    "pdf_page": 202,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.41",
+    "latex": "\\frac{\\partial^2 \\psi}{\\partial x^2} + \\left(k^2 - \\frac{1}{a} \\frac{\\partial^2 a}{\\partial x^2}\\right) \\psi = 0,",
+    "book_page": 189,
+    "pdf_page": 202,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.42",
+    "latex": "k^2 \\equiv \\left(\\frac{\\omega}{c}\\right)^2 \\gtrsim \\frac{1}{a} \\frac{d^2 a}{d x^2} \\equiv F.",
+    "book_page": 189,
+    "pdf_page": 202,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.43",
+    "latex": "F \\approx \\frac{1}{R_{\\mathrm{L}} R_{\\mathrm{T}}}.",
+    "book_page": 189,
+    "pdf_page": 202,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.44",
+    "latex": "F = \\frac{1}{a} \\frac{d^2 a}{d x^2},",
+    "book_page": 189,
+    "pdf_page": 202,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.45",
+    "latex": "a = A e^{m x} + B e^{- m x},",
+    "book_page": 190,
+    "pdf_page": 203,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.46",
+    "latex": "a = a_0 [ \\cosh(m x) + T \\sinh(m x) ],",
+    "book_page": 190,
+    "pdf_page": 203,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.47",
+    "latex": "p = \\left(\\frac{p_0}{a}\\right) e^{j \\omega t} e^{- j \\sqrt{k^2 - m^2} x}",
+    "book_page": 190,
+    "pdf_page": 203,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.48",
+    "latex": "a = a_0 \\exp(m x).",
+    "book_page": 190,
+    "pdf_page": 203,
+    "section": "8.6. Horns"
+  },
+  {
+    "tag": "8.49",
+    "latex": "a = a_0 \\cosh(m x),",
+    "book_page": 191,
+    "pdf_page": 204,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.50",
+    "latex": "a = a_0 \\left(1 + \\frac{x}{x_0}\\right),",
+    "book_page": 191,
+    "pdf_page": 204,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.51",
+    "latex": "Z_{\\mathrm{IN}} = \\frac{\\rho c}{S_1} \\left\\{\\frac{j Z_{\\mathrm{L}} \\left[ \\sin k \\left(L - \\theta_2\\right) / \\sin k \\theta_2 \\right] + \\left(\\rho c / S_2\\right) \\sin k L}{Z_{\\mathrm{L}} \\left[ \\sin k \\left(L + \\theta_1 - \\theta_2\\right) / \\sin k \\theta_1 \\sin k \\theta_2 \\right] - \\left(j \\rho c / S_2\\right) \\left[ \\sin k \\left(L + \\theta_1\\right) / \\sin k \\theta_1 \\right]} \\right\\},",
+    "book_page": 191,
+    "pdf_page": 204,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.52",
+    "latex": "Z_{\\mathrm{IN}} = \\frac{\\rho c}{S_1} \\left[ \\frac{Z_{\\mathrm{L}} \\cos(b L + \\theta) + j (\\rho c / S_2) \\sin b L}{j Z_{\\mathrm{L}} \\sin b L + (\\rho c / S_2) \\cos(b L - \\theta)} \\right],",
+    "book_page": 191,
+    "pdf_page": 204,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.53",
+    "latex": "Z_{\\mathrm{IN}} = j \\left(\\frac{\\rho c}{S_1}\\right) \\frac{\\sin k L \\sin k \\theta_1}{\\sin k (L + \\theta_1)}.",
+    "book_page": 192,
+    "pdf_page": 205,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.54",
+    "latex": "\\sin k (L + \\theta_1) = 0,",
+    "book_page": 192,
+    "pdf_page": 205,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.55",
+    "latex": "k L = n \\pi - \\tan^{- 1} k x_1.",
+    "book_page": 192,
+    "pdf_page": 205,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.56",
+    "latex": "Z_{\\mathrm{IN}} = j \\left(\\frac{\\rho c}{S_1}\\right) \\frac{\\sin k (L - \\theta_2) \\sin k \\theta_1}{\\sin k (L + \\theta_1 - \\theta_2)}.",
+    "book_page": 193,
+    "pdf_page": 206,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.57",
+    "latex": "(k x_2 - \\tan^{- 1} k x_2) - k_1 x_1 = n \\pi .",
+    "book_page": 193,
+    "pdf_page": 206,
+    "section": "8.7. Finite Conical and Exponential Horns"
+  },
+  {
+    "tag": "8.58",
+    "latex": "S = B x^{- 2 \\varepsilon} \\quad \\text{or} \\quad a = b x^{- \\varepsilon},",
+    "book_page": 194,
+    "pdf_page": 207,
+    "section": "8.8. Bessel Horns"
+  },
+  {
+    "tag": "8.59",
+    "latex": "\\psi = x^{1 / 2} J_{\\varepsilon + 1 / 2} (k x),",
+    "book_page": 194,
+    "pdf_page": 207,
+    "section": "8.8. Bessel Horns"
+  },
+  {
+    "tag": "8.60",
+    "latex": "p (x) = A x^{\\varepsilon + 1 / 2} J_{\\varepsilon + 1 / 2} (k x).",
+    "book_page": 194,
+    "pdf_page": 207,
+    "section": "8.8. Bessel Horns"
+  },
+  {
+    "tag": "8.61",
+    "latex": "Z_{\\mathrm{c}} = \\frac{j \\rho c}{S_1} \\left(\\cot k L_1 + \\frac{1}{k x_1}\\right)^{- 1},",
+    "book_page": 196,
+    "pdf_page": 209,
+    "section": "8.9. Compound Horns"
+  },
+  {
+    "tag": "8.62",
+    "latex": "j Z_{\\mathrm{c}} \\sin k L_2 + \\left(\\frac{\\rho c}{S_1}\\right) \\cos k L_2 = 0,",
+    "book_page": 197,
+    "pdf_page": 210,
+    "section": "8.9. Compound Horns"
+  },
+  {
+    "tag": "8.63",
+    "latex": "\\tan k L_2 - \\cot k L_1 - \\left(\\frac{1}{k x_1}\\right) = 0.",
+    "book_page": 197,
+    "pdf_page": 210,
+    "section": "8.9. Compound Horns"
+  },
+  {
+    "tag": "8.64",
+    "latex": "\\tan k L_2 - \\left(\\frac{b}{k}\\right) \\cot b L_1 - \\left(\\frac{m}{k}\\right) = 0,",
+    "book_page": 197,
+    "pdf_page": 210,
+    "section": "8.9. Compound Horns"
+  },
+  {
+    "tag": "8.65",
+    "latex": "S (x, t) = S_0 (x, t) + \\delta S (x, t).",
+    "book_page": 198,
+    "pdf_page": 211,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.66",
+    "latex": "\\omega = \\omega_0 + \\delta \\omega ,",
+    "book_page": 198,
+    "pdf_page": 211,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.67",
+    "latex": "p (x, t) = \\beta p_0 (x, t) + p_1 (x, t),",
+    "book_page": 198,
+    "pdf_page": 211,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.68",
+    "latex": "\\frac{1}{S_0} \\frac{d \\delta S}{d x} \\frac{d p_0}{d x} - \\frac{\\delta S}{S_0^2} \\frac{d S_0}{d x} \\frac{d p_0}{d x} = - \\frac{2 \\omega_0 \\delta \\omega}{c^2} p_0 + \\text{terms in} p_1.",
+    "book_page": 198,
+    "pdf_page": 211,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.69",
+    "latex": "\\delta \\omega = - \\frac{c^2}{2\\omega_0N} \\int S_0 \\frac{d}{dx} \\left(\\frac{\\delta S}{S_0}\\right) p_0 \\frac{dp_0}{dx} dx,",
+    "book_page": 199,
+    "pdf_page": 212,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.70",
+    "latex": "N = \\int S_0 p_0^2 d x.",
+    "book_page": 199,
+    "pdf_page": 212,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.71",
+    "latex": "\\delta S (y) = \\Delta \\delta(x - x_0),",
+    "book_page": 199,
+    "pdf_page": 212,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.72",
+    "latex": "\\delta \\omega = \\frac{c^2 \\Delta}{2 \\omega_0 N} \\left[ \\frac{d}{d x} \\left(p_0 \\frac{d p_0}{d x}\\right) \\right]_{x = x_0}.",
+    "book_page": 199,
+    "pdf_page": 212,
+    "section": "8.10. Perturbations"
+  },
+  {
+    "tag": "8.73",
+    "latex": "U (t) = \\int_{- \\infty}^{\\infty} U (\\omega) e^{j \\omega t} d \\omega ,",
+    "book_page": 201,
+    "pdf_page": 214,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.74",
+    "latex": "p (t) = \\int_{- \\infty}^{\\infty} Z (\\omega) U (\\omega) e^{j \\omega t} d \\omega",
+    "book_page": 201,
+    "pdf_page": 214,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.75",
+    "latex": "p (t) = \\int_{- \\infty}^t G (t - t^{\\prime}) U (t^{\\prime}) d t^{\\prime}.",
+    "book_page": 201,
+    "pdf_page": 214,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.76",
+    "latex": "G (t) = Z_0 \\delta(t) + \\tilde{G} (t),",
+    "book_page": 201,
+    "pdf_page": 214,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.77",
+    "latex": "r (\\omega) = \\frac{Z (\\omega) - Z_0}{Z (\\omega) + Z_0},",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.78",
+    "latex": "p (t) = Z_0 U (t) + \\int_0^{\\infty} r (t^{\\prime}) [ Z_0 U (t - t^{\\prime}) + p (t - t^{\\prime}) ] d t^{\\prime},",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.79",
+    "latex": "Z = j Z_0\\tan kL,",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.80",
+    "latex": "r (\\omega) = - e^{- 2 j \\omega L / c}",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.81",
+    "latex": "r (t) = - \\int e^{j \\omega t} e^{- j \\omega L / c} d \\omega = - \\delta(t - \\tau),",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.82",
+    "latex": "\\tau = 2 L / c.",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.83",
+    "latex": "p (t) = Z_0 U (t) - Z_0 U (t - \\tau) - p (t - \\tau),",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.84",
+    "latex": "p (t) = p (t - 2 \\tau) + Z_0 [ U (t) - 2 U (t - \\tau) + U (t - 2 \\tau) ].",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.85",
+    "latex": "p (t) = p (t - 2 \\tau),",
+    "book_page": 202,
+    "pdf_page": 215,
+    "section": "8.12. The Time Domain"
+  },
+  {
+    "tag": "8.86",
+    "latex": "U (t) = U (t - \\tau),",
+    "book_page": 203,
+    "pdf_page": 216,
+    "section": "References"
+  }
+]

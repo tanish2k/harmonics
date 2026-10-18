@@ -1,0 +1,268 @@
+[
+  {
+    "tag": "5.1",
+    "latex": "m \\frac{d^2 y}{d t^2} + R \\frac{d y}{d t} + K y = F (t),",
+    "book_page": 125,
+    "pdf_page": 140,
+    "section": "Nonlinear Systems"
+  },
+  {
+    "tag": "5.2",
+    "latex": "m \\frac{d^2 y}{d t^2} + R \\frac{d y}{d t} + K y = F \\left(y, \\frac{d y}{d t}, t\\right),",
+    "book_page": 126,
+    "pdf_page": 141,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.3",
+    "latex": "\\ddot{y} + \\omega_0^2 y = g (y, \\dot{y}, t),",
+    "book_page": 126,
+    "pdf_page": 141,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.4",
+    "latex": "\\omega_0 = \\left(\\frac{K}{m}\\right)^{1 / 2},",
+    "book_page": 126,
+    "pdf_page": 141,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.5",
+    "latex": "g = \\frac{F - R \\dot{y}}{m} \\equiv f - 2 \\alpha \\dot{y},",
+    "book_page": 126,
+    "pdf_page": 141,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.6",
+    "latex": "y (t) = a \\sin(\\omega_0 t + \\phi),",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.7",
+    "latex": "y (t) = a (t) \\sin[ \\omega_0 t + \\phi(t) ],",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.8",
+    "latex": "\\dot{y} = \\dot{a} \\sin(\\omega_0 t + \\phi) + a (\\omega_0 + \\dot{\\phi}) \\cos(\\omega_0 t + \\phi).",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.9",
+    "latex": "\\dot{y} = a \\omega_0 \\cos(\\omega_0 t + \\phi),",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.10",
+    "latex": "\\dot{a} \\sin(\\omega_0 t + \\phi) + a \\dot{\\phi} \\cos(\\omega_0 t + \\phi) = 0.",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.11",
+    "latex": "\\dot{a} \\omega_0 \\cos(\\omega_0 t + \\phi) - a \\omega_0 \\dot{\\phi} \\sin(\\omega_0 t + \\phi) = g.",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.12",
+    "latex": "\\dot{a} = \\frac{g}{\\omega_0} \\cos(\\omega_0 t + \\phi),",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.13",
+    "latex": "\\dot{\\phi} = - \\frac{g}{a \\omega_0} \\sin(\\omega_0 t + \\phi),",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.14",
+    "latex": "\\left| a (t) = a (t_0) + \\int_{t_0}^t \\langle \\dot{a} \\rangle d t. \\right.",
+    "book_page": 127,
+    "pdf_page": 142,
+    "section": "5.1. A General Method of Solution"
+  },
+  {
+    "tag": "5.15",
+    "latex": "a (t) \\approx a (t_0) e^{- \\alpha(t - t_0)} \\sin(\\omega_0 t + \\phi_0),",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.16",
+    "latex": "g = f \\sin \\omega t - 2 \\alpha \\dot{y},",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.17",
+    "latex": "\\langle \\dot{a} \\rangle = \\frac{f}{2 \\omega_0} \\sin[ (\\omega - \\omega_0) t - \\phi ] - \\alpha a,",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.18",
+    "latex": "\\langle \\dot{\\phi} \\rangle = - \\frac{f}{2 a \\omega_0} \\cos[ (\\omega - \\omega_0) t - \\phi ].",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.19",
+    "latex": "\\phi = (\\omega - \\omega_0) t + \\phi_0,",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.20",
+    "latex": "\\langle \\dot{\\phi} \\rangle = - \\frac{f}{2 a \\omega_0} \\cos \\phi_0.",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.21",
+    "latex": "\\cos \\phi_0 = - \\frac{2 a \\omega_0 (\\omega - \\omega_0)}{f},",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.22",
+    "latex": "a = - \\frac{f}{2 \\alpha \\omega_0} \\sin \\phi_0,",
+    "book_page": 128,
+    "pdf_page": 143,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.23",
+    "latex": "\\begin{array}{c} | a | = \\frac{f}{2 \\alpha \\omega_0} \\left[ 1 - \\frac{4 a^2 \\omega_0^2 (\\omega - \\omega_0)^2}{f^2} \\right]^{1 / 2} \\\\ \\approx \\frac{f}{2 \\alpha \\omega_0} \\left[ 1 - \\frac{(\\omega - \\omega_0)^2}{2 \\alpha^2} \\right], \\end{array}",
+    "book_page": 129,
+    "pdf_page": 144,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.24",
+    "latex": "g = f (t) - 2 \\alpha y - \\beta y^2.",
+    "book_page": 129,
+    "pdf_page": 144,
+    "section": "5.2. Illustrative Examples"
+  },
+  {
+    "tag": "5.25",
+    "latex": "\\ddot{y} + \\omega_0^2 y = g (y, \\dot{y}),",
+    "book_page": 130,
+    "pdf_page": 145,
+    "section": "5.3. The Self-Excited Oscillator"
+  },
+  {
+    "tag": "5.26",
+    "latex": "g = \\dot{y} \\mathbf{a} (1 - y^2).",
+    "book_page": 131,
+    "pdf_page": 146,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.27",
+    "latex": "\\mathcal{L} \\psi - \\frac{\\partial^2 \\psi}{\\partial t^2} = 0,",
+    "book_page": 131,
+    "pdf_page": 146,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.28",
+    "latex": "\\mathcal{L} \\psi_n + \\omega_n^2 \\psi_n = 0",
+    "book_page": 131,
+    "pdf_page": 146,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.29",
+    "latex": "\\mathcal{L} G_{\\omega} + \\omega^2 G_{\\omega} = - \\delta(\\mathbf{r} - \\mathbf{r}_0),",
+    "book_page": 132,
+    "pdf_page": 147,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.30",
+    "latex": "G_{\\omega} (\\mathbf{r}, \\mathbf{r}_0) = \\sum_n a_n \\psi_n (\\mathbf{r}),",
+    "book_page": 132,
+    "pdf_page": 147,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.31",
+    "latex": "\\sum_n a_n (\\omega_n^2 - \\omega^2) \\psi_n (\\mathbf{r}) = \\delta(\\mathbf{r} - \\mathbf{r}_0).",
+    "book_page": 132,
+    "pdf_page": 147,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.32",
+    "latex": "\\int \\psi_n (\\mathbf{r}) \\psi_m (\\mathbf{r}) \\mathbf{d r} = \\delta_{n m},",
+    "book_page": 132,
+    "pdf_page": 147,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.33",
+    "latex": "G_{\\omega} (\\mathbf{r}, \\mathbf{r}_0) = \\sum_n \\frac{\\psi_n (\\mathbf{r}_0) \\psi_n (\\mathbf{r})}{\\omega_n^2 - \\omega^2}.",
+    "book_page": 132,
+    "pdf_page": 147,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.34",
+    "latex": "\\Psi(\\mathbf{r}, t) = \\sum_{\\omega} \\left[ \\int G_{\\omega} (\\mathbf{r}, \\mathbf{r}_0) F_{\\omega} (\\mathbf{r}_0) \\mathbf{d r}_0 \\right] \\sin(\\omega t + \\theta).",
+    "book_page": 132,
+    "pdf_page": 147,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.35",
+    "latex": "y_n = a_n \\sin(\\omega t + \\phi_n) \\psi_n (\\mathbf{r}),",
+    "book_page": 132,
+    "pdf_page": 147,
+    "section": "5.4. Multimode Systems"
+  },
+  {
+    "tag": "5.36",
+    "latex": "\\ddot{y}_n + \\omega_n^2 y_n = \\sum_{\\omega} F_{\\omega} \\sin(\\omega t + \\theta_{\\omega}).",
+    "book_page": 133,
+    "pdf_page": 148,
+    "section": "5.5. Mode Locking in Self-Excited Systems"
+  },
+  {
+    "tag": "5.37",
+    "latex": "\\ddot{y}_n + \\omega_n^2 y_n = g_n (y_n, y_m, \\dots ; \\dot{y}_n, \\dot{y}_m, \\dots),",
+    "book_page": 133,
+    "pdf_page": 148,
+    "section": "5.5. Mode Locking in Self-Excited Systems"
+  },
+  {
+    "tag": "5.38",
+    "latex": "m \\omega_n \\approx n \\omega_m.",
+    "book_page": 134,
+    "pdf_page": 149,
+    "section": "5.5. Mode Locking in Self-Excited Systems"
+  }
+]

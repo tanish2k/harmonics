@@ -316,14 +316,14 @@
   },
   {
     "tag": "1.46",
-    "latex": "m = \\rho S L = \\rho(\\pi a^2) \\left(\\frac{1 6 a}{3 \\pi}\\right) = 5. 3 3 \\rho a^3.",
+    "latex": "m = \\rho S L = \\rho(\\pi a^2) \\left(\\frac{16 a}{3 \\pi}\\right) = 5.33 \\rho a^3.",
     "book_page": 13,
     "pdf_page": 28,
     "section": "1.6.3. Simple Pendulum"
   },
   {
     "tag": "1.47",
-    "latex": "f_0 = \\frac{c}{2 \\pi} \\sqrt{\\frac{1 . 8 5 a}{V}}.",
+    "latex": "f_0 = \\frac{c}{2 \\pi} \\sqrt{\\frac{1 . 85 a}{V}}.",
     "book_page": 13,
     "pdf_page": 28,
     "section": "1.6.3. Simple Pendulum"
@@ -547,7 +547,7 @@
   },
   {
     "tag": "1.79",
-    "latex": "x_2 = \\left(\\frac{K A}{m \\omega^2} + \\frac{3 b A^3}{4 m \\omega^2} + \\frac{F_0}{m \\omega^2}\\right) \\cos \\omega t + \\frac{b A^3}{3 6 m \\omega^2} \\cos 3 \\omega t.",
+    "latex": "x_2 = \\left(\\frac{K A}{m \\omega^2} + \\frac{3 b A^3}{4 m \\omega^2} + \\frac{F_0}{m \\omega^2}\\right) \\cos \\omega t + \\frac{b A^3}{36 m \\omega^2} \\cos 3 \\omega t.",
     "book_page": 27,
     "pdf_page": 42,
     "section": "1.12. Nonlinear Vibrations of a Simple System"

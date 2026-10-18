@@ -1,0 +1,415 @@
+[
+  {
+    "tag": "16.1",
+    "latex": "h = H \\cos \\left(\\frac{2 \\pi x}{\\lambda}\\right)",
+    "book_page": 426,
+    "pdf_page": 437,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.2",
+    "latex": "u_{\\text{sinuous}} = \\frac{V}{1 + \\coth k b},",
+    "book_page": 427,
+    "pdf_page": 438,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.3",
+    "latex": "u_{\\text{varicose}} = \\frac{V}{1 + \\tanh k b}.",
+    "book_page": 428,
+    "pdf_page": 439,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.4",
+    "latex": "\\mu_{\\text{sinuous}} = k (\\coth k b)^{1 / 2},",
+    "book_page": 428,
+    "pdf_page": 439,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.5",
+    "latex": "\\mu_{\\text{varicose}} = k (\\tanh k b)^{1 / 2},",
+    "book_page": 429,
+    "pdf_page": 440,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.6",
+    "latex": "V (x, z) = 0.4543 \\dots \\left(\\frac{J^2}{\\nu x}\\right)^{1 / 3} \\operatorname{sech}^2 \\left(\\frac{z}{b}\\right),",
+    "book_page": 429,
+    "pdf_page": 440,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.7",
+    "latex": "b = 3.635 \\dots \\left(\\frac{v^2}{J}\\right)^{1 / 3} x^{2 / 3}.",
+    "book_page": 429,
+    "pdf_page": 440,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.8",
+    "latex": "J = \\int_{- \\infty}^{\\infty} V^2 d z,",
+    "book_page": 429,
+    "pdf_page": 440,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "16.9",
+    "latex": "u = 1.016 \\dots(J \\omega)^{1 / 3}",
+    "book_page": 429,
+    "pdf_page": 440,
+    "section": "16.1. Dynamics of an Air Jet"
+  },
+  {
+    "tag": "\\((16.10)\\",
+    "latex": "h_1 = - j \\left(\\frac{v}{\\omega}\\right) \\exp j \\omega t.",
+    "book_page": 432,
+    "pdf_page": 443,
+    "section": "16.2. Disturbance of an Air Jet"
+  },
+  {
+    "tag": "16.11",
+    "latex": "h (x) = - j \\left(\\frac{v}{\\omega}\\right) \\left\\{\\exp j \\omega t - \\exp \\mu x \\exp \\left[ j \\omega \\left(t - \\frac{x}{u}\\right) \\right] \\right\\}.",
+    "book_page": 432,
+    "pdf_page": 443,
+    "section": "16.2. Disturbance of an Air Jet"
+  },
+  {
+    "tag": "16.12",
+    "latex": "V = \\sqrt{\\frac{2 p_0}{\\rho}},",
+    "book_page": 434,
+    "pdf_page": 445,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.13",
+    "latex": "S_{\\mathrm{p}} = S_{\\mathrm{m}} + S_{\\mathrm{j}}, \\quad S_{\\mathrm{p}} v_{\\mathrm{p}} = (S_{\\mathrm{m}} + S_{\\mathrm{j}}) v_{\\mathrm{m}} + S_{\\mathrm{j}} V.",
+    "book_page": 434,
+    "pdf_page": 445,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.14",
+    "latex": "\\rho \\Delta x \\left(\\frac{d v_{\\mathrm{p}}}{d t}\\right) + (p_{\\mathrm{p}} - p_{\\mathrm{m}}) = \\rho A_{\\mathrm{jp}} (1 - A_{\\mathrm{jp}}) V^2,",
+    "book_page": 435,
+    "pdf_page": 446,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.15",
+    "latex": "A_{\\mathrm{jp}} = \\frac{S_{\\mathrm{j}}}{S_{\\mathrm{p}}}.",
+    "book_page": 435,
+    "pdf_page": 446,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.16",
+    "latex": "p_{\\mathrm{m}} = p_{\\mathrm{m0}} - Z_{\\mathrm{m}} v_{\\mathrm{m}} S_{\\mathrm{m}},",
+    "book_page": 435,
+    "pdf_page": 446,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.17",
+    "latex": "\\mathsf{p}_{\\mathsf{p}} = \\mathsf{p}_{\\mathsf{p 0}} + \\mathsf{Z}_{\\mathsf{p}}^{\\prime} \\mathsf{v}_{\\mathsf{p}} \\mathsf{S}_{\\mathsf{p}},",
+    "book_page": 435,
+    "pdf_page": 446,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.18",
+    "latex": "\\left| U_{\\mathrm{p}} = U_{\\mathrm{I}} + U_{\\mathrm{II}} + U_{\\mathrm{III}}, \\right|",
+    "book_page": 435,
+    "pdf_page": 446,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.19",
+    "latex": "U_{\\mathrm{I}} = \\left(\\frac{Z_{\\mathrm{m}}}{Z_{\\mathrm{p}} + Z_{\\mathrm{m}}}\\right) S_{\\mathrm{p}} V A_{\\mathrm{jp}},",
+    "book_page": 435,
+    "pdf_page": 446,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.20",
+    "latex": "U_{\\mathrm{II}} = \\left(\\frac{\\rho V^2}{Z_{\\mathrm{p}} + Z_{\\mathrm{m}}}\\right) A_{\\mathrm{jp}},",
+    "book_page": 435,
+    "pdf_page": 446,
+    "section": "16.3. Jet-Resonator Interaction"
+  },
+  {
+    "tag": "16.21",
+    "latex": "Z_{\\mathrm{m}} = \\frac{j \\rho \\omega \\Delta L}{S_{\\mathrm{p}}},",
+    "book_page": 436,
+    "pdf_page": 447,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.22",
+    "latex": "U_{\\mathrm{p}} = \\frac{(\\rho V + j \\rho \\omega \\Delta L) V S_{\\mathrm{j}}}{S_{\\mathrm{p}} Z_{\\mathrm{s}}},",
+    "book_page": 436,
+    "pdf_page": 447,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.23",
+    "latex": "Z_{\\mathrm{s}} = Z_{\\mathrm{p}} + Z_{\\mathrm{m}},",
+    "book_page": 436,
+    "pdf_page": 447,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.24",
+    "latex": "p_{\\mathrm{p}} - p_{\\mathrm{m}} \\approx \\frac{\\rho V^2 S_{\\mathrm{j}}}{S_{\\mathrm{p}}} = \\frac{\\rho V U_{\\mathrm{j}}}{S_{\\mathrm{p}}},",
+    "book_page": 437,
+    "pdf_page": 448,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.25",
+    "latex": "U_{\\mathrm{m}} = v_{\\mathrm{m}} S_{\\mathrm{m}} = p_{\\mathrm{m}} Y_{\\mathrm{m}} \\approx \\frac{p_{\\mathrm{m}} S_{\\mathrm{p}}}{j \\omega \\rho \\Delta L},",
+    "book_page": 437,
+    "pdf_page": 448,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.26",
+    "latex": "h (l) \\approx j \\left(\\frac{v_{\\mathrm{m}}}{\\omega}\\right) \\exp \\mu l \\exp \\left(- \\frac{j \\omega l}{u}\\right),",
+    "book_page": 437,
+    "pdf_page": 448,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.27",
+    "latex": "U_{\\mathrm{j}} = - V W h (l),",
+    "book_page": 437,
+    "pdf_page": 448,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.28",
+    "latex": "U_{\\mathrm{j}} = - \\frac{V W G}{\\rho \\omega^2 \\Delta L} \\left(\\frac{S_{\\mathrm{p}}}{S_{\\mathrm{m}}}\\right) p_{\\mathrm{m}},",
+    "book_page": 437,
+    "pdf_page": 448,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.29",
+    "latex": "G = \\exp \\mu l \\exp \\left(- \\frac{j \\omega l}{u}\\right).",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.30",
+    "latex": "U = U_{\\mathrm{m}} - U_{\\mathrm{j}} = p_{\\mathrm{m}} \\left[ \\frac{S_{\\mathrm{p}}}{j \\rho \\omega \\Delta L} + \\frac{V W G}{\\rho \\omega^2 \\Delta L} \\left(\\frac{S_{\\mathrm{p}}}{S_{\\mathrm{m}}}\\right) \\right];",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.31",
+    "latex": "p_{\\mathrm{p}} = p_{\\mathrm{m}} \\left(1 - \\frac{V^2 W G}{\\omega^2 \\Delta L S_{\\mathrm{m}}}\\right),",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.32",
+    "latex": "Y_{\\mathrm{g}} = U / p_{\\mathrm{p}} \\approx \\frac{S_{\\mathrm{p}}}{j \\rho \\omega \\Delta L} + \\frac{V W G}{\\rho \\omega^2 \\Delta L} \\left(\\frac{S_{\\mathrm{p}}}{S_{\\mathrm{m}}}\\right) \\left[ 1 + \\frac{V}{j \\omega \\Delta L} \\right],",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.33",
+    "latex": "Y_{\\mathrm{g}} = Y_{\\mathrm{m}} + Y_{\\mathrm{j}},",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.34",
+    "latex": "Y_{\\mathrm{j}} \\approx \\frac{V W}{\\rho \\omega^2 \\Delta L} \\left(\\frac{S_{\\mathrm{p}}}{S_{\\mathrm{m}}}\\right) \\left[ 1 + \\frac{V}{j \\omega \\Delta L} \\right] \\exp \\mu l \\exp \\left(- \\frac{j \\omega l}{u}\\right).",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.35",
+    "latex": "\\phi = \\tan^{- 1} \\left(\\frac{V}{\\omega \\Delta L}\\right),",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.36",
+    "latex": "Y_{\\mathrm{j}} \\approx \\frac{V W}{\\rho \\omega^2 \\Delta L} \\left(\\frac{S_{\\mathrm{p}}}{S_{\\mathrm{m}}}\\right) \\exp \\mu l \\exp \\left[ - j \\left(\\frac{\\omega l}{u} + \\phi\\right) \\right],",
+    "book_page": 438,
+    "pdf_page": 449,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.37",
+    "latex": "p_0 = \\frac{1}{2} \\rho V^2 \\approx 2 \\rho u^2.",
+    "book_page": 439,
+    "pdf_page": 450,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.38",
+    "latex": "Y_{\\mathrm{p}} = - j \\left(\\frac{S_{\\mathrm{p}}}{\\rho L}\\right) \\cot k L,",
+    "book_page": 440,
+    "pdf_page": 451,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.39",
+    "latex": "Y_{\\mathrm{m}} = - \\frac{j S_{\\mathrm{p}}}{\\rho \\omega \\Delta L},",
+    "book_page": 440,
+    "pdf_page": 451,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.40",
+    "latex": "\\mathrm{Y}_{\\mathrm{j}} + \\mathrm{Y}_{\\mathrm{m}} + \\mathrm{Y}_{\\mathrm{p}} = 0.",
+    "book_page": 440,
+    "pdf_page": 451,
+    "section": "16.4. The Regenerative Excitation Mechanism"
+  },
+  {
+    "tag": "16.41",
+    "latex": "V (z) = V_0 \\operatorname{sech}^2 \\left(\\frac{z}{b}\\right),",
+    "book_page": 442,
+    "pdf_page": 453,
+    "section": "16.5. Jet Drive Nonlinearity"
+  },
+  {
+    "tag": "16.42",
+    "latex": "U_{\\mathrm{j}} = W \\int_{- \\infty}^{h_0} V_0 \\operatorname{sech}^2 \\left(\\frac{z - h}{b}\\right) d z = W b V_0 \\left\\{\\tanh \\left(\\frac{h_0 - h}{b}\\right) + 1 \\right\\}.",
+    "book_page": 442,
+    "pdf_page": 453,
+    "section": "16.5. Jet Drive Nonlinearity"
+  },
+  {
+    "tag": "16.43",
+    "latex": "h = a \\cos \\omega t,",
+    "book_page": 443,
+    "pdf_page": 454,
+    "section": "16.5. Jet Drive Nonlinearity"
+  },
+  {
+    "tag": "16.44",
+    "latex": "\\ddot{x}_n + 2 \\alpha_n \\dot{x}_n + \\omega_n^2 x_n = g (\\dot{x}_1, \\dot{x}_2, \\dots , \\dot{x}_n, \\dots),",
+    "book_page": 444,
+    "pdf_page": 455,
+    "section": "16.6. Transients and Mode Transitions"
+  },
+  {
+    "tag": "16.45",
+    "latex": "Z_{\\mathrm{in}} = \\frac{j \\rho c}{S_1} \\times \\frac{\\sin k L \\sin k \\theta_1}{\\sin k (L + \\theta_1)},",
+    "book_page": 451,
+    "pdf_page": 462,
+    "section": "16.8. The Recorder"
+  },
+  {
+    "tag": "16.46",
+    "latex": "k \\theta_1 = \\tan^{- 1} k x_1.",
+    "book_page": 451,
+    "pdf_page": 462,
+    "section": "16.8. The Recorder"
+  },
+  {
+    "tag": "16.47",
+    "latex": "\\omega_n = \\frac{n \\pi c}{L},",
+    "book_page": 451,
+    "pdf_page": 462,
+    "section": "16.8. The Recorder"
+  },
+  {
+    "tag": "16.48",
+    "latex": "\\tan k \\Delta L = \\frac{k M S}{\\rho},",
+    "book_page": 452,
+    "pdf_page": 463,
+    "section": "16.8. The Recorder"
+  },
+  {
+    "tag": "16.49",
+    "latex": "\\Delta L = \\frac{M S}{\\rho},",
+    "book_page": 453,
+    "pdf_page": 464,
+    "section": "16.8. The Recorder"
+  },
+  {
+    "tag": "16.50",
+    "latex": "Z_{\\mathrm{e}} = j M \\omega = \\frac{j \\rho l_{\\mathrm{e}} \\omega}{S_{\\mathrm{e}}},",
+    "book_page": 456,
+    "pdf_page": 467,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.51",
+    "latex": "Z_{\\mathrm{c}} = \\frac{1}{j \\omega C} = \\frac{\\rho c^2}{j \\omega V},",
+    "book_page": 456,
+    "pdf_page": 467,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.52",
+    "latex": "Z_0 = \\frac{\\rho c}{S},",
+    "book_page": 456,
+    "pdf_page": 467,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.53",
+    "latex": "j Z_0 \\tan k \\Delta L = (Z_{\\mathrm{e}}^{- 1} + Z_{\\mathrm{c}}^{- 1})^{- 1},",
+    "book_page": 457,
+    "pdf_page": 468,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.54",
+    "latex": "\\Delta L = \\frac{c}{\\omega} \\tan^{- 1} \\left[ \\frac{M \\omega}{Z_0 (1 - M C \\omega^2)} \\right].",
+    "book_page": 457,
+    "pdf_page": 468,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.55",
+    "latex": "p_0 = \\sin k (x + \\Delta L),",
+    "book_page": 457,
+    "pdf_page": 468,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.56",
+    "latex": "S (x) = S_0 + \\Delta S (x).",
+    "book_page": 457,
+    "pdf_page": 468,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.57",
+    "latex": "\\frac{\\delta \\omega}{\\omega_0} = - \\frac{\\Delta L^{\\prime}}{L} = \\frac{1}{L} \\int_0^L \\frac{\\Delta S (x)}{S_0} \\cos[ 2 k (x + \\Delta L) ] d x,",
+    "book_page": 458,
+    "pdf_page": 469,
+    "section": "16.9. The Flute"
+  },
+  {
+    "tag": "16.58",
+    "latex": "p_0 \\approx 0.8 f,",
+    "book_page": 462,
+    "pdf_page": 473,
+    "section": "16.12. Performance Technique"
+  },
+  {
+    "tag": "16.59",
+    "latex": "l \\approx 0.14 f^{- 1 / 2},",
+    "book_page": 462,
+    "pdf_page": 473,
+    "section": "16.12. Performance Technique"
+  }
+]

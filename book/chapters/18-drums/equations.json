@@ -1,0 +1,177 @@
+[
+  {
+    "tag": "18.1",
+    "latex": "U_m (r) = A J_m \\left(k_1 r\\right) + B J_m \\left(k_2 r\\right),",
+    "book_page": 499,
+    "pdf_page": 508,
+    "section": "18.2. Bending Stiffness"
+  },
+  {
+    "tag": "18.2",
+    "latex": "U_m (a) = A J_m (k_1 a) + B J_m (k_2 a) = 0.",
+    "book_page": 499,
+    "pdf_page": 508,
+    "section": "18.2. Bending Stiffness"
+  },
+  {
+    "tag": "18.3",
+    "latex": "U_m^{\\prime \\prime} (a) = A k_1^2 J_m^{\\prime \\prime} (k_1 a) + B k_2^2 J_m^{\\prime \\prime} (k_2 a) = 0,",
+    "book_page": 499,
+    "pdf_page": 508,
+    "section": "18.2. Bending Stiffness"
+  },
+  {
+    "tag": "18.4",
+    "latex": "J_m^{\\prime \\prime} (\\xi) = \\frac{d^2}{d \\xi^2} J_m (\\xi).",
+    "book_page": 499,
+    "pdf_page": 508,
+    "section": "18.2. Bending Stiffness"
+  },
+  {
+    "tag": "18.5",
+    "latex": "\\begin{array}{l} \\frac{J_m (k_2 a)}{k_2^2 J_m^{\\prime \\prime} (k_2 a)} = \\frac{J_m (k_1 a)}{k_1^2 J_m^{\\prime \\prime} (k_1 a)} \\\\ \\qquad = \\frac{- a^2 J_m (k_1 a)}{k_1 a J_m^{\\prime} (k_1 a) + (k_1^2 a^2 - m^2) J_m (k_1 a)}, \\end{array}",
+    "book_page": 499,
+    "pdf_page": 508,
+    "section": "18.2. Bending Stiffness"
+  },
+  {
+    "tag": "18.6",
+    "latex": "J_m (i k_2 a) \\simeq \\text{constant} \\frac{e^{k_2 a}}{\\sqrt{k_2 a}},",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.7",
+    "latex": "\\frac{J_m (k_2 a)}{k_2^2 J_m^{\\prime \\prime} (k_2 a)} \\simeq \\frac{1}{k_2^2} \\simeq \\frac{S^4}{c^2}.",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.8",
+    "latex": "J_m (k_{m n}^0 a) = 0.",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.9",
+    "latex": "k_1 = k_{m n}^0 + \\Delta k_{m n}",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.10",
+    "latex": "J_m (k_1 a) \\simeq J_m^{\\prime} (k_{m n}^0 a) (a \\Delta k_{m n})",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.11",
+    "latex": "\\frac{\\Delta k_{m n}}{k_{m n}^0} \\simeq - \\frac{S^4}{c^2 a^2} = - 8.1 \\times 10^{- 6}.",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.12",
+    "latex": "\\frac{\\Delta \\omega_{m n}}{\\omega_{m n}^0} = \\frac{\\Delta \\omega_{m n}}{k_{m n}^0 c}",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.13",
+    "latex": "\\begin{array}{c} \\omega_{m n} = \\sqrt{c^2 k_1^2 + k_1^4 S^4} = \\sqrt{c^2 (k_{m n}^0)^2 + (k_{m n}^0)^4 S^4} \\\\ \\qquad + \\left(\\frac{d \\omega}{d k_1}\\right)_{k_1} \\Delta k_{m n} + \\dots \\end{array}",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.14",
+    "latex": "\\frac{\\Delta \\omega_{m n}}{\\omega_{m n}^0} \\simeq \\left(1 + 2 \\frac{S^4}{c^4} \\left(\\omega_{m n}^0\\right)^2\\right) \\left(- \\frac{S^4}{c^2 a^2}\\right) \\simeq 6.2 \\times 10^{- 4} - 8.1 \\times 10^{- 6}",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.15",
+    "latex": "m = \\frac{\\rho_0 c_a \\pi a^2 X_1}{\\omega},",
+    "book_page": 500,
+    "pdf_page": 509,
+    "section": "18.3. Piston Approximation for Air Loading"
+  },
+  {
+    "tag": "18.16",
+    "latex": "\\overline{{\\left(\\nabla^2 \\frac{1}{c_a^2} - \\frac{\\partial^2}{\\partial t^2}\\right) p = 0}},",
+    "book_page": 502,
+    "pdf_page": 511,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.17",
+    "latex": "\\left(\\nabla^2 + \\frac{\\omega^2}{c_a^2}\\right) p (\\mathbf{r}) = 0.",
+    "book_page": 502,
+    "pdf_page": 511,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.18",
+    "latex": "\\left| \\begin{array}{l} \\left(\\nabla^2 + \\frac{\\omega^2}{c_a^2}\\right) G_{\\mathrm{in}} (\\mathbf{r} | \\mathbf{r}^{\\prime}) \\\\ = \\left[ \\frac{1}{\\rho} \\frac{\\partial}{\\partial \\rho} \\left(\\rho \\frac{\\partial}{\\partial \\rho}\\right) + \\frac{1}{\\rho^2} \\frac{\\partial^2}{\\partial \\phi^2} + \\frac{\\partial^2}{\\partial z^2} + \\frac{\\omega^2}{c_a^2} \\right] G_{\\mathrm{in}} (\\rho , \\phi , z | \\rho^{\\prime}, \\phi^{\\prime}, z^{\\prime}) \\\\ = - 4 \\pi \\delta(\\mathbf{r} - \\mathbf{r}^{\\prime}) = - 4 \\pi \\frac{\\delta(\\rho - \\rho^{\\prime})}{\\rho} \\delta(\\phi - \\phi^{\\prime}) \\delta(z - z^{\\prime}); \\end{array} \\right.",
+    "book_page": 502,
+    "pdf_page": 511,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.19",
+    "latex": "G_{\\mathrm{in}} (\\mathbf{r} | \\mathbf{r}^{\\prime}) = G_{\\mathrm{in}} (\\mathbf{r}^{\\prime} | \\mathbf{r});",
+    "book_page": 503,
+    "pdf_page": 512,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.20",
+    "latex": "\\frac{\\partial G_{\\mathrm{in}}}{\\partial \\rho^{\\prime}} (\\mathbf{r} | \\mathbf{r}^{\\prime}) \\Bigg |_{\\rho^{\\prime} = a} = \\frac{\\partial G_{\\mathrm{in}}}{\\partial z^{\\prime}} (\\mathbf{r} | \\mathbf{r}^{\\prime}) \\Bigg |_{z^{\\prime} = 0, L} = 0.",
+    "book_page": 503,
+    "pdf_page": 512,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.21",
+    "latex": "\\begin{array}{c} p (\\mathbf{r}) = \\frac{1}{4 \\pi} \\int_0^a \\rho^{\\prime} d \\rho^{\\prime} \\int_0^{2 \\pi} d \\phi^{\\prime} G_{\\mathrm{in}} (\\rho , \\phi , z | \\rho^{\\prime}, \\phi^{\\prime}, L) \\frac{\\partial p}{\\partial z^{\\prime}} (\\rho^{\\prime}, \\phi^{\\prime}, L_{-}) \\\\ - \\frac{1}{4 \\pi} \\int_0^{a_{\\mathrm{v}}} \\rho^{\\prime} d \\rho^{\\prime} \\int^{2 \\pi} d \\phi^{\\prime} G_{\\mathrm{in}} (\\rho , \\phi , z | \\rho^{\\prime}, \\phi^{\\prime}, 0) \\frac{\\partial p}{\\partial z^{\\prime}} (\\rho^{\\prime}, \\phi^{\\prime}, 0), \\end{array}",
+    "book_page": 503,
+    "pdf_page": 512,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.22",
+    "latex": "\\begin{array}{l} G_{\\mathrm{in}} (\\rho , \\phi , z | \\rho^{\\prime}, \\phi^{\\prime}, z^{\\prime}) = - 4 \\pi \\sum_{m = - \\infty}^{\\infty} \\frac{e^{i m (\\phi - \\phi^{\\prime})}}{2 \\pi} \\\\ \\qquad \\times \\sum_{n = 1}^{\\infty} \\frac{J_m [ y_{m n} (\\rho / a) ] J_m [ y_{m n} (\\rho^{\\prime} / a) ]}{a^2 (1 - m^2 / y_{m n}^2) J_m^2 (y_{m n})} \\\\ \\qquad \\times \\frac{\\cos(\\gamma_{m n} z_{<}) \\cos[ \\gamma_{m n} (L - z_{>}) ]}{\\gamma_{m n} \\sin(\\gamma_{m n} L)}. \\end{array}",
+    "book_page": 503,
+    "pdf_page": 512,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.23",
+    "latex": "p (\\rho , \\phi , L_{+}) = - \\frac{1}{4 \\pi} \\int_0^a \\rho^{\\prime} d \\rho^{\\prime} \\int_0^{2 \\pi} d \\phi^{\\prime} G_{\\mathrm{out}} (\\rho , \\phi , L_{+} | \\rho^{\\prime}, \\phi^{\\prime}, L) \\frac{\\partial p}{\\partial z^{\\prime}} \\left(\\rho^{\\prime}, \\phi^{\\prime}, 0\\right),",
+    "book_page": 503,
+    "pdf_page": 512,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.24",
+    "latex": "\\begin{array}{l} G_{\\mathrm{out}} (\\mathbf{r} | \\mathbf{r}^{\\prime}) = \\frac{e^{i (\\omega / c_a) \\sqrt{(x - x^{\\prime})^2 + (y - y^{\\prime})^2 + (z - z^{\\prime})^2}}}{\\sqrt{(x - x^{\\prime})^2 + (y - y^{\\prime})^2 + (z - z^{\\prime})^2}} \\\\ \\qquad + \\frac{e^{i (\\omega / c_a) \\sqrt{(x - x^{\\prime})^2 + (y - y^{\\prime})^2 + (z + z^{\\prime} - 2 L)^2}}}{\\sqrt{(x - x^{\\prime})^2 + (y - y^{\\prime})^2 + (z + z^{\\prime} - 2 L)^2}} \\end{array} .",
+    "book_page": 503,
+    "pdf_page": 512,
+    "section": "18.4. Green Function Method for Calculating Air Loading"
+  },
+  {
+    "tag": "18.25",
+    "latex": "f (z) = \\frac{1}{2 \\pi} \\sqrt{\\frac{T_0 + K d^2}{\\sigma}}.",
+    "book_page": 513,
+    "pdf_page": 522,
+    "section": "18.9. Bass Drums"
+  }
+]

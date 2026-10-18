@@ -1,0 +1,82 @@
+{
+  "p0080.e4": {
+    "latex": "F_{\\mathrm{x}} = - T d y \\frac{\\partial^2 z}{\\partial y^2} d x.",
+    "note": "as printed: the book has dy^2 in the denominator; the derivation needs dx^2"
+  },
+  "p0081.e1": {
+    "latex": "T d x d y \\left(\\frac{\\partial^2 z}{\\partial x^2} + \\frac{\\partial^2 z}{\\partial y^2}\\right) = \\sigma d x d y \\frac{\\partial^2 z}{\\partial t^2}",
+    "note": "spurious \\boxed frame removed (no box in print)"
+  },
+  "3.4": {
+    "latex": "f_{m n} = \\frac{1}{2 \\pi} \\sqrt{\\frac{T}{\\sigma}} \\sqrt{\\frac{m^2}{L_{\\mathrm{x}}^2} + \\frac{n^2}{L_{\\mathrm{y}}^2}}, \\quad m, n = 1, 2, \\dots .",
+    "note": "as printed: Eq. (3.3) and the omega^2 line above give a factor 1/2, not 1/(2 pi)"
+  },
+  "3.5": {
+    "latex": "z (x, y, t) = (a z_{m n} + b z_{n m}) \\cos \\omega_{m n t} \\quad \\text{where} \\quad a^2 + b^2 = 1.",
+    "note": "as printed: t is set in the subscript of omega_mn; read as cos(omega_mn t)"
+  },
+  "3.6": {
+    "latex": "z = \\frac{2 F}{T} \\ln \\frac{a}{r},",
+    "note": "as printed: a force balance on the circle 2 pi r gives F/(2 pi T), not 2F/T"
+  },
+  "3.10": {
+    "latex": "c_{\\mathrm{L}}^{\\prime} = \\sqrt{\\frac{E (1 - \\nu)}{\\rho(1 + \\nu) (1 - 2 \\nu)}}.",
+    "note": "v -> \\nu (Poisson's ratio; print uses Greek nu, velocity v has a different glyph)"
+  },
+  "3.11": {
+    "latex": "\\frac{\\partial^2 z}{\\partial t^2} + \\frac{E h^2}{1 2 \\rho(1 - \\nu^2)} \\nabla^4 z = 0,",
+    "note": "v -> \\nu (Poisson's ratio; print uses Greek nu, velocity v has a different glyph)"
+  },
+  "3.12": {
+    "latex": "\\nabla^4 Z - \\frac{1 2 \\rho(1 - \\nu^2) \\omega^2}{E h^2} Z = \\nabla^4 Z - k^4 Z = 0,",
+    "note": "v -> \\nu (Poisson's ratio; print uses Greek nu, velocity v has a different glyph)"
+  },
+  "p0087.e3": {
+    "latex": "k^2 = \\frac{\\sqrt{1 2} \\omega}{h} \\sqrt{\\frac{\\rho(1 - \\nu^2)}{E}} = \\frac{\\sqrt{1 2} \\omega}{c_{\\mathrm{L}} h}.",
+    "note": "v -> \\nu (Poisson's ratio; print uses Greek nu, velocity v has a different glyph)"
+  },
+  "3.17": {
+    "latex": "Z = A \\sin \\frac{(m + 1) \\pi x}{L_{\\mathrm{x}}} \\sin \\frac{(n + 1) \\pi y}{L_{\\mathrm{y}}},",
+    "note": "braces added around the second denominator L_y"
+  },
+  "p0093.e1": {
+    "latex": "\\text{(not an equation: row (c) of Fig. 3.12, which the figure shows)}",
+    "note": "MinerU read row (c) of the Fig. 3.12 diagram as an equation; the figure crop already contains it"
+  },
+  "3.20": {
+    "latex": "\\frac{f +}{f -} = \\sqrt{\\frac{1 + 0 . 7 2 0 5 \\nu}{1 - 0 . 7 2 0 5 \\nu}}.",
+    "note": "v -> \\nu (Poisson's ratio)"
+  },
+  "3.21": {
+    "latex": "f_{1 1} = \\frac{c_{\\mathrm{T}}}{2 L_{\\mathrm{y}}} = \\frac{h}{L_{\\mathrm{x}} L_{\\mathrm{y}}} \\sqrt{\\frac{G}{\\rho}} = \\frac{h}{L^2} \\sqrt{\\frac{E}{2 \\rho(1 + \\nu)}} = \\frac{h c_{\\mathrm{L}}}{L^2} \\sqrt{\\frac{1 - \\nu}{2}},",
+    "note": "v -> \\nu (Poisson's ratio)"
+  },
+  "p0097.e1": {
+    "latex": "\\frac{\\nu_{i j}}{E_i} = \\frac{\\nu_{j i}}{E_j}, \\qquad i, j = \\mathrm{L}, \\mathrm{R}, \\mathrm{T}.",
+    "note": "v -> \\nu (Poisson's ratio)"
+  },
+  "p0099.e2": {
+    "latex": "c_{\\mathrm{x}} = \\sqrt{E_{\\mathrm{x}} / \\rho \\left(1 - \\nu_{\\mathrm{x}} \\nu_{\\mathrm{y}}\\right)} \\quad \\text{and} \\quad c_{\\mathrm{y}} = \\sqrt{E_{\\mathrm{y}} / \\rho \\left(1 - \\nu_{\\mathrm{x}} \\nu_{\\mathrm{y}}\\right)}",
+    "note": "v -> \\nu (Poisson's ratio)"
+  },
+  "3.21'": {
+    "latex": "f_{1 1} = \\frac{h}{L_{\\mathrm{x}} L_{\\mathrm{y}}} \\sqrt{\\frac{G}{p}} \\approx \\frac{h c_{\\mathrm{y}} c_{\\mathrm{x}}}{L_{\\mathrm{y}} L_{\\mathrm{x}}} \\sqrt{\\frac{1 - \\sqrt{V_{\\mathrm{yx}} V_{\\mathrm{xy}}}}{2}}.",
+    "note": "as printed: this inserted line prints p, V_yx V_xy and I where rho, nu_yx nu_xy and 1 are meant"
+  },
+  "2.73'": {
+    "latex": "G = \\frac{\\sqrt{E_{\\mathrm{x}} E_{\\mathrm{y}}}}{2 (1 + \\sqrt{\\nu_{\\mathrm{x}} \\nu_{\\mathrm{y}}})}.",
+    "note": "v -> \\nu (Poisson's ratio)"
+  },
+  "3.22": {
+    "latex": "\\frac{\\partial^2 z}{\\partial t^2} = \\frac{T}{\\sigma} \\nabla^2 z - \\frac{h^2 E}{1 2 \\rho(1 - \\nu^2)} \\nabla^4 z = c^2 \\nabla^2 z - S^4 \\nabla^4 z,",
+    "note": "v -> \\nu (Poisson's ratio)"
+  },
+  "3.23": {
+    "latex": "k^2 + \\frac{k^2 S^4}{c^4} - \\frac{\\omega^2}{c^2} = 0.",
+    "note": "as printed: consistent with Eqs. (3.22) and (3.24) the middle term is k^4 S^4 / c^2"
+  },
+  "3.30": {
+    "latex": "Z = 8 \\sqrt{B \\sigma} = 8 \\sqrt{\\frac{E \\sigma}{1 - \\nu^2} \\frac{h^3}{1 2}},",
+    "note": "v -> \\nu (Poisson's ratio)"
+  }
+}

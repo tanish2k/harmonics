@@ -1,0 +1,275 @@
+[
+  {
+    "tag": "14.1",
+    "latex": "a = b (x + x_0)^{- \\gamma},",
+    "book_page": 368,
+    "pdf_page": 379,
+    "section": "14.2. Horn Profiles"
+  },
+  {
+    "tag": "14.2",
+    "latex": "f_n \\approx \\left[ \\frac{c}{4 (l + x_0)} \\right] \\{(2 n - 1) + \\beta[ \\gamma(\\gamma + 1) ]^{1 / 2} \\},",
+    "book_page": 368,
+    "pdf_page": 379,
+    "section": "14.2. Horn Profiles"
+  },
+  {
+    "tag": "14.3",
+    "latex": "f_n \\approx \\frac{n c}{2 (l + x_0)}.",
+    "book_page": 368,
+    "pdf_page": 379,
+    "section": "14.2. Horn Profiles"
+  },
+  {
+    "tag": "14.4",
+    "latex": "- \\frac{d a}{d x} = \\frac{\\gamma a}{x + x_0},",
+    "book_page": 369,
+    "pdf_page": 380,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.5",
+    "latex": "C = \\frac{V}{\\rho c^2},",
+    "book_page": 370,
+    "pdf_page": 381,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.6",
+    "latex": "L = \\frac{\\rho l_{\\mathrm{c}}}{S_{\\mathrm{c}}},",
+    "book_page": 370,
+    "pdf_page": 381,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.7",
+    "latex": "Z_{\\mathrm{p}} = j Z_0 \\tan k l,",
+    "book_page": 370,
+    "pdf_page": 381,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.8",
+    "latex": "Z_0 = \\frac{\\rho c}{S},",
+    "book_page": 370,
+    "pdf_page": 381,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.9",
+    "latex": "k = \\frac{\\omega}{c} - j \\alpha .",
+    "book_page": 371,
+    "pdf_page": 382,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.10",
+    "latex": "\\alpha \\approx 2 \\times 10^{- 5} \\left(\\frac{\\omega}{S}\\right)^{1 / 2}.",
+    "book_page": 371,
+    "pdf_page": 382,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.11",
+    "latex": "Z_{\\mathrm{IN}} = \\frac{R + Z_{\\mathrm{p}} + j \\omega L}{1 - \\omega^2 L C + j \\omega C (R + Z_{\\mathrm{p}})}.",
+    "book_page": 371,
+    "pdf_page": 382,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.12",
+    "latex": "\\omega_0 = (L C)^{- 1 / 2}",
+    "book_page": 371,
+    "pdf_page": 382,
+    "section": "14.3. Mouthpieces"
+  },
+  {
+    "tag": "14.13",
+    "latex": "R \\approx Z_0 \\quad \\text{for} \\quad k a \\geq 2,",
+    "book_page": 373,
+    "pdf_page": 384,
+    "section": "14.4. Radiation"
+  },
+  {
+    "tag": "14.14",
+    "latex": "P \\approx \\rho c (\\pi a^2 u^2) \\quad \\text{for} \\quad k a \\geq 2.",
+    "book_page": 374,
+    "pdf_page": 385,
+    "section": "14.4. Radiation"
+  },
+  {
+    "tag": "14.15",
+    "latex": "\\left[ \\frac{2 J_1 (k a \\sin \\theta)}{k a \\sin \\theta} \\right]^2,",
+    "book_page": 375,
+    "pdf_page": 386,
+    "section": "14.5. Slides and Valves"
+  },
+  {
+    "tag": "14.16",
+    "latex": "\\sin \\theta_0 \\approx \\frac{3 . 8}{k a}.",
+    "book_page": 375,
+    "pdf_page": 386,
+    "section": "14.5. Slides and Valves"
+  },
+  {
+    "tag": "14.17",
+    "latex": "U = a_1 p + a_2 p^2 + a_3 p^3 + \\dots ,",
+    "book_page": 378,
+    "pdf_page": 389,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.18",
+    "latex": "p = \\sum_n p_n \\cos(n \\omega t + \\phi_n),",
+    "book_page": 378,
+    "pdf_page": 389,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.19",
+    "latex": "p_i p_j \\dots p_k \\cos[ (i \\pm j \\pm \\dots \\pm k) \\omega + (\\phi_i \\pm \\phi_j \\pm \\dots \\pm \\phi_k) ],",
+    "book_page": 379,
+    "pdf_page": 390,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.20",
+    "latex": "U_n = a_{n 1} p_n + \\sum_k a_{n 2} p_{n \\pm k} p_k + \\sum_{j k} a_{n 3} p_{n \\pm j \\pm k} p_j p_k + \\dots ,",
+    "book_page": 379,
+    "pdf_page": 390,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.21",
+    "latex": "p_n = Z_n U_n,",
+    "book_page": 379,
+    "pdf_page": 390,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.22",
+    "latex": "Z_1^{- 1} p_1 = a_{11} p_1 + a_{13} p_1^3 + \\dots ,",
+    "book_page": 379,
+    "pdf_page": 390,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.23",
+    "latex": "p_1 \\approx \\left[ \\frac{a_{11} - Z_1^{- 1}}{- a_{13}} \\right]^{1 / 2},",
+    "book_page": 379,
+    "pdf_page": 390,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.24",
+    "latex": "Z_2^{- 1} p_2 = a_{21} p_2 + a_{22} p_1^2 + \\dots ,",
+    "book_page": 379,
+    "pdf_page": 390,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.25",
+    "latex": "p_2 \\approx \\frac{a_{22} p_1^2}{Z_2^{- 1} - a_{21}}.",
+    "book_page": 379,
+    "pdf_page": 390,
+    "section": "14.6. Small-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.26",
+    "latex": "Z_1^{- 1} p_1 = a_{11} p_1 + a_{12} p_1 p_2 + a_{13} p_1^3 + \\dots ,",
+    "book_page": 380,
+    "pdf_page": 391,
+    "section": "14.7. Large-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.27",
+    "latex": "p_1 \\approx \\left[ \\frac{a_{11} - Z_1^{- 1}}{- a_{13} + a_{12} a_{22} / (a_{21} - Z_2^{- 1})} \\right]^{1 / 2}",
+    "book_page": 380,
+    "pdf_page": 391,
+    "section": "14.7. Large-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.28",
+    "latex": "U \\approx \\gamma x (p_0 - p)^{1 / 2},",
+    "book_page": 381,
+    "pdf_page": 392,
+    "section": "14.7. Large-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.29",
+    "latex": "p \\approx U R.",
+    "book_page": 381,
+    "pdf_page": 392,
+    "section": "14.7. Large-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.30",
+    "latex": "U \\approx \\left(\\frac{R \\gamma^2 x^2}{2}\\right) \\left[ \\left(1 + \\frac{4 p_0}{R^2 \\gamma^2 x^2}\\right)^{1 / 2} - 1 \\right].",
+    "book_page": 382,
+    "pdf_page": 393,
+    "section": "14.7. Large-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.31",
+    "latex": "U \\approx \\gamma x p_0^{1 / 2},",
+    "book_page": 382,
+    "pdf_page": 393,
+    "section": "14.7. Large-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.32",
+    "latex": "U \\approx \\frac{p_0}{R} - \\frac{p_0^2}{R^3 \\gamma^2 x^2}.",
+    "book_page": 382,
+    "pdf_page": 393,
+    "section": "14.7. Large-Amplitude Nonlinearity"
+  },
+  {
+    "tag": "14.33",
+    "latex": "\\gamma x \\approx a_0 + a \\sin \\omega t.",
+    "book_page": 383,
+    "pdf_page": 394,
+    "section": "14.8. Input Impedance Curves"
+  },
+  {
+    "tag": "14.34",
+    "latex": "U \\approx a_0 p_0^{1 / 2} + a p_0^{1 / 2} \\sin \\omega t,",
+    "book_page": 383,
+    "pdf_page": 394,
+    "section": "14.8. Input Impedance Curves"
+  },
+  {
+    "tag": "14.35",
+    "latex": "U \\approx \\frac{p_0}{R} - \\frac{p_0^2 / R^3}{(a_0 + a \\sin \\omega t)^2}.",
+    "book_page": 383,
+    "pdf_page": 394,
+    "section": "14.8. Input Impedance Curves"
+  },
+  {
+    "tag": "14.36",
+    "latex": "\\frac{p_0^2}{a_0^2 R^3} \\ll \\frac{p_0}{R},",
+    "book_page": 383,
+    "pdf_page": 394,
+    "section": "14.8. Input Impedance Curves"
+  },
+  {
+    "tag": "14.37",
+    "latex": "p (t) = \\sum_n p_n \\cos(\\omega_n t + \\phi_n),",
+    "book_page": 386,
+    "pdf_page": 397,
+    "section": "14.9. Transients"
+  },
+  {
+    "tag": "14.38",
+    "latex": "p (\\omega) = Z (\\omega) U (\\omega).",
+    "book_page": 386,
+    "pdf_page": 397,
+    "section": "14.9. Transients"
+  },
+  {
+    "tag": "14.39",
+    "latex": "\\omega_n + \\dot{\\phi}_n = m_n (\\omega_{\\mathrm{r}} + \\delta),",
+    "book_page": 387,
+    "pdf_page": 398,
+    "section": "14.10. Acoustic Spectra"
+  }
+]

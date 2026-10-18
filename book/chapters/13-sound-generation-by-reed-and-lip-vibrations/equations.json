@@ -1,0 +1,142 @@
+[
+  {
+    "tag": "13.1",
+    "latex": "(x - x_0) = \\gamma(p_0 - p),",
+    "book_page": 348,
+    "pdf_page": 359,
+    "section": "13.1. Basic Reed Generators"
+  },
+  {
+    "tag": "13.2",
+    "latex": "U = \\gamma_1 | x | (p_0 - p)^{1 / 2},",
+    "book_page": 348,
+    "pdf_page": 359,
+    "section": "13.1. Basic Reed Generators"
+  },
+  {
+    "tag": "13.3",
+    "latex": "U = | \\gamma_1 x_0 (p_0 - p)^{1 / 2} + \\gamma_2 (p_0 - p)^{3 / 2} |,",
+    "book_page": 348,
+    "pdf_page": 359,
+    "section": "13.1. Basic Reed Generators"
+  },
+  {
+    "tag": "13.4",
+    "latex": "Y_{\\mathrm{r}} = \\left. - \\frac{\\partial U}{\\partial p} \\right|_{p_0} = \\frac{\\partial U}{\\partial(p_0 - p)} \\Bigg |_{p = 0},",
+    "book_page": 349,
+    "pdf_page": 360,
+    "section": "13.1. Basic Reed Generators"
+  },
+  {
+    "tag": "13.5",
+    "latex": "U = \\gamma_1 | x |^{\\alpha} (p_0 - p)^{\\beta},",
+    "book_page": 351,
+    "pdf_page": 362,
+    "section": "13.2. Detailed Discussion of a Reed Generator"
+  },
+  {
+    "tag": "13.6",
+    "latex": "p_0 - p = \\gamma_3 | x |^{- \\alpha / \\beta} U^{1 / \\beta} + \\gamma_4 | x |^{- 1} \\left(\\frac{\\partial U}{\\partial t}\\right),",
+    "book_page": 351,
+    "pdf_page": 362,
+    "section": "13.2. Detailed Discussion of a Reed Generator"
+  },
+  {
+    "tag": "13.7",
+    "latex": "m_{\\mathrm{r}} \\left[ \\frac{d^2 x}{d t^2} + \\gamma_5 \\omega_{\\mathrm{r}} \\frac{d x}{d t} + \\omega_{\\mathrm{r}}^2 (x - x_0) \\right] = \\gamma_6 (p_0 - p) + \\gamma_7 | x |^{- 2} U^2.",
+    "book_page": 351,
+    "pdf_page": 362,
+    "section": "13.2. Detailed Discussion of a Reed Generator"
+  },
+  {
+    "tag": "13.8",
+    "latex": "\\left| \\gamma_8 \\frac{d x}{d t}, \\right.",
+    "book_page": 352,
+    "pdf_page": 363,
+    "section": "13.2. Detailed Discussion of a Reed Generator"
+  },
+  {
+    "tag": "13.9",
+    "latex": "p_0 \\rightarrow p_0 - Z_{\\mathrm{t}} U,",
+    "book_page": 355,
+    "pdf_page": 366,
+    "section": "13.3. Effect of Reservoir Impedance"
+  },
+  {
+    "tag": "13.10",
+    "latex": "p = Z_{\\mathrm{p}} U.",
+    "book_page": 356,
+    "pdf_page": 367,
+    "section": "13.3. Effect of Reservoir Impedance"
+  },
+  {
+    "tag": "13.11",
+    "latex": "p_0 - p \\rightarrow p_0 - (Z_{\\mathrm{p}} + Z_{\\mathrm{t}}) U.",
+    "book_page": 356,
+    "pdf_page": 367,
+    "section": "13.3. Effect of Reservoir Impedance"
+  },
+  {
+    "tag": "13.12",
+    "latex": "Z_{\\mathrm{t}} = - \\frac{j \\rho c^2}{V \\omega}.",
+    "book_page": 356,
+    "pdf_page": 367,
+    "section": "13.3. Effect of Reservoir Impedance"
+  },
+  {
+    "tag": "13.13",
+    "latex": "Y_{\\mathrm{p}} = \\left(\\frac{S}{\\rho c}\\right) \\left(\\frac{H + j \\tan k l}{1 + j H \\tan k l}\\right),",
+    "book_page": 358,
+    "pdf_page": 369,
+    "section": "13.4. Reed Generators Coupled to Horns"
+  },
+  {
+    "tag": "13.14",
+    "latex": "\\omega_{\\mathbf{p}}^{(n)} = \\frac{(2 n + 1) \\pi c}{2 l}.",
+    "book_page": 358,
+    "pdf_page": 369,
+    "section": "13.4. Reed Generators Coupled to Horns"
+  },
+  {
+    "tag": "13.15",
+    "latex": "\\mathrm{Im} Y_{\\mathrm{r}} = - \\mathrm{Im} Y_{\\mathrm{p}},",
+    "book_page": 358,
+    "pdf_page": 369,
+    "section": "13.4. Reed Generators Coupled to Horns"
+  },
+  {
+    "tag": "13.16",
+    "latex": "- \\operatorname{Re} Y_{\\mathrm{r}} > \\operatorname{Re} Y_{\\mathrm{p}}.",
+    "book_page": 358,
+    "pdf_page": 369,
+    "section": "13.4. Reed Generators Coupled to Horns"
+  },
+  {
+    "tag": "13.17",
+    "latex": "\\omega = \\omega_{\\mathrm{p}}^{(n)} - \\delta .",
+    "book_page": 358,
+    "pdf_page": 369,
+    "section": "13.4. Reed Generators Coupled to Horns"
+  },
+  {
+    "tag": "13.18",
+    "latex": "\\omega = \\omega_{\\mathrm{p}}^{(n)} + \\delta .",
+    "book_page": 358,
+    "pdf_page": 369,
+    "section": "13.4. Reed Generators Coupled to Horns"
+  },
+  {
+    "tag": "13.19",
+    "latex": "p = p_1 \\sin \\omega t,",
+    "book_page": 360,
+    "pdf_page": 371,
+    "section": "13.5. Nonlinearity"
+  },
+  {
+    "tag": "13.20",
+    "latex": "p_n = Z_{\\mathrm{p}} (\\mathrm{n} \\omega) U_n \\sin n \\omega t",
+    "book_page": 360,
+    "pdf_page": 371,
+    "section": "13.5. Nonlinearity"
+  }
+]

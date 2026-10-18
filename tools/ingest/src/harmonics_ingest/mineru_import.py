@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import json
 import re
-from pathlib import Path
+from html import unescape
 
 from .book import CACHE_DIR, Chapter, chapter_dir
 
@@ -35,6 +35,8 @@ def tidy_latex(s: str) -> str:
     s = re.sub(r"\{\s+", "{", s)
     s = re.sub(r"\s+\}", "}", s)
     s = re.sub(r"([_^])\{([A-Za-z0-9])\}", r"\1\2", s)
+    # MinerU spaces the digits of numbers ("3. 0 1 1"); join them so search finds "3.011".
+    s = re.sub(r"(?<=\d)\s+(?=\d)|(?<=\d\.)\s+(?=\d)|(?<=\d)\s+(?=\.\d)", "", s)
     s = re.sub(r"\s{2,}", " ", s)
     return s
 
@@ -113,10 +115,29 @@ def _table_lines(block: dict) -> list[str]:
         lines += [caption, ""]
     for b in body:
         html = b.get("content")
-        lines.append(html if isinstance(html, str) else _spans_text(html))
+        html = html if isinstance(html, str) else _spans_text(html)
+        # MinerU marks math in table cells as <eq>...</eq> (sometimes HTML-escaped).
+        html = re.sub(r"(?:<|&lt;)eq(?:>|&gt;)(.*?)(?:<|&lt;)/eq(?:>|&gt;)",
+                      lambda m: f"${tidy_latex(unescape(m.group(1)))}$", html, flags=re.S)
+        lines.append(html)
     for f in footnotes:
         lines += ["", f]
     return lines
+
+
+PANEL_LABELS_RE = re.compile(r"(\(?[a-h]\)\s*)+")
+
+
+def _is_running_header(text: str, block: dict, ch: Chapter, sections: list[dict]) -> bool:
+    """A running header that MinerU kept as text: "2. Continuous Systems ..." or
+    "64 2.13. Damping" near the top of the page."""
+    top = block.get("bbox", [0, 1, 0, 1])[1]
+    if top > 0.1:
+        return False
+    bare = re.sub(r"^\d{1,3}\s+|\s+\d{1,3}$", "", text.strip())  # page number either side
+    titles = [f"{ch.number}. {ch.title}"] + [f"{s['id']}. {s['title']}" for s in sections]
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
+    return any(norm(bare) == norm(t) for t in titles)
 
 
 def import_chapter(ch: Chapter, meta: dict) -> list[str]:
@@ -181,13 +202,18 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
                 checks.append({"key": key, "tag": tag, "pdf_page": pdf_page, "latex": body,
                                "image": str(src.parent / b["image_path"]) if b.get("image_path") else None,
                                "corrected": key in review})
-                if key in review:
-                    body = review[key]["latex"]
+                entry = review.get(key, {})
+                if entry:
                     applied.add(key)
+                if entry.get("drop"):
+                    continue  # not an equation (for example a row of a figure)
+                body = entry.get("latex", body)
                 out += ["$$", body]
                 if tag:
                     out.append(f"\\tag{{{tag}}}")
                 out.append("$$")
+                if entry.get("note"):
+                    out.append(f"<!-- note: {entry['note']} -->")
             elif kind in ("image", "chart"):
                 lines = _figure_lines(b, figures_by_label, used, warnings, pdf_page)
                 if not lines:
@@ -200,7 +226,18 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
             else:  # text, list, footnotes, and anything new: keep the words
                 # MinerU leaves "____" where a sentence runs into a display equation.
                 text = re.sub(r"\s*_{3,}\s*$", "", _spans_text(b["content"]))
-                if text and not re.fullmatch(r"[_\-\s]+", text):
+                if not text or re.fullmatch(r"[_\-\s]+", text) or PANEL_LABELS_RE.fullmatch(text):
+                    continue  # rule lines and panel labels "(a) (b)" of a figure
+                if _is_running_header(text, b, ch, meta["sections"]):
+                    continue
+                m = FIG_CAPTION_RE.match(text)
+                label = m and f"{'A' if m.group(1) else ''}{int(m.group(2))}.{int(m.group(3))}"
+                fig = figures_by_label.get(label) if label else None
+                if fig and fig["file"] and label not in used:
+                    # MinerU read the caption as text: place our crop here, with this caption.
+                    used.add(label)
+                    out += [f"![Fig. {label}](figures/{fig['file']})", "", f"**Fig. {label}.** {text[m.end():].strip()}"]
+                else:
                     out.append(text)
             out.append("")
         # Our crops on this page that MinerU did not report: place them at the
