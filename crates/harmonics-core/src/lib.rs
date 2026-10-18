@@ -11,13 +11,16 @@
 //! - [`drive`]: excitation signals (forces) for the oscillators.
 //! - [`analysis`]: closed-form results (free response, frequency response) and peak finding.
 //! - [`acoustics`]: air columns, pipes and horns (F&R ch. 8).
-//! - [`special`], [`fft`]: Bessel/Struve functions and a radix-2 FFT.
+//! - [`instrument`]: playable instruments: a lip or reed valve blown into a bore (F&R ch. 13-14).
+//! - [`special`], [`fft`], [`linalg`]: Bessel/Struve functions, a radix-2 FFT, least squares.
 
 pub mod acoustics;
 pub mod analysis;
 pub mod complex;
 pub mod drive;
 pub mod fft;
+pub mod instrument;
+pub mod linalg;
 pub mod osc;
 pub mod special;
 

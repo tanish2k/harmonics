@@ -3,9 +3,11 @@
 pub mod air;
 pub mod bore;
 pub mod losses;
+pub mod modal;
 pub mod radiation;
 
 pub use air::Air;
 pub use bore::{Bore, Segment, Tm};
 pub use losses::Losses;
+pub use modal::{BoreMode, ModalBore};
 pub use radiation::{Load, Radiation};
