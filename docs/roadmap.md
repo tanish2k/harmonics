@@ -81,10 +81,13 @@ Each chapter is done when all five steps are done (see `AGENTS.md`):
 
 ## Next session (phase 1)
 
-1. Finish the stage-2 checks for chapters 4-7 and review their summaries.
-2. Complete chapter 1 in the engine: `osc::Resonator`, `synth::PartialBank`, `osc::Mdof`,
-   `osc::Planar2d`, `osc::Duffing` and `analysis::HarmonicBalance` (see the chapter 1 summary),
-   each with a reference model, tests and a playground.
+1. Read the summaries of chapters 1-7 (`book/chapters/0[1-7]-*/summary.md`). Each one lists
+   engine parts, playground ideas, validation targets and print errors found in the book.
+2. Complete chapter 1 in the engine: `synth::PartialBank`, `osc::Mdof`, `osc::Planar2d`,
+   `osc::Duffing` and `analysis::HarmonicBalance` (`osc::Resonator` and `osc::ModalBank` are
+   done), each with a reference model, tests and a playground.
 3. Chapter 2: strings and bars (`string::Modal`, `string::Waveguide`, `bar::Euler`), with
    plucked and struck string playgrounds.
-4. Add a CI workflow (GitHub Actions) that runs `pnpm test`.
+4. Add a CI workflow (GitHub Actions) that runs `pnpm test` (it uses Actions minutes on the
+   private repo; decide first).
+5. Stage-2 checks for chapters 8-21, one or two chapters ahead of the engine work.
