@@ -1,0 +1,13 @@
+[build-system]
+requires = ["maturin>=1.15,<2"]
+build-backend = "maturin"
+
+[project]
+name = "harmonics-engine"
+version = "0.1.0"
+description = "Python bindings of the harmonics physics engine (harmonics-core)."
+requires-python = ">=3.12"
+
+[tool.maturin]
+module-name = "harmonics_engine"
+features = ["pyo3/extension-module"]

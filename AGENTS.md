@@ -58,6 +58,20 @@ before an LLM prompt or a keyword heuristic. The physics engine has no such deci
 deterministic code). Candidates are in the book tooling only, for example "does this transcribed
 page need human review?". Name the decision and the owner when you propose a feature.
 
+## Engine conventions
+
+- One model, one place: `crates/harmonics-core` (Rust, `f64`). Cite the F&R equations in doc
+  comments. Do not copy a model into TypeScript or Python; expose it through `harmonics-wasm`
+  (plain C-ABI) and `harmonics-py` (PyO3).
+- Every model has (1) a slow reference in `python/harmonics-ref`, (2) Rust tests against closed
+  forms or an independent integrator, (3) a pytest that compares the engine with the reference,
+  and (4) a figure or equation from the book as its validation target. Record the measured
+  error in the chapter notebook.
+- Playgrounds: one Svelte widget per model in `apps/site/src/components`, an MDX page with our
+  own text (never book prose), sound from the AudioWorklet, plots from the same WASM module.
+  In Svelte effects, build the message before `voice?.send(...)`, so every value is tracked.
+- Run everything with `pnpm test` before a commit.
+
 ## Conventions
 
 - Python: uv workspace. Run tools with `uv run`. Python 3.12+.

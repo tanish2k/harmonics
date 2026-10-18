@@ -37,8 +37,22 @@ so we would need a second copy of each model in Python. The research recommends 
 
 The owner chose the Rust core (option 1 above) on 2026-10-17. The other layers follow the proposal.
 
+## Notes from the first slice (2026-10-18)
+
+- Widgets use Svelte 5 (the proposal). The physics stays in Rust and the widget logic is small,
+  so a change to React later is cheap.
+- `@astrojs/svelte` 9.1 supports TypeScript up to 6, so the JS packages pin TypeScript 6.0.3.
+- Astro 7 uses a new default Markdown processor. KaTeX through `remark-math`/`rehype-katex`
+  needs `@astrojs/markdown-remark`.
+- Astro does not link the CSS of `client:only` Svelte islands imported from MDX. Widget styles
+  live in `apps/site/src/styles/playground.css`.
+- `harmonics-py` is outside the cargo workspace (its own `[workspace]`): the PyO3
+  `extension-module` feature cannot link in a plain `cargo test`. uv builds it with maturin.
+- Telemetry is off for project tools: Astro (`ASTRO_TELEMETRY_DISABLED`), marimo
+  (`MARIMO_TELEMETRY=0`), MinerU (`mineru telemetry disable`).
+
 ## Open questions (decide before the related work starts)
 
-1. Svelte (proposed) or React for widgets? Decide when we scaffold `apps/site`.
+1. (Decided: Svelte 5.)
 2. Desktop only, or phones too, for real-time audio? This sets the performance budget.
 3. Will the site be public one day? The book text cannot be published, so a public build must exclude `book/`.

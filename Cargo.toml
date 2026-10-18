@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = ["crates/harmonics-core", "crates/harmonics-wasm"]
+exclude = ["crates/harmonics-py"]
 
 [workspace.package]
 edition = "2021"

@@ -7,9 +7,9 @@ each session.
 
 | Phase | Scope | Main output | Status |
 |---|---|---|---|
-| 0. Foundation | Repo, book ingestion, research, plan | Stage 1 for all chapters; stage 2 with MinerU (ch. 1 checked); research; tool evaluation; this plan | Nearly done |
-| 1. Platform slice | Stack decision; one model end to end | Damped oscillator (ch. 1): numpy reference -> Rust core -> WASM worklet -> web page with sliders, scope and sound; tests | Next |
-| 2. Part I: vibrating systems | Chapters 1-5 | Oscillators, strings, bars, membranes, plates, coupled and nonlinear systems | |
+| 0. Foundation | Repo, book ingestion, research, plan | Stage 1 and MinerU import for all chapters; checks for ch. 1-3; research; tool evaluation; this plan | Done |
+| 1. Platform slice | Stack decision; one model end to end | Damped oscillator (ch. 1): numpy reference -> Rust core -> WASM worklet -> web page with sliders, scope and sound; PyO3 notebook; tests | Done |
+| 2. Part I: vibrating systems | Chapters 1-5 | Oscillators, strings, bars, membranes, plates, coupled and nonlinear systems | In progress (ch. 1 slice done) |
 | 3. Part II: sound waves | Chapters 6-8 | Acoustic components, radiation, pipe and horn impedance, bores | |
 | 4. Part III: strings | Chapters 9-12 | Guitar, bowed string, harp and harpsichord, piano | |
 | 5. Part IV: winds | Chapters 13-17 | Reed and lip valves, brass, woodwinds, flutes, organ | |
@@ -81,8 +81,10 @@ Each chapter is done when all five steps are done (see `AGENTS.md`):
 
 ## Next session (phase 1)
 
-1. Import and assemble the MinerU output for chapters 2-21 (`import-mineru`, `assemble`).
-2. Run the stage-2 checks and summaries for chapters 2-7 (`book/STAGE2.md`).
-3. Scaffold the monorepo for the accepted stack (ADR 0002: Rust core).
-4. Build `osc::Sdof` (damped oscillator) end to end with tests, as the template for all later
-   models. The chapter 1 summary lists the engine parts and validation targets.
+1. Finish the stage-2 checks for chapters 4-7 and review their summaries.
+2. Complete chapter 1 in the engine: `osc::Resonator`, `synth::PartialBank`, `osc::Mdof`,
+   `osc::Planar2d`, `osc::Duffing` and `analysis::HarmonicBalance` (see the chapter 1 summary),
+   each with a reference model, tests and a playground.
+3. Chapter 2: strings and bars (`string::Modal`, `string::Waveguide`, `bar::Euler`), with
+   plucked and struck string playgrounds.
+4. Add a CI workflow (GitHub Actions) that runs `pnpm test`.
