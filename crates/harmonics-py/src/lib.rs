@@ -3,6 +3,8 @@
 //! Notebooks and tests call the same Rust code that runs in the browser.
 //! Sequences come back as Python lists; wrap them with `numpy.asarray`.
 
+use harmonics_core::acoustics::{Air, Bore, Losses, Radiation};
+use harmonics_core::analysis::resonance;
 use harmonics_core::analysis::sdof as cf;
 use harmonics_core::drive::SineDrive;
 use harmonics_core::{Sdof, SdofParams};
@@ -113,9 +115,157 @@ fn impedance(m: f64, k: f64, r: f64, omega: Vec<f64>) -> PyResult<(Vec<f64>, Vec
     Ok(omega.iter().map(|&w| cf::impedance(&p, w)).map(|z| (z.re, z.im)).unzip())
 }
 
+fn radiation(name: &str) -> PyResult<Radiation> {
+    match name {
+        "closed" => Ok(Radiation::Closed),
+        "open" => Ok(Radiation::Open),
+        "unflanged" => Ok(Radiation::Unflanged),
+        "flanged" => Ok(Radiation::Flanged),
+        _ => Err(PyValueError::new_err("radiation: closed, open, unflanged or flanged")),
+    }
+}
+
+fn losses(on: bool) -> Losses {
+    if on { Losses::Keefe } else { Losses::None }
+}
+
+/// Air at `temperature`, or explicit properties (rho, c, eta, gamma, nu) to match another tool.
+fn make_air(temperature: f64, air: Option<(f64, f64, f64, f64, f64)>) -> Air {
+    match air {
+        Some((rho, c, eta, gamma, nu)) => Air { temperature_c: temperature, rho, c, eta, gamma, nu },
+        None => Air::at(temperature),
+    }
+}
+
+/// A bore of cylindrical and conical segments (F&R ch. 8). Radii and lengths in metres.
+#[pyclass(name = "Bore")]
+#[derive(Clone)]
+struct PyBore {
+    inner: Bore,
+}
+
+#[pymethods]
+impl PyBore {
+    #[staticmethod]
+    fn cylinder(length: f64, radius: f64) -> Self {
+        Self { inner: Bore::cylinder(length, radius) }
+    }
+
+    #[staticmethod]
+    fn cone(length: f64, r_in: f64, r_out: f64) -> Self {
+        Self { inner: Bore::cone(length, r_in, r_out) }
+    }
+
+    #[staticmethod]
+    #[pyo3(signature = (length, r_in, r_out, n=400))]
+    fn exponential(length: f64, r_in: f64, r_out: f64, n: usize) -> Self {
+        Self { inner: Bore::exponential(length, r_in, r_out, n) }
+    }
+
+    #[staticmethod]
+    #[pyo3(signature = (length, r_in, r_out, epsilon, n=400))]
+    fn bessel(length: f64, r_in: f64, r_out: f64, epsilon: f64, n: usize) -> Self {
+        Self { inner: Bore::bessel(length, r_in, r_out, epsilon, n) }
+    }
+
+    /// Piecewise-linear profile through (x, r) points.
+    #[staticmethod]
+    fn from_points(points: Vec<(f64, f64)>) -> Self {
+        Self { inner: Bore::from_points(&points) }
+    }
+
+    /// This bore followed by `other`.
+    fn then(&self, other: &PyBore) -> Self {
+        Self { inner: self.inner.clone().then(other.inner.clone()) }
+    }
+
+    fn subdivided(&self, max_len: f64) -> Self {
+        Self { inner: self.inner.subdivided(max_len) }
+    }
+
+    #[getter]
+    fn length(&self) -> f64 {
+        self.inner.length()
+    }
+
+    /// (x, r_in, r_out, length) of every segment.
+    fn segments(&self) -> Vec<(f64, f64, f64)> {
+        self.inner.segments.iter().map(|s| (s.length, s.r_in, s.r_out)).collect()
+    }
+
+    /// Input impedance at frequencies `freqs` (Hz): (real, imaginary) in Pa s / m^3.
+    #[pyo3(signature = (freqs, radiation="unflanged", wall_losses=true, temperature=20.0, air=None))]
+    fn input_impedance(&self, freqs: Vec<f64>, radiation: &str, wall_losses: bool, temperature: f64, air: Option<(f64, f64, f64, f64, f64)>) -> PyResult<(Vec<f64>, Vec<f64>)> {
+        let (air, rad, los) = (make_air(temperature, air), self::radiation(radiation)?, losses(wall_losses));
+        Ok(freqs
+            .iter()
+            .map(|&f| self.inner.input_impedance(&air, los, rad, 2.0 * std::f64::consts::PI * f))
+            .map(|z| (z.re, z.im))
+            .unzip())
+    }
+
+    /// Impedance maxima (frequency, |Z|, Q) between f_lo and f_hi.
+    #[pyo3(signature = (f_lo, f_hi, radiation="unflanged", wall_losses=true, temperature=20.0, n=4000, air=None))]
+    fn impedance_peaks(&self, f_lo: f64, f_hi: f64, radiation: &str, wall_losses: bool, temperature: f64, n: usize, air: Option<(f64, f64, f64, f64, f64)>) -> PyResult<Vec<(f64, f64, f64)>> {
+        let (air, rad, los) = (make_air(temperature, air), self::radiation(radiation)?, losses(wall_losses));
+        let w = 2.0 * std::f64::consts::PI;
+        Ok(resonance::peaks(|f| self.inner.input_impedance(&air, los, rad, w * f).abs(), f_lo, f_hi, n)
+            .into_iter()
+            .map(|p| (p.frequency, p.magnitude, p.q))
+            .collect())
+    }
+
+    /// Pressure and flow along the bore for unit input flow: (x, |p|, arg p, |U|, arg U).
+    #[pyo3(signature = (freq, radiation="unflanged", wall_losses=true, temperature=20.0, per_segment=8, air=None))]
+    fn field(&self, freq: f64, radiation: &str, wall_losses: bool, temperature: f64, per_segment: usize, air: Option<(f64, f64, f64, f64, f64)>) -> PyResult<Vec<(f64, f64, f64, f64, f64)>> {
+        let (air, rad, los) = (make_air(temperature, air), self::radiation(radiation)?, losses(wall_losses));
+        Ok(self
+            .inner
+            .field(&air, los, rad, 2.0 * std::f64::consts::PI * freq, per_segment)
+            .into_iter()
+            .map(|(x, p, u)| (x, p.abs(), p.arg(), u.abs(), u.arg()))
+            .collect())
+    }
+
+    /// Far-field pressure at 1 m per unit input flow impulse, n samples at fs.
+    #[pyo3(signature = (fs, n, radiation="unflanged", wall_losses=true, temperature=20.0, air=None))]
+    fn radiated_impulse_response(&self, fs: f64, n: usize, radiation: &str, wall_losses: bool, temperature: f64, air: Option<(f64, f64, f64, f64, f64)>) -> PyResult<Vec<f64>> {
+        let (air, rad, los) = (make_air(temperature, air), self::radiation(radiation)?, losses(wall_losses));
+        Ok(self.inner.radiated_impulse_response(&air, los, rad, fs, n))
+    }
+
+    /// Reflection function r(t) at the input (F&R Eqs. 8.77-8.82), n samples at fs.
+    #[pyo3(signature = (fs, n, radiation="unflanged", wall_losses=true, temperature=20.0, air=None))]
+    fn reflection_function(&self, fs: f64, n: usize, radiation: &str, wall_losses: bool, temperature: f64, air: Option<(f64, f64, f64, f64, f64)>) -> PyResult<Vec<f64>> {
+        let (air, rad, los) = (make_air(temperature, air), self::radiation(radiation)?, losses(wall_losses));
+        Ok(self.inner.reflection_function(&air, los, rad, fs, n))
+    }
+}
+
+/// Air properties at a temperature: (rho, c, eta, gamma, nu).
+#[pyfunction]
+fn air(temperature: f64) -> (f64, f64, f64, f64, f64) {
+    let a = Air::at(temperature);
+    (a.rho, a.c, a.eta, a.gamma, a.nu)
+}
+
+#[pyfunction]
+fn bessel_j1(x: Vec<f64>) -> Vec<f64> {
+    x.into_iter().map(harmonics_core::special::bessel_j1).collect()
+}
+
+#[pyfunction]
+fn struve_h1(x: Vec<f64>) -> Vec<f64> {
+    x.into_iter().map(harmonics_core::special::struve_h1).collect()
+}
+
 #[pymodule]
 fn harmonics_engine(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_class::<PySdof>()?;
+    m.add_class::<PyBore>()?;
+    m.add_function(wrap_pyfunction!(air, m)?)?;
+    m.add_function(wrap_pyfunction!(bessel_j1, m)?)?;
+    m.add_function(wrap_pyfunction!(struve_h1, m)?)?;
     m.add_function(wrap_pyfunction!(free_displacement, m)?)?;
     m.add_function(wrap_pyfunction!(receptance, m)?)?;
     m.add_function(wrap_pyfunction!(impedance, m)?)?;

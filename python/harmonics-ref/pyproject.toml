@@ -6,7 +6,10 @@ requires-python = ">=3.12"
 dependencies = ["numpy>=2.5", "scipy>=1.18"]
 
 [dependency-groups]
-dev = ["pytest>=9.1", "harmonics-engine"]
+dev = [
+    "pytest>=9.1",
+    "harmonics-engine",
+]
 
 [tool.uv.sources]
 harmonics-engine = { workspace = true }

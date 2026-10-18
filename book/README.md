@@ -43,7 +43,8 @@ the stage-2 figure check):
 | 5 | Nonlinear Systems | done | checked: 38 equations (2 fixed, 2 print errors noted), summary |
 | 6 | Sound Waves in Air | done | checked: 70 equations (4 fixed), summary; page-swap joins fixed in the tools |
 | 7 | Sound Radiation | done | checked: 36 equations (3 fixed, 2 print errors noted), summary |
-| 8-21 | | done | imported and assembled (MinerU); checks and summaries not started |
+| 8 | Pipes and Horns | done | checked: 86 equations (4 fixed, 3 print errors noted), 3 figure overrides, summary |
+| 9-21 | | done | imported and assembled (MinerU); checks and summaries not started |
 
 Notes:
 - The scan has printed pages 152 and 153 in the wrong order (pdf 166 and 165). The manifest marks

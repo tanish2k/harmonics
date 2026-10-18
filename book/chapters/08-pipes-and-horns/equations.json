@@ -99,14 +99,14 @@
   },
   {
     "tag": "8.15",
-    "latex": "\\left| \\alpha \\approx \\frac{\\omega}{c} \\left[ \\frac{1}{r_{\\mathrm{v}} \\sqrt{2}} + \\frac{(\\gamma - 1)}{r_{\\mathrm{t}} \\sqrt{2}} \\right] \\approx \\frac{3 \\times 10^{- 5} f^{1 / 2}}{a}, \\right.",
+    "latex": "\\alpha \\approx \\frac{\\omega}{c} \\left[ \\frac{1}{r_{\\mathrm{v}} \\sqrt{2}} + \\frac{(\\gamma - 1)}{r_{\\mathrm{t}} \\sqrt{2}} \\right] \\approx \\frac{3 \\times 10^{- 5} f^{1 / 2}}{a},",
     "book_page": 177,
     "pdf_page": 190,
     "section": "8.2. Wall Losses"
   },
   {
     "tag": "8.16",
-    "latex": "p (x, t) = [ A e^{- j k x} + B e^{j k x} ] e^{i \\omega t}.",
+    "latex": "p (x, t) = [ A e^{- j k x} + B e^{j k x} ] e^{j \\omega t}.",
     "book_page": 178,
     "pdf_page": 191,
     "section": "8.3. Finite Cylindrical Pipes"
@@ -288,7 +288,7 @@
   },
   {
     "tag": "8.42",
-    "latex": "k^2 \\equiv \\left(\\frac{\\omega}{c}\\right)^2 \\gtrsim \\frac{1}{a} \\frac{d^2 a}{d x^2} \\equiv F.",
+    "latex": "k^2 \\equiv \\left(\\frac{\\omega}{c}\\right)^2 \\gtrless \\frac{1}{a} \\frac{d^2 a}{d x^2} \\equiv F.",
     "book_page": 189,
     "pdf_page": 202,
     "section": "8.6. Horns"
@@ -470,7 +470,7 @@
   },
   {
     "tag": "8.68",
-    "latex": "\\frac{1}{S_0} \\frac{d \\delta S}{d x} \\frac{d p_0}{d x} - \\frac{\\delta S}{S_0^2} \\frac{d S_0}{d x} \\frac{d p_0}{d x} = - \\frac{2 \\omega_0 \\delta \\omega}{c^2} p_0 + \\text{terms in} p_1.",
+    "latex": "\\frac{1}{S_0} \\frac{d \\delta S}{d x} \\frac{d p_0}{d x} - \\frac{\\delta S}{S_0^2} \\frac{d S_0}{d x} \\frac{d p_0}{d x} = - \\frac{2 \\omega_0 \\delta \\omega}{c^2} p_0 + \\text{terms in } p_1.",
     "book_page": 198,
     "pdf_page": 211,
     "section": "8.10. Perturbations"

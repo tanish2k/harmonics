@@ -19,12 +19,12 @@
     "pdf_page": 188,
     "caption_ocr": "Fig. S.2. Acoustic flow patterns and pressure maxima and minima for higher modes in a cylindrical duct. (a)-(c) are modes propagating to the right at a frequency a little above cut-off; (d) and (e) are evanescent modes below cutoff.",
     "box_pt": [
-      28.0,
+      28,
       57.9,
-      414.0,
-      284.4
+      414,
+      279
     ],
-    "method": "below",
+    "method": "override",
     "file": "fig-8-02.png"
   },
   {
@@ -103,12 +103,12 @@
     "pdf_page": 195,
     "caption_ocr": "Fig. 8.8. The acoustic resistance R and the acoustic reactance X, both in units of pc/na2, for the open end of a circular cylindrical pipe of radius a, as functions of the frequency parameter ka (after Beranek, 1954).",
     "box_pt": [
-      28.0,
+      28,
       58.8,
-      414.0,
-      322.7
+      414,
+      316
     ],
-    "method": "below",
+    "method": "override",
     "file": "fig-8-08.png"
   },
   {
@@ -159,12 +159,12 @@
     "pdf_page": 200,
     "caption_ocr": "Fig. 8.12. The oblate spheroidal coordinate system in which the wave equation is separable. If the hyperboloid of revolution (shown in heavy outline) is taken as the horn, then the oblate spheroidal surfaces orthogonal to this and lying within it are the wave fronts. Note that such a hyperboloid horn can be smoothly joined to a cylindrical pipe of appropriate diameter, as shown.",
     "box_pt": [
-      28.0,
+      28,
       357.5,
-      414.0,
-      554.5
+      414,
+      546
     ],
-    "method": "below",
+    "method": "override",
     "file": "fig-8-12.png"
   },
   {

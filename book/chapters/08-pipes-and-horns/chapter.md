@@ -157,9 +157,10 @@ $$
 and
 
 $$
-\left| \alpha \approx \frac{\omega}{c} \left[ \frac{1}{r_{\mathrm{v}} \sqrt{2}} + \frac{(\gamma - 1)}{r_{\mathrm{t}} \sqrt{2}} \right] \approx \frac{3 \times 10^{- 5} f^{1 / 2}}{a}, \right.
+\alpha \approx \frac{\omega}{c} \left[ \frac{1}{r_{\mathrm{v}} \sqrt{2}} + \frac{(\gamma - 1)}{r_{\mathrm{t}} \sqrt{2}} \right] \approx \frac{3 \times 10^{- 5} f^{1 / 2}}{a},
 \tag{8.15}
 $$
+<!-- note: spurious \left| \right. bar removed (no bar in print) -->
 
 ![Fig. 8.5](figures/fig-8-05.png)
 
@@ -182,9 +183,10 @@ All of the pipes with which we deal in musical instruments are obviously of fini
 Suppose the pipe extends from $x = 0$ to $x = L$, and that it is terminated at $x = L$ by the impedance $Z_{\mathrm{L}}$. The pressure in the pipe is a superposition of two waves, moving to the right and left, respectively, with amplitudes $A$ and $B$, taken as complex quantities so that they can include a phase factor. Thus, at the point $x$,
 
 $$
-p (x, t) = [ A e^{- j k x} + B e^{j k x} ] e^{i \omega t}.
+p (x, t) = [ A e^{- j k x} + B e^{j k x} ] e^{j \omega t}.
 \tag{8.16}
 $$
+<!-- note: i -> j in the time factor -->
 
 <!-- page: book 179 / pdf 192 -->
 
@@ -440,9 +442,10 @@ where $k = \omega / c$. This form of the equation, attributable to Benade and Ja
 The first thing to notice about Eq. (8.41) is that the wave function $\psi$ , and hence the original pressure wave p, is propagating or nonpropagating according as
 
 $$
-k^2 \equiv \left(\frac{\omega}{c}\right)^2 \gtrsim \frac{1}{a} \frac{d^2 a}{d x^2} \equiv F.
+k^2 \equiv \left(\frac{\omega}{c}\right)^2 \gtrless \frac{1}{a} \frac{d^2 a}{d x^2} \equiv F.
 \tag{8.42}
 $$
+<!-- note: \gtrsim -> \gtrless (print has 'greater or less': propagating if k^2 > F, nonpropagating if k^2 < F) -->
 
 The frequency $\omega = \omega_0$ for which we have equality is called the cutoff frequency at this part of the horn, and the expression $F$ on the right of Eq. (8.42) may be called the horn function. It clearly plays a very important part in the theory of horns. A visual estimate of the magnitude of $F$ at a given position $x$ can be made, as illustrated in Fig. 8.14, by observing that $a$ is essentially the transverse radius of curvature $R_{\mathrm{T}}$ of the horn at point $x$ while $(d^2 a / dx^2)^{-1}$ is close to the external longitudinal radius of curvature $R_{\mathrm{L}}$, provided that the wall slope $da / dx$ is small. Thus,
 
@@ -582,6 +585,7 @@ $$
 (k x_2 - \tan^{- 1} k x_2) - k_1 x_1 = n \pi .
 \tag{8.57}
 $$
+<!-- note: as printed: k_1 x_1 should be k x_1; from k(L - theta_2) = n pi with L = x_2 - x_1 there is only one k -->
 
 Thus, if we are considering a tapering cone and the distance $x_2$ from the stopped end to the imaginary apex is small enough that $kx_2$ is rather less than unity, the bracketed terms nearly cancel and the cone behaves approximately as though it is of length $x_1$ and complete to its vertex. No such simplification occurs for a flaring cone or for the infinities in the impedance, for which the condition is that $k(L + \theta_1 - \theta_2) = n\pi$.
 
@@ -706,9 +710,10 @@ $$
 where $\beta \approx 1$ and $p_1$ is functionally orthogonal to $p_0$. If we substitute Eqs. (8.65), (8.66), and (8.67) into Eq. (8.38) and also use the unperturbed version of Eq. (8.38) with $S_0$, $\omega_0$, and $p_0$, then we can collect all the terms of first order in the perturbations to give
 
 $$
-\frac{1}{S_0} \frac{d \delta S}{d x} \frac{d p_0}{d x} - \frac{\delta S}{S_0^2} \frac{d S_0}{d x} \frac{d p_0}{d x} = - \frac{2 \omega_0 \delta \omega}{c^2} p_0 + \text{terms in} p_1.
+\frac{1}{S_0} \frac{d \delta S}{d x} \frac{d p_0}{d x} - \frac{\delta S}{S_0^2} \frac{d S_0}{d x} \frac{d p_0}{d x} = - \frac{2 \omega_0 \delta \omega}{c^2} p_0 + \text{terms in } p_1.
 \tag{8.68}
 $$
+<!-- note: space added after 'in' (rendered as 'inp_1') -->
 
 Now, we multiply by $S_0p_0$ and integrate over the whole length of the horn.
 
@@ -736,6 +741,7 @@ $$
 \delta S (y) = \Delta \delta(x - x_0),
 \tag{8.71}
 $$
+<!-- note: as printed: delta S(y) should be delta S(x) -->
 
 where $\delta(x - x_0)$ is a Dirac delta function. Substituting this into Eq. (8.69) we find, since $d\delta(x - x_0) / dx$ under an integral yields the negative of the derivative of the integrand at $x_0$, that
 
@@ -836,6 +842,7 @@ $$
 r (t) = - \int e^{j \omega t} e^{- j \omega L / c} d \omega = - \delta(t - \tau),
 \tag{8.81}
 $$
+<!-- note: as printed: the exponent should be -2j omega L/c (from Eq. (8.80)) to give tau = 2L/c; the result -delta(t - tau) also needs a factor 1/2pi before the integral -->
 
 where
 

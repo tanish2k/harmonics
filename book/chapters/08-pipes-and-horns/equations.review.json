@@ -1,0 +1,27 @@
+{
+  "8.15": {
+    "latex": "\\alpha \\approx \\frac{\\omega}{c} \\left[ \\frac{1}{r_{\\mathrm{v}} \\sqrt{2}} + \\frac{(\\gamma - 1)}{r_{\\mathrm{t}} \\sqrt{2}} \\right] \\approx \\frac{3 \\times 10^{- 5} f^{1 / 2}}{a},",
+    "note": "spurious \\left| \\right. bar removed (no bar in print)"
+  },
+  "8.16": {
+    "latex": "p (x, t) = [ A e^{- j k x} + B e^{j k x} ] e^{j \\omega t}.",
+    "note": "i -> j in the time factor"
+  },
+  "8.42": {
+    "latex": "k^2 \\equiv \\left(\\frac{\\omega}{c}\\right)^2 \\gtrless \\frac{1}{a} \\frac{d^2 a}{d x^2} \\equiv F.",
+    "note": "\\gtrsim -> \\gtrless (print has 'greater or less': propagating if k^2 > F, nonpropagating if k^2 < F)"
+  },
+  "8.57": {
+    "note": "as printed: k_1 x_1 should be k x_1; from k(L - theta_2) = n pi with L = x_2 - x_1 there is only one k"
+  },
+  "8.68": {
+    "latex": "\\frac{1}{S_0} \\frac{d \\delta S}{d x} \\frac{d p_0}{d x} - \\frac{\\delta S}{S_0^2} \\frac{d S_0}{d x} \\frac{d p_0}{d x} = - \\frac{2 \\omega_0 \\delta \\omega}{c^2} p_0 + \\text{terms in } p_1.",
+    "note": "space added after 'in' (rendered as 'inp_1')"
+  },
+  "8.71": {
+    "note": "as printed: delta S(y) should be delta S(x)"
+  },
+  "8.81": {
+    "note": "as printed: the exponent should be -2j omega L/c (from Eq. (8.80)) to give tau = 2L/c; the result -delta(t - tau) also needs a factor 1/2pi before the integral"
+  }
+}
