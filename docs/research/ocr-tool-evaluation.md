@@ -68,3 +68,4 @@ numbers, and the prose keeps the broken OCR math (`x = Ae yt`). The formula mode
 
 - Claude checks the numbered equations against the page images and writes only corrections (math).
 - Re-run this benchmark when we change the tool, the tier or the VLM engine (for example MLX).
+- Docling is removed from the repo. Its runner is in git history (commit `7fc55f4`, `tools/docling/run.py`).

@@ -34,6 +34,6 @@ numbers and had more errors.
 
 - No book prose comes from the model. The model writes LaTeX corrections and its own notes.
 - The full conversion takes about 4 hours, once. It runs offline after the model download.
-- Each environment is separate (`tools/mineru`, `tools/docling`) and keeps PyTorch out of the
-  main uv workspace.
-- Docling stays installed for later checks. We can remove `tools/docling` to save 1.6 GB.
+- MinerU has its own environment (`tools/mineru`), which keeps PyTorch out of the main uv workspace.
+- Docling was removed on 2026-10-18 (environment and models, about 3.5 GB). Its test runner is in
+  git history (commit `7fc55f4`, `tools/docling/run.py`) if we need to test it again.
