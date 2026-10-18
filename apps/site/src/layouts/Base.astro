@@ -1,0 +1,84 @@
+---
+import "katex/dist/katex.min.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = "Interactive physics of musical instruments" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title} · harmonics</title>
+  </head>
+  <body>
+    <header>
+      <a href="/" class="brand">harmonics</a>
+      <span class="sub">physics of musical instruments, after Fletcher &amp; Rossing</span>
+    </header>
+    <main>
+      <slot />
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg: #fbfaf7;
+    --fg: #1d1f23;
+    --muted: #5d636e;
+    --surface: #f0eee8;
+    --grid: #d9d6cd;
+    --accent: #2f6fb0;
+    --on-accent: #ffffff;
+    --series-1: #2f6fb0;
+    --series-2: #c2571a;
+    --error: #b42318;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171b;
+      --fg: #e6e4df;
+      --muted: #9aa0aa;
+      --surface: #1f2228;
+      --grid: #343842;
+      --accent: #6aa7e6;
+      --on-accent: #0b1220;
+      --series-1: #6aa7e6;
+      --series-2: #f0954f;
+      --error: #ff8a80;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.9rem 16px;
+    border-bottom: 1px solid var(--grid);
+  }
+  .brand { font-weight: 700; color: var(--fg); text-decoration: none; }
+  .sub { color: var(--muted); font-size: 0.9rem; }
+  main { max-width: 820px; margin: 0 auto; padding: 1.25rem 16px 4rem; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0.5rem 0 1rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0; }
+  code { background: var(--surface); padding: 0.1rem 0.3rem; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { border-bottom: 1px solid var(--grid); padding: 0.35rem 0.5rem; text-align: left; }
+</style>

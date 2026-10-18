@@ -1,0 +1,11 @@
+---
+import Base from "./Base.astro";
+import "uplot/dist/uPlot.min.css";
+import "../styles/playground.css";
+
+const { frontmatter } = Astro.props;
+---
+
+<Base title={frontmatter.title} description={frontmatter.description}>
+  <slot />
+</Base>

@@ -1,0 +1,18 @@
+/* Playground widgets. Kept global (scoped by .lab) because Astro does not link the CSS of
+   client:only Svelte islands imported from MDX pages. */
+.lab { display: grid; gap: 0.75rem; }
+.lab .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem 1.5rem; }
+.lab label { display: grid; gap: 0.25rem; font-size: 0.9rem; color: var(--muted); }
+.lab label b { color: var(--fg); font-variant-numeric: tabular-nums; }
+.lab input[type="range"] { width: 100%; accent-color: var(--accent); }
+.lab select { padding: 0.3rem; background: var(--surface); color: var(--fg); border: 1px solid var(--grid); border-radius: 6px; }
+.lab .buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.lab button { padding: 0.45rem 0.9rem; border-radius: 8px; border: 1px solid var(--grid); background: var(--surface); color: var(--fg); cursor: pointer; }
+.lab button.primary, .lab button.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.lab .readout { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.5rem; margin: 0; }
+.lab .readout div { background: var(--surface); border-radius: 8px; padding: 0.4rem 0.6rem; }
+.lab dt { font-size: 0.75rem; color: var(--muted); }
+.lab dd { margin: 0; font-variant-numeric: tabular-nums; }
+.lab h4 { margin: 0.75rem 0 0; font-size: 0.95rem; }
+.lab .plot { width: 100%; overflow-x: auto; }
+.lab .error { color: var(--error); }

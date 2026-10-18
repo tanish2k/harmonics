@@ -1,0 +1,10 @@
+{
+  "name": "@harmonics/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed main-thread wrapper of the harmonics-wasm C ABI.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "test": "vitest run" },
+  "devDependencies": { "vitest": "5.0.5", "typescript": "6.0.3" }
+}

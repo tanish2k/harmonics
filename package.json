@@ -1,0 +1,12 @@
+{
+  "name": "harmonics",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.0.6",
+  "scripts": {
+    "build:wasm": "node scripts/build-wasm.mjs",
+    "test": "pnpm build:wasm && cargo test --workspace --release && pnpm -r test",
+    "dev": "pnpm build:wasm && pnpm --filter @harmonics/site dev",
+    "build": "pnpm build:wasm && pnpm --filter @harmonics/site build"
+  }
+}

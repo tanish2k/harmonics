@@ -1,0 +1,34 @@
+---
+import Base from "../layouts/Base.astro";
+
+const playgrounds = [
+  {
+    href: "/ch01/damped-oscillator",
+    chapter: 1,
+    title: "Damped oscillator lab",
+    blurb: "Change f₀, Q and a sine drive. See the decay and the resonance curve. Hear the mass-spring system.",
+  },
+];
+---
+
+<Base title="Playgrounds">
+  <h1>Playgrounds</h1>
+  <p>
+    Each playground runs a physical model from the <code>harmonics-core</code> Rust engine, compiled to
+    WebAssembly. The same code makes the sound (in an AudioWorklet) and the plots. Tests check every model
+    against the equations of the book.
+  </p>
+  <ul>
+    {
+      playgrounds.map((p) => (
+        <li>
+          <a href={p.href}>
+            Ch. {p.chapter}: {p.title}
+          </a>
+          <br />
+          <span>{p.blurb}</span>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

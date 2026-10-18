@@ -1,0 +1,13 @@
+[package]
+name = "harmonics-wasm"
+version = "0.1.0"
+description = "Plain C-ABI exports of harmonics-core for WebAssembly (AudioWorklet and main thread)."
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+harmonics-core = { path = "../harmonics-core" }

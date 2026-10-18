@@ -1,0 +1,55 @@
+---
+layout: ../../layouts/Mdx.astro
+title: "Damped oscillator lab"
+description: "Free decay, resonance and the attack transient of a mass-spring-damper (F&R chapter 1)."
+---
+
+import DampedOscillator from "../../components/DampedOscillator.svelte";
+
+# Damped oscillator lab
+
+A mass $m$ on a spring $K$ with a viscous resistance $R$ is the basic vibrator of every instrument.
+Later chapters model strings, plates and air columns as sets of these oscillators (normal modes).
+
+## The model
+
+The equation of motion with a driving force $f(t)$ is (F&R Eq. 1.57, with Eq. 1.32)
+
+$$
+m\ddot{x} + R\dot{x} + Kx = f(t), \qquad \alpha = \frac{R}{2m}, \qquad \omega_0^2 = \frac{K}{m}.
+$$
+
+Without a force, a displaced mass oscillates at the damped frequency $\omega_\mathrm{d}$ inside an
+envelope $e^{-\alpha t}$ (F&R Eq. 1.38):
+
+$$
+x = e^{-\alpha t}\left(x_0 \cos\omega_\mathrm{d} t + \frac{v_0 + \alpha x_0}{\omega_\mathrm{d}} \sin\omega_\mathrm{d} t\right),
+\qquad \omega_\mathrm{d} = \sqrt{\omega_0^2 - \alpha^2}.
+$$
+
+The quality factor $Q = \omega_0 / 2\alpha$ (F&R Eq. 1.42) connects the two plots below. A high $Q$
+gives a long decay ($\tau = 1/\alpha = Q/\pi f_0$) and a sharp, tall resonance: at $\omega = \omega_0$
+the amplitude is $Q$ times the static displacement $F/K$ (F&R Eq. 1.64). The phase of $x$ relative to
+the force goes from $0$ (stiffness controls) through $-90°$ (resistance controls) to $-180°$ (mass
+controls).
+
+## Try it
+
+1. Press **Start audio**, then **Pluck**. Lower $Q$ and pluck again: the tone gets shorter and duller.
+2. Set $Q$ below 0.5. The decay plot shows no oscillation (overdamped). At $Q = 0.5$ the system is critically damped.
+3. Set the drive frequency near $f_0$ and press **Start drive**. During the attack you hear beats at
+   $|f - f_0|$ that die out in a few decay times (F&R Fig. 1.15). Move the drive exactly onto $f_0$: the beats stop.
+4. Listen to velocity or acceleration instead of displacement. Off resonance, the three outputs have
+   different levels because each time derivative multiplies by $\omega$.
+
+<DampedOscillator client:only="svelte" />
+
+## How it works
+
+- The engine is `osc::Sdof` in `crates/harmonics-core`. It advances the state $[x, v]$ with the
+  exact transition matrix $e^{Ah}$ of the linear system, so the free response equals Eq. 1.38 to
+  round-off in every damping regime, with no stability limit.
+- The sound comes from the same code, compiled to WebAssembly and run in an AudioWorklet. The plots
+  call the same module on the main thread.
+- Tests compare the engine with Eqs. 1.38-1.40 (free response), 1.31 (energy), 1.39 (decay time),
+  1.60-1.65 (steady state) and an independent Runge-Kutta solution.
