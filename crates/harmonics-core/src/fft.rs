@@ -21,15 +21,21 @@ pub fn fft(data: &mut [C64], inverse: bool) {
         }
     }
     let sign = if inverse { 1.0 } else { -1.0 };
+    // Twiddles of the last stage, each computed directly (no error build-up for long
+    // transforms); stage `len` uses every (n / len)-th of them.
+    let tw: Vec<C64> = (0..n / 2)
+        .map(|k| {
+            let ang = sign * 2.0 * PI * k as f64 / n as f64;
+            C64::new(ang.cos(), ang.sin())
+        })
+        .collect();
     let mut len = 2;
     while len <= n {
-        let ang = sign * 2.0 * PI / len as f64;
+        let stride = n / len;
         for start in (0..n).step_by(len) {
             for k in 0..len / 2 {
-                // Compute each twiddle directly: no error build-up for long transforms.
-                let w = C64::new((ang * k as f64).cos(), (ang * k as f64).sin());
                 let u = data[start + k];
-                let v = data[start + k + len / 2] * w;
+                let v = data[start + k + len / 2] * tw[k * stride];
                 data[start + k] = u + v;
                 data[start + k + len / 2] = u - v;
             }

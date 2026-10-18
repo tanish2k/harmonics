@@ -3,7 +3,9 @@
 // The AudioWorklet uses the same exports from apps/site/public/worklets/.
 
 export * from "./params";
+export * from "./wind";
 import type { SdofParams } from "./params";
+import { ModalFit, type Pitch, type Threshold, VALVE_CODE, type ValveParams } from "./wind";
 
 interface Exports {
   memory: WebAssembly.Memory;
@@ -32,6 +34,24 @@ interface Exports {
   bore_reflection(pts: number, nPts: number, temp: number, rad: number, los: number, fs: number, n: number, out: number): void;
   bore_z0(temp: number, rIn: number): number;
   air_c(temp: number): number;
+  bore_modal(pts: number, nPts: number, temp: number, rad: number, los: number, fLo: number, fMax: number, maxModes: number, out: number): number;
+  tunable_new(pre: number, nPre: number, radius: number, post: number, nPost: number, temp: number, rad: number, los: number, fMax: number): number;
+  tunable_free(tb: number): void;
+  tunable_fit(tb: number, length: number, fLo: number, fMax: number, maxModes: number, out: number): number;
+  wind_threshold(
+    modes: number, nModes: number, temp: number,
+    kind: number, f: number, q: number, mu: number, width: number, rest: number,
+    fLo: number, fHi: number, pMax: number, out: number,
+  ): number;
+  pitch_nsdf(x: number, n: number, fs: number, fLo: number, fHi: number, out: number): number;
+  wind_new(fs: number, temp: number): number;
+  wind_free(w: number): void;
+  wind_set_modes(w: number, modes: number, nModes: number): void;
+  wind_set_valve(w: number, kind: number, f: number, q: number, mu: number, width: number, rest: number): void;
+  wind_set_breath(w: number, pressure: number, rise: number, fall: number): void;
+  wind_set_noise(w: number, level: number): void;
+  wind_process(w: number, n: number, gain: number, radiated: number, opening: number, p: number, u: number): void;
+  wind_mouth_pressure(w: number): number;
 }
 
 export type Radiation = "closed" | "open" | "unflanged" | "flanged";
@@ -160,6 +180,47 @@ export class Engine {
     return this.exports.air_c(temperature);
   }
 
+  /** Modal model of a bore: its impedance peaks between fLo and fMax as resonances (F&R ch. 8, 13). */
+  boreModal(profile: Float64Array, o: BoreOptions, fLo: number, fMax: number, maxModes = 32): ModalFit {
+    const size = 1 + 6 * maxModes;
+    const { result, outs } = this.withInputs([profile], [size], ([pts], [out]) =>
+      this.exports.bore_modal(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fLo, fMax, maxModes, out),
+    );
+    return new ModalFit(outs[0].slice(0, 1 + 6 * result));
+  }
+
+  /**
+   * A bore `pre` + a cylinder of variable length + `post` (valve loops, a trombone slide). The
+   * fixed parts are computed once; each `fit(length)` is then fast enough to play with.
+   */
+  tunableBore(pre: Float64Array, radius: number, post: Float64Array, o: BoreOptions, fMax: number): TunableBore {
+    const { result } = this.withInputs([pre, post], [], ([a, b]) =>
+      this.exports.tunable_new(a, pre.length / 2, radius, b, post.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fMax),
+    );
+    return new TunableBore(this.exports, result, fMax);
+  }
+
+  /** Lowest mouth pressure that starts the valve on the modal bore, and the starting frequency (F&R section 13.3). */
+  windThreshold(fit: ModalFit, v: ValveParams, temperature: number, fLo: number, fHi: number, pMax = 15000): Threshold | null {
+    const { result, outs } = this.withInputs([fit.flat], [2], ([m], [out]) =>
+      this.exports.wind_threshold(m, fit.count, temperature, VALVE_CODE[v.kind], v.frequency, v.q, v.mu, v.width, v.restOpening, fLo, fHi, pMax, out),
+    );
+    return result ? { pressure: outs[0][0], frequency: outs[0][1] } : null;
+  }
+
+  /** Pitch of a periodic signal (NSDF), or null for silence and noise. */
+  pitch(x: ArrayLike<number>, fs: number, fLo: number, fHi: number): Pitch | null {
+    const { result, outs } = this.withInputs([Float64Array.from(x)], [2], ([buf], [out]) =>
+      this.exports.pitch_nsdf(buf, x.length, fs, fLo, fHi, out),
+    );
+    return result ? { frequency: outs[0][0], clarity: outs[0][1] } : null;
+  }
+
+  /** The blown-instrument voice the AudioWorklet runs, stepped here (tests, offline rendering). */
+  createWindVoice(fs: number, temperature = 20): WindVoice {
+    return new WindVoice(this.exports, fs, temperature);
+  }
+
   /** A stepper of the same voice the AudioWorklet runs, for animations on the main thread. */
   createStepper(p: SdofParams, fs: number): SdofStepper {
     return new SdofStepper(this.exports, p, fs);
@@ -253,5 +314,105 @@ export class SdofStepper {
   free() {
     this.e.hm_free_f32(this.buf, this.capacity);
     this.e.sdof_free(this.ptr);
+  }
+}
+
+/** A bore with one cylinder of variable length; see Engine.tunableBore. Call free() when done. */
+export class TunableBore {
+  private readonly e: Exports;
+  private readonly ptr: number;
+  readonly fMax: number;
+
+  constructor(e: Exports, ptr: number, fMax: number) {
+    this.e = e;
+    this.ptr = ptr;
+    this.fMax = fMax;
+  }
+
+  /** Modal fit with the variable cylinder `length` metres long. */
+  fit(length: number, fLo: number, fMax = this.fMax, maxModes = 32): ModalFit {
+    const e = this.e;
+    const size = 1 + 6 * maxModes;
+    const out = e.hm_alloc_f64(size);
+    try {
+      const n = e.tunable_fit(this.ptr, length, fLo, Math.min(fMax, this.fMax), maxModes, out);
+      return new ModalFit(new Float64Array(e.memory.buffer, out, 1 + 6 * n).slice());
+    } finally {
+      e.hm_free_f64(out, size);
+    }
+  }
+
+  free() {
+    this.e.tunable_free(this.ptr);
+  }
+}
+
+/** Traces of one processed block. */
+export interface WindBlock {
+  radiated: Float32Array;
+  opening: Float32Array;
+  p: Float32Array;
+  u: Float32Array;
+}
+
+/** One instrument::WindInstrument voice stepped on the main thread. Call free() when done. */
+export class WindVoice {
+  private readonly e: Exports;
+  private readonly ptr: number;
+  private capacity = 0;
+  private bufs: number[] = [];
+  readonly fs: number;
+
+  constructor(e: Exports, fs: number, temperature: number) {
+    this.e = e;
+    this.fs = fs;
+    this.ptr = e.wind_new(fs, temperature);
+  }
+
+  setModes(fit: ModalFit) {
+    const e = this.e;
+    const n = Math.max(1, fit.flat.length);
+    const buf = e.hm_alloc_f64(n);
+    new Float64Array(e.memory.buffer, buf, fit.flat.length).set(fit.flat);
+    e.wind_set_modes(this.ptr, buf, fit.count);
+    e.hm_free_f64(buf, n);
+  }
+
+  setValve(v: ValveParams) {
+    this.e.wind_set_valve(this.ptr, VALVE_CODE[v.kind], v.frequency, v.q, v.mu, v.width, v.restOpening);
+  }
+
+  /** Mouth pressure target (Pa), with rise and fall times (s). */
+  setBreath(pressure: number, rise = 0.02, fall = 0.05) {
+    this.e.wind_set_breath(this.ptr, pressure, rise, fall);
+  }
+
+  /** Relative turbulence noise on the flow (0.01 is breathy). */
+  setNoise(level: number) {
+    this.e.wind_set_noise(this.ptr, level);
+  }
+
+  /** Run n samples: radiated pressure at 1 m (Pa) times `gain`, valve opening (m), mouthpiece pressure (Pa), flow (m^3/s). */
+  process(n: number, gain = 1): WindBlock {
+    const e = this.e;
+    if (n > this.capacity) {
+      this.bufs.forEach((b) => e.hm_free_f32(b, this.capacity));
+      this.capacity = n;
+      this.bufs = [0, 1, 2, 3].map(() => e.hm_alloc_f32(n));
+    }
+    const [r, o, p, u] = this.bufs;
+    e.wind_process(this.ptr, n, gain, r, o, p, u);
+    const read = (b: number) => new Float32Array(e.memory.buffer, b, n).slice();
+    return { radiated: read(r), opening: read(o), p: read(p), u: read(u) };
+  }
+
+  /** Pressure in the player's mouth now (Pa). */
+  get mouthPressure(): number {
+    return this.e.wind_mouth_pressure(this.ptr);
+  }
+
+  free() {
+    this.bufs.forEach((b) => this.e.hm_free_f32(b, this.capacity));
+    this.e.wind_free(this.ptr);
   }
 }

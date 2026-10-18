@@ -9,5 +9,5 @@ pub mod radiation;
 pub use air::Air;
 pub use bore::{Bore, Segment, Tm};
 pub use losses::Losses;
-pub use modal::{BoreMode, ModalBore};
+pub use modal::{BoreMode, BoreResponse, ModalBore, TunableBore};
 pub use radiation::{Load, Radiation};

@@ -4,56 +4,66 @@
 /// Columns are scaled to unit norm first, so badly scaled columns do not lose accuracy.
 pub fn least_squares(a: &[f64], m: usize, n: usize, y: &[f64]) -> Vec<f64> {
     assert!(m >= n && a.len() == m * n && y.len() == m);
-    let mut r = a.to_vec();
+    // Work on columns (column-major copy): every inner loop below then reads memory in order.
+    let mut cols: Vec<Vec<f64>> = (0..n).map(|j| (0..m).map(|i| a[i * n + j]).collect()).collect();
     let mut b = y.to_vec();
-    let scale: Vec<f64> = (0..n)
-        .map(|j| {
-            let s = (0..m).map(|i| r[i * n + j] * r[i * n + j]).sum::<f64>().sqrt();
-            if s > 0.0 { s } else { 1.0 }
+    let scale: Vec<f64> = cols
+        .iter_mut()
+        .map(|c| {
+            let s = c.iter().map(|v| v * v).sum::<f64>().sqrt();
+            let s = if s > 0.0 { s } else { 1.0 };
+            c.iter_mut().for_each(|v| *v /= s);
+            s
         })
         .collect();
-    for i in 0..m {
-        for j in 0..n {
-            r[i * n + j] /= scale[j];
-        }
-    }
+    let mut v = vec![0.0; m];
     for k in 0..n {
-        let norm = (k..m).map(|i| r[i * n + k] * r[i * n + k]).sum::<f64>().sqrt();
+        let norm = cols[k][k..].iter().map(|x| x * x).sum::<f64>().sqrt();
         if norm == 0.0 {
             continue;
         }
-        let alpha = if r[k * n + k] > 0.0 { -norm } else { norm };
-        // v = x - alpha e1, stored in place of column k below the diagonal.
-        let mut v: Vec<f64> = (k..m).map(|i| r[i * n + k]).collect();
+        let alpha = if cols[k][k] > 0.0 { -norm } else { norm };
+        // v = x - alpha e1 (rows k..m).
+        let v = &mut v[k..];
+        v.copy_from_slice(&cols[k][k..]);
         v[0] -= alpha;
         let vv: f64 = v.iter().map(|x| x * x).sum();
         if vv == 0.0 {
             continue;
         }
-        for j in k..n {
-            let dot: f64 = (k..m).map(|i| v[i - k] * r[i * n + j]).sum();
-            let f = 2.0 * dot / vv;
-            for i in k..m {
-                r[i * n + j] -= f * v[i - k];
-            }
+        let reflect = |target: &mut [f64]| {
+            let f = 2.0 * dot(v, target) / vv;
+            target.iter_mut().zip(v.iter()).for_each(|(t, vi)| *t -= f * vi);
+        };
+        for col in cols.iter_mut().skip(k) {
+            reflect(&mut col[k..]);
         }
-        let dot: f64 = (k..m).map(|i| v[i - k] * b[i]).sum();
-        let f = 2.0 * dot / vv;
-        for i in k..m {
-            b[i] -= f * v[i - k];
-        }
+        reflect(&mut b[k..]);
     }
     // Back substitution on the upper triangle.
     let mut x = vec![0.0; n];
     for k in (0..n).rev() {
         let mut s = b[k];
         for j in k + 1..n {
-            s -= r[k * n + j] * x[j];
+            s -= cols[j][k] * x[j];
         }
-        let d = r[k * n + k];
+        let d = cols[k][k];
         x[k] = if d.abs() > 1e-300 { s / d } else { 0.0 };
     }
     x.iter().zip(&scale).map(|(xi, s)| xi / s).collect()
+}
+
+/// Dot product with four partial sums (the compiler may not reorder a single float sum).
+fn dot(a: &[f64], b: &[f64]) -> f64 {
+    let mut acc = [0.0; 4];
+    let (ac, bc) = (a.chunks_exact(4), b.chunks_exact(4));
+    let tail: f64 = ac.remainder().iter().zip(bc.remainder()).map(|(x, y)| x * y).sum();
+    for (x, y) in ac.zip(bc) {
+        for i in 0..4 {
+            acc[i] += x[i] * y[i];
+        }
+    }
+    acc[0] + acc[1] + acc[2] + acc[3] + tail
 }
 
 #[cfg(test)]

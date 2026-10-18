@@ -181,6 +181,11 @@ impl Sdof {
         self.v = v;
     }
 
+    /// The exact one-step transition: next state = phi [x, v] + gamma force.
+    pub fn transition(&self) -> &Transition {
+        &self.tr
+    }
+
     /// Displacement `x` in m.
     pub fn x(&self) -> f64 {
         self.x

@@ -150,9 +150,23 @@ impl Bore {
 
     /// The same bore with every segment cut into pieces no longer than `max_len`.
     pub fn subdivided(&self, max_len: f64) -> Self {
+        self.split_each(|s| (s.length / max_len).ceil().max(1.0) as usize)
+    }
+
+    /// The same bore with each cone cut so that no piece changes its radius by more than the
+    /// factor `max_ratio` (losses are taken at a segment's mean radius). Cylinders stay whole,
+    /// so this is much cheaper than `subdivided` for long instruments.
+    pub fn refined(&self, max_ratio: f64) -> Self {
+        self.split_each(|s| {
+            let ratio = s.r_in.max(s.r_out) / s.r_in.min(s.r_out);
+            (ratio.ln() / max_ratio.ln()).ceil().max(1.0) as usize
+        })
+    }
+
+    fn split_each(&self, pieces: impl Fn(&Segment) -> usize) -> Self {
         let mut segments = Vec::new();
         for s in &self.segments {
-            let n = (s.length / max_len).ceil().max(1.0) as usize;
+            let n = pieces(s);
             for i in 0..n {
                 let (a, b) = (i as f64 / n as f64, (i + 1) as f64 / n as f64);
                 segments.push(Segment {
@@ -188,6 +202,18 @@ impl Bore {
         match radiation.load(air, omega, self.output_radius()) {
             Load::Infinite => t.0[0][0] / t.0[1][0],
             Load::Impedance(zl) => (t.0[0][0] * zl + t.0[0][1]) / (t.0[1][0] * zl + t.0[1][1]),
+        }
+    }
+
+    /// Input impedance and flow transfer U_out / U_in together, from one transfer matrix.
+    pub fn response(&self, air: &Air, losses: Losses, radiation: Radiation, omega: f64) -> (C64, C64) {
+        let t = self.transfer_matrix(air, losses, omega);
+        match radiation.load(air, omega, self.output_radius()) {
+            Load::Infinite => (t.0[0][0] / t.0[1][0], C64::default()),
+            Load::Impedance(zl) => {
+                let d = t.0[1][0] * zl + t.0[1][1];
+                ((t.0[0][0] * zl + t.0[0][1]) / d, d.recip())
+            }
         }
     }
 

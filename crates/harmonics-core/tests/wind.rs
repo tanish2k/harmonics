@@ -1,8 +1,8 @@
 //! The modal bore and the blown instrument (F&R chapters 8, 13, 14).
 
-use harmonics_core::acoustics::{Air, Bore, Losses, ModalBore, Radiation};
-use harmonics_core::analysis::resonance::peaks;
-use harmonics_core::instrument::{threshold, Valve, WindInstrument};
+use harmonics_core::acoustics::{Air, Bore, BoreResponse, Losses, ModalBore, Radiation, TunableBore};
+use harmonics_core::analysis::resonance::{peaks, peaks_on_grid};
+use harmonics_core::instrument::{modal_threshold, threshold, Valve, WindInstrument};
 use std::f64::consts::PI;
 
 const FS: f64 = 48_000.0;
@@ -174,4 +174,129 @@ fn lip_tension_selects_the_brass_mode() {
 fn silent_without_breath() {
     let out = play(&trumpet(), Valve::lips(300.0), 0.0, 0.5);
     assert!(out.iter().all(|p| p.abs() < 1e-9));
+    // A breath far below the threshold must not oscillate either. Near zero breath the open
+    // lips have an unbounded flow conductance; a one-sample delay in the bore coupling made
+    // the model oscillate by itself there (0.5 Pa at 1e-9 Pa of breath).
+    for breath in [1e-9, 1e-3, 1.0, 50.0] {
+        let (sd, _) = analyse(&play(&trumpet(), Valve::lips(300.0), breath, 1.0));
+        assert!(sd < 1e-6, "oscillates at {breath} Pa of breath: sd {sd} Pa");
+    }
+}
+
+#[test]
+fn stops_when_the_breath_stops() {
+    // Releasing the breath drives the lips' flow conductance to infinity (dp -> 0), which
+    // short-circuits the bore's input: the model must then be passive and fall silent.
+    for (name, bore, valve) in [("clarinet", clarinet(), Valve::reed()), ("trumpet", trumpet(), Valve::lips(0.9 * 357.7))] {
+        let a = air();
+        let m = ModalBore::fit(&bore, &a, Losses::Keefe, Radiation::Unflanged, 30.0, 3000.0, 20);
+        let mut inst = WindInstrument::new(m, valve, a.rho, FS);
+        inst.set_noise(0.01);
+        inst.set_breath(3000.0, 0.02, 0.05);
+        let mut loud = 0.0f64;
+        for _ in 0..(FS as usize) {
+            inst.step();
+            loud = loud.max(inst.last.p.abs());
+        }
+        inst.set_breath(0.0, 0.02, 0.05);
+        let mut tail = 0.0f64;
+        for i in 0..(2 * FS as usize) {
+            inst.step();
+            assert!(inst.last.p.is_finite(), "{name}: not finite after release");
+            if i > FS as usize {
+                tail = tail.max(inst.last.p.abs());
+            }
+        }
+        eprintln!("{name}: playing peak {loud:.0} Pa, 1-2 s after release {tail:.2e} Pa");
+        assert!(loud > 500.0, "{name}: did not play");
+        assert!(tail < 1e-3 * loud, "{name}: still sounds after the breath stopped");
+    }
+}
+
+/// The trumpet split around its main cylinder (where the valve loops add length).
+fn trumpet_parts() -> (Bore, f64, Bore) {
+    let pre = Bore::cylinder(0.0035, 0.008)
+        .then(Bore::cylinder(0.007, 0.0018))
+        .then(Bore::cone(0.06, 0.0018, 0.0042))
+        .then(Bore::cone(0.25, 0.0042, 0.0056));
+    (pre, 0.0058, Bore::bessel(0.50, 0.0058, 0.061, 0.75, 120))
+}
+
+#[test]
+fn tunable_bore_equals_the_whole_bore() {
+    let a = air();
+    let (pre, r, post) = trumpet_parts();
+    for radiation in [Radiation::Unflanged, Radiation::Closed] {
+        for (post, label) in [(post.clone(), "bell"), (Bore::default(), "no bell")] {
+            let tb = TunableBore::new(&pre, r, &post, &a, Losses::Keefe, radiation, 2000.0);
+            for length in [0.0, 0.55, 0.85] {
+                let whole = pre.clone().then(Bore::cylinder(length, r)).then(post.clone());
+                let exact = BoreResponse::of(&whole, &a, Losses::Keefe, radiation, 2000.0);
+                let fast = tb.response(length);
+                assert_eq!(fast.freqs, exact.freqs);
+                for k in 0..exact.freqs.len() {
+                    let ez = (fast.z[k] - exact.z[k]).abs() / exact.z[k].abs();
+                    let et = (fast.t[k] - exact.t[k]).abs() / exact.t[k].abs().max(1e-300);
+                    assert!(ez < 1e-9, "{label} {radiation:?} L={length}: Z off by {ez} at {} Hz", exact.freqs[k]);
+                    assert!(et < 1e-9 || exact.t[k].abs() == 0.0, "{label} L={length}: U_out/U_in off by {et}");
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn grid_peaks_match_the_exact_peaks() {
+    // The modal fit takes its poles from the 1 Hz grid; check them against golden-section
+    // search on the exact impedance.
+    let a = air();
+    for (name, bore) in [("clarinet", clarinet()), ("trumpet", trumpet())] {
+        let resp = BoreResponse::of(&bore, &a, Losses::Keefe, Radiation::Unflanged, 1300.0);
+        let mag: Vec<f64> = resp.z.iter().map(|z| z.abs()).collect();
+        let grid: Vec<_> = peaks_on_grid(&resp.freqs, &mag).into_iter().filter(|p| p.frequency >= 30.0).collect();
+        let exact = peaks(|f| bore.input_impedance(&a, Losses::Keefe, Radiation::Unflanged, 2.0 * PI * f).abs(), 30.0, 1290.0, 3000);
+        assert_eq!(grid.len(), exact.len(), "{name}: number of peaks");
+        for (g, e) in grid.iter().zip(&exact) {
+            let df = (g.frequency / e.frequency - 1.0).abs();
+            let dq = (g.q / e.q - 1.0).abs();
+            eprintln!("{name}: {:.2} Hz (exact {:.2}), Q {:.2} (exact {:.2})", g.frequency, e.frequency, g.q, e.q);
+            assert!(df < 2e-4, "{name}: peak at {} Hz off by {df}", e.frequency);
+            // NaN on both when the curve does not fall to half power within the range.
+            assert!(dq < 0.02 || (e.q.is_nan() && g.q.is_nan()), "{name}: Q at {} Hz off by {dq}", e.frequency);
+        }
+    }
+}
+
+#[test]
+fn modal_threshold_predicts_the_simulation() {
+    // The instrument runs on the modal model, so its threshold is the one the player meets.
+    // It is near the exact one too: the fit is best at the peaks, and the lips start a little
+    // off the peak, where the model's impedance is within about 10 %.
+    let a = air();
+    for (name, bore, valve) in [
+        ("clarinet", clarinet(), Valve::reed()),
+        ("trumpet mode 2", trumpet(), Valve::lips(0.9 * 240.3)),
+        ("trumpet mode 4", trumpet(), Valve::lips(0.9 * 472.7)),
+    ] {
+        let m = ModalBore::fit(&bore, &a, Losses::Keefe, Radiation::Unflanged, 30.0, 3000.0, 20);
+        let (p_m, f_m) = modal_threshold(&m, &valve, a.rho, 40.0, 1240.0, 15_000.0).expect("no modal threshold");
+        let (p_e, f_e) = linear_threshold(&bore, &valve);
+        let (below, _) = analyse(&play(&bore, valve, 0.92 * p_m, 1.5));
+        let above = play(&bore, valve, 1.15 * p_m, 2.5);
+        let (sd, _) = analyse(&above);
+        let f = autocorr_f(&above);
+        eprintln!("{name}: modal {p_m:.0} Pa at {f_m:.1} Hz, exact {p_e:.0} Pa at {f_e:.1} Hz; 0.92x: sd {below:.2}; 1.15x: sd {sd:.0} at {f:.1} Hz");
+        assert!((p_m / p_e - 1.0).abs() < 0.08, "{name}: pressure");
+        assert!((f_m / f_e - 1.0).abs() < 0.003, "{name}: frequency");
+        assert!(below < 1.0, "{name}: sounds below the modal threshold");
+        assert!(sd > 20.0, "{name}: silent above the modal threshold");
+        assert!((f / f_m - 1.0).abs() < 0.04, "{name}: plays {f}, predicted {f_m}");
+    }
+}
+
+#[test]
+fn modal_bore_survives_the_flat_form() {
+    let m = ModalBore::fit(&clarinet(), &air(), Losses::Keefe, Radiation::Unflanged, 30.0, 2000.0, 8);
+    assert_eq!(ModalBore::from_flat(&m.to_flat()), m);
+    assert_eq!(ModalBore::from_flat(&[]), ModalBore::default());
 }

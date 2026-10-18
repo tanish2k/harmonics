@@ -387,3 +387,203 @@ pub extern "C" fn bore_z0(temperature: f64, r_in: f64) -> f64 {
 pub extern "C" fn air_c(temperature: f64) -> f64 {
     Air::at(temperature).c
 }
+
+// ---- wind instruments: modal bores and blown valves (F&R ch. 13-15) ------------------------
+//
+// A modal bore crosses the ABI in flat form: [z_inf, then omega, q, a, b, c, d per mode]
+// (`ModalBore::to_flat`). Valve `kind`: 0 lips (outward striking), 1 reed (inward striking).
+
+use harmonics_core::acoustics::{ModalBore, TunableBore};
+use harmonics_core::analysis::pitch;
+use harmonics_core::instrument::{modal_threshold, Valve, ValveKind, WindInstrument};
+
+/// Cones are cut so their radius changes by at most 5 % per piece; cylinders stay whole.
+const REFINE_RATIO: f64 = 1.05;
+
+unsafe fn bore_refined(points: *const f64, n_points: usize) -> Bore {
+    let p = std::slice::from_raw_parts(points, 2 * n_points);
+    let pts: Vec<(f64, f64)> = p.chunks(2).map(|c| (c[0], c[1].max(1e-5))).collect();
+    Bore::from_points(&pts).refined(REFINE_RATIO)
+}
+
+unsafe fn write_modal(m: &ModalBore, max_modes: usize, out: *mut f64) -> usize {
+    let n = m.modes.len().min(max_modes);
+    let flat = m.to_flat();
+    std::slice::from_raw_parts_mut(out, 1 + 6 * max_modes)[..1 + 6 * n].copy_from_slice(&flat[..1 + 6 * n]);
+    n
+}
+
+fn valve(kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64) -> Valve {
+    Valve {
+        kind: if kind == 1 { ValveKind::Reed } else { ValveKind::Lips },
+        frequency: frequency.max(1.0),
+        q: q.max(0.1),
+        mu: mu.max(1e-6),
+        width: width.max(1e-5),
+        rest_opening: rest_opening.max(0.0),
+    }
+}
+
+/// Modal fit of a bore between f_lo and f_max (`ModalBore::fit`): the flat form into `out`
+/// (1 + 6 max_modes f64). Returns the number of modes.
+/// # Safety
+/// `points` holds 2 n_points f64; `out` 1 + 6 max_modes writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn bore_modal(
+    points: *const f64, n_points: usize, temperature: f64, radiation: u32, losses: u32,
+    f_lo: f64, f_max: f64, max_modes: usize, out: *mut f64,
+) -> usize {
+    let bore = bore_refined(points, n_points);
+    let m = ModalBore::fit(&bore, &Air::at(temperature), los(losses), rad(radiation), f_lo, f_max, max_modes);
+    write_modal(&m, max_modes, out)
+}
+
+/// A bore `pre` + cylinder of variable length and `radius` + `post` (valve loops, a slide),
+/// with the fixed parts computed once up to 1.4 f_max. Either part may have no points.
+/// # Safety
+/// `pre` holds 2 n_pre f64, `post` 2 n_post f64.
+#[no_mangle]
+pub unsafe extern "C" fn tunable_new(
+    pre: *const f64, n_pre: usize, radius: f64, post: *const f64, n_post: usize,
+    temperature: f64, radiation: u32, losses: u32, f_max: f64,
+) -> *mut TunableBore {
+    let (a, b) = (bore_refined(pre, n_pre), bore_refined(post, n_post));
+    let tb = TunableBore::new(&a, radius.max(1e-5), &b, &Air::at(temperature), los(losses), rad(radiation), 1.4 * f_max);
+    Box::into_raw(Box::new(tb))
+}
+
+/// # Safety
+/// `tb` must come from `tunable_new` and not be used afterwards.
+#[no_mangle]
+pub unsafe extern "C" fn tunable_free(tb: *mut TunableBore) {
+    drop(Box::from_raw(tb));
+}
+
+/// Modal fit with the cylinder `length` metres long; as `bore_modal`.
+/// # Safety
+/// `tb` from `tunable_new`; `out` 1 + 6 max_modes writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn tunable_fit(tb: *const TunableBore, length: f64, f_lo: f64, f_max: f64, max_modes: usize, out: *mut f64) -> usize {
+    let m = ModalBore::fit_response(&(*tb).response(length.max(0.0)), f_lo, f_max, max_modes);
+    write_modal(&m, max_modes, out)
+}
+
+/// Lowest mouth pressure (Pa) that starts the valve on the modal bore, and the frequency (Hz)
+/// it starts at, into `out` (2 f64). Returns 1, or 0 if it does not start below p_max.
+/// # Safety
+/// `modes` holds 1 + 6 n_modes f64; `out` 2 writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn wind_threshold(
+    modes: *const f64, n_modes: usize, temperature: f64,
+    kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64,
+    f_lo: f64, f_hi: f64, p_max: f64, out: *mut f64,
+) -> u32 {
+    let m = ModalBore::from_flat(std::slice::from_raw_parts(modes, 1 + 6 * n_modes));
+    let v = valve(kind, frequency, q, mu, width, rest_opening);
+    match modal_threshold(&m, &v, Air::at(temperature).rho, f_lo, f_hi.max(f_lo + 1.0), p_max) {
+        Some((p, f)) => {
+            std::slice::from_raw_parts_mut(out, 2).copy_from_slice(&[p, f]);
+            1
+        }
+        None => 0,
+    }
+}
+
+/// Pitch of `x` (NSDF, McLeod and Wyvill 2005): [frequency, clarity] into `out`. Returns 1, or
+/// 0 for a silent or aperiodic signal.
+/// # Safety
+/// `x` holds n f64; `out` 2 writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn pitch_nsdf(x: *const f64, n: usize, fs: f64, f_lo: f64, f_hi: f64, out: *mut f64) -> u32 {
+    match pitch::nsdf(std::slice::from_raw_parts(x, n), fs, f_lo, f_hi) {
+        Some(p) => {
+            std::slice::from_raw_parts_mut(out, 2).copy_from_slice(&[p.frequency, p.clarity]);
+            1
+        }
+        None => 0,
+    }
+}
+
+/// A blown instrument for the audio thread: valve + modal bore (`WindInstrument`).
+pub struct WindVoice {
+    inst: WindInstrument,
+}
+
+/// A silent voice (no bore modes yet) with lips at 200 Hz.
+#[no_mangle]
+pub extern "C" fn wind_new(sample_rate: f64, temperature: f64) -> *mut WindVoice {
+    let inst = WindInstrument::new(ModalBore::default(), Valve::lips(200.0), Air::at(temperature).rho, sample_rate);
+    Box::into_raw(Box::new(WindVoice { inst }))
+}
+
+/// # Safety
+/// `w` must come from `wind_new` and not be used afterwards.
+#[no_mangle]
+pub unsafe extern "C" fn wind_free(w: *mut WindVoice) {
+    drop(Box::from_raw(w));
+}
+
+/// Swap the bore; a sounding note glides to the new resonances.
+/// # Safety
+/// `w` from `wind_new`; `modes` holds 1 + 6 n_modes f64.
+#[no_mangle]
+pub unsafe extern "C" fn wind_set_modes(w: *mut WindVoice, modes: *const f64, n_modes: usize) {
+    (*w).inst.set_bore(ModalBore::from_flat(std::slice::from_raw_parts(modes, 1 + 6 * n_modes)));
+}
+
+/// # Safety
+/// `w` from `wind_new`.
+#[no_mangle]
+pub unsafe extern "C" fn wind_set_valve(w: *mut WindVoice, kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64) {
+    (*w).inst.set_valve(valve(kind, frequency, q, mu, width, rest_opening));
+}
+
+/// Mouth pressure target (Pa) with rise and fall times (s).
+/// # Safety
+/// `w` from `wind_new`.
+#[no_mangle]
+pub unsafe extern "C" fn wind_set_breath(w: *mut WindVoice, pressure: f64, rise: f64, fall: f64) {
+    (*w).inst.set_breath(pressure, rise, fall);
+}
+
+/// # Safety
+/// `w` from `wind_new`.
+#[no_mangle]
+pub unsafe extern "C" fn wind_set_noise(w: *mut WindVoice, level: f64) {
+    (*w).inst.set_noise(level);
+}
+
+/// Run n samples. Writes gain x radiated pressure (Pa at 1 m) to `radiated`, and, when the
+/// pointers are not null, the valve opening (m), mouthpiece pressure (Pa) and flow (m^3/s).
+/// # Safety
+/// `w` from `wind_new`; each non-null pointer holds n writable f32.
+#[no_mangle]
+pub unsafe extern "C" fn wind_process(w: *mut WindVoice, n: usize, gain: f64, radiated: *mut f32, opening: *mut f32, p: *mut f32, u: *mut f32) {
+    let inst = &mut (*w).inst;
+    let slice = |ptr: *mut f32| if ptr.is_null() { None } else { Some(std::slice::from_raw_parts_mut(ptr, n)) };
+    let (mut r, mut o, mut pp, mut uu) = (slice(radiated), slice(opening), slice(p), slice(u));
+    for i in 0..n {
+        let out = inst.step();
+        let s = inst.last;
+        if let Some(r) = r.as_deref_mut() {
+            r[i] = (gain * out) as f32;
+        }
+        if let Some(o) = o.as_deref_mut() {
+            o[i] = s.opening as f32;
+        }
+        if let Some(pp) = pp.as_deref_mut() {
+            pp[i] = s.p as f32;
+        }
+        if let Some(uu) = uu.as_deref_mut() {
+            uu[i] = s.u as f32;
+        }
+    }
+}
+
+/// Pressure in the player's mouth now (Pa).
+/// # Safety
+/// `w` from `wind_new`.
+#[no_mangle]
+pub unsafe extern "C" fn wind_mouth_pressure(w: *const WindVoice) -> f64 {
+    (*w).inst.last.p_mouth
+}

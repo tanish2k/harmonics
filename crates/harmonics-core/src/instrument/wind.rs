@@ -14,13 +14,19 @@
 //! Flow through the slit of width w (Bernoulli, F&R Eq. 13.3 form):
 //! U = w x sqrt(2 |dp| / rho) sign(dp), dp = p_mouth - p.
 //!
-//! Bore: `acoustics::ModalBore`, p = z_inf U + sum_n (a_n q_n' + b_n q_n). The instantaneous
-//! term z_inf makes U and p depend on each other within a sample; with K = w x sqrt(2/rho) the
-//! two equations give a quadratic in |U|, solved exactly every sample:
-//! |U| = (-K^2 z + sqrt(K^4 z^2 + 4 K^2 |dp0|)) / 2, dp0 = p_mouth - sum_n (...).
+//! Bore: `acoustics::ModalBore`, p = z_inf U + sum_n (a_n q_n' + b_n q_n). Every resonator
+//! (bore modes and the valve) steps with the exact transition of `Sdof`, the flow or force held
+//! over one sample.
 //!
-//! Every resonator (bore modes and the valve) steps with the exact transition of `Sdof`, the
-//! force held over one sample. The radiated pressure at 1 m is the monopole
+//! Coupling within a sample: the modes are read at the middle of the step (the mean of their
+//! states before and after it). The after-state depends on this sample's flow U, so
+//! p = p_free + z U with z = z_inf + (1/2) sum_n (a_n gamma_v,n + b_n gamma_x,n), where gamma are
+//! the modes' state changes per unit flow over one step. With K = w x sqrt(2/rho), Bernoulli
+//! flow and this p give a quadratic in |U|, solved exactly every sample:
+//! |U| = 2 |dp0| / (z + sqrt(z^2 + 4 |dp0| / K^2)), dp0 = p_mouth - p_free.
+//! (Reading the modes only before the step puts a one-sample delay in the loop. With the lips
+//! wide open and no breath, the flow conductance is unbounded and that delayed loop has a gain
+//! above one: the model then oscillates by itself. The implicit form is stable there.) The radiated pressure at 1 m is the monopole
 //! p_rad = rho / (4 pi) dU_out/dt (F&R ch. 7), with U_out from the same modes.
 
 use crate::acoustics::modal::ModalBore;
@@ -99,6 +105,8 @@ pub struct WindInstrument {
     rho: f64,
     bore: ModalBore,
     modes: Vec<Sdof>,
+    /// Instantaneous impedance seen by the flow within one step (see the module notes).
+    z_step: f64,
     valve: Valve,
     valve_osc: Sdof,
     target: f64,
@@ -117,6 +125,7 @@ impl WindInstrument {
         let mut s = Self {
             fs: sample_rate,
             rho,
+            z_step: Self::step_impedance(&bore, &modes),
             bore,
             modes,
             valve,
@@ -136,6 +145,11 @@ impl WindInstrument {
         bore.modes.iter().map(|m| Sdof::new(SdofParams::new(1.0, m.omega * m.omega, m.omega / m.q), fs)).collect()
     }
 
+    fn step_impedance(bore: &ModalBore, modes: &[Sdof]) -> f64 {
+        let half: f64 = bore.modes.iter().zip(modes).map(|(m, o)| m.a * o.transition().gamma[1] + m.b * o.transition().gamma[0]).sum();
+        bore.z_inf + 0.5 * half
+    }
+
     /// Swap the bore (a valve pressed, the slide moved). Mode states are kept by index, so a
     /// sounding note glides to the new resonances.
     pub fn set_bore(&mut self, bore: ModalBore) {
@@ -143,6 +157,7 @@ impl WindInstrument {
         for (new, old) in modes.iter_mut().zip(&self.modes) {
             new.set_state(old.x(), old.v());
         }
+        self.z_step = Self::step_impedance(&bore, &modes);
         self.modes = modes;
         self.bore = bore;
     }
@@ -181,26 +196,31 @@ impl WindInstrument {
     /// Advance one sample; returns the radiated pressure at 1 m (Pa).
     pub fn step(&mut self) -> f64 {
         let p_mouth = self.last.p_mouth;
-        let p_modes: f64 = self.bore.modes.iter().zip(&self.modes).map(|(m, o)| m.a * o.v() + m.b * o.x()).sum();
+        // Mode pressure at the middle of the step if no flow entered (see the module notes).
+        let p_free: f64 = self
+            .bore
+            .modes
+            .iter()
+            .zip(&self.modes)
+            .map(|(m, o)| {
+                let [[p00, p01], [p10, p11]] = o.transition().phi;
+                let (x, v) = (o.x(), o.v());
+                0.5 * (m.a * (v + p10 * x + p11 * v) + m.b * (x + p00 * x + p01 * v))
+            })
+            .sum();
 
-        // Flow through the valve, solved together with the instantaneous bore response.
+        // Flow through the valve, solved together with the bore's response within the step.
         let opening = self.valve_osc.x().max(0.0);
         let k = self.valve.width * opening * (2.0 / self.rho).sqrt();
-        let dp0 = p_mouth - p_modes;
-        let z = self.bore.z_inf;
-        let mag = if k == 0.0 {
-            0.0
-        } else if z > 0.0 {
-            let k2 = k * k;
-            0.5 * (-k2 * z + (k2 * k2 * z * z + 4.0 * k2 * dp0.abs()).sqrt())
-        } else {
-            k * dp0.abs().sqrt()
-        };
+        let dp0 = p_mouth - p_free;
+        let z = self.z_step.max(0.0);
+        // Written without cancellation, so no flow appears from rounding when dp0 = 0.
+        let mag = if k == 0.0 { 0.0 } else { 2.0 * dp0.abs() / (z + (z * z + 4.0 * dp0.abs() / (k * k)).sqrt()) };
         let mut u = mag * dp0.signum();
         if self.noise > 0.0 {
             u *= 1.0 + self.noise * self.white();
         }
-        let p = p_modes + z * u;
+        let p = p_free + z * u;
         let dp = p_mouth - p;
 
         // Radiated pressure from dU_out/dt, with each mode's acceleration under this flow.
@@ -295,4 +315,13 @@ pub fn threshold(valve: &Valve, freqs: &[f64], z: &[crate::complex::C64], z_dc: 
         p += step;
     }
     None
+}
+
+/// `threshold` with the bore's modal model in place of its exact impedance: cheap enough to
+/// run on every change of the lips while playing. Frequencies from `f_lo` to `f_hi` (Hz).
+pub fn modal_threshold(bore: &ModalBore, valve: &Valve, rho: f64, f_lo: f64, f_hi: f64, p_max: f64) -> Option<(f64, f64)> {
+    let n = ((f_hi - f_lo) / 0.25).ceil().max(2.0) as usize + 1;
+    let freqs: Vec<f64> = (0..n).map(|i| f_lo + (f_hi - f_lo) * i as f64 / (n - 1) as f64).collect();
+    let z: Vec<_> = freqs.iter().map(|&f| bore.impedance(2.0 * PI * f)).collect();
+    threshold(valve, &freqs, &z, bore.impedance(2.0 * PI).re, rho, p_max)
 }

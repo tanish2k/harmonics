@@ -16,13 +16,106 @@
 //! (e.g. Silva et al., Acta Acustica 2014).
 
 use super::air::Air;
-use super::bore::Bore;
-use super::losses::Losses;
-use super::radiation::Radiation;
+use super::bore::{Bore, Tm};
+use super::losses::{propagation, Losses};
+use super::radiation::{Load, Radiation};
 use crate::analysis::resonance;
 use crate::complex::C64;
 use crate::linalg::least_squares;
 use std::f64::consts::PI;
+
+/// Spacing of the frequency grid (Hz). The narrowest resonances we play (the lowest modes of a
+/// trombone) have half-power half-widths of about 2 Hz, so 1 Hz resolves them by interpolation.
+pub const GRID_HZ: f64 = 1.0;
+/// First grid frequency (Hz): the fit needs the static flow resistance (see `ModalBore::fit`).
+const F_START: f64 = 1.0;
+/// Most frequencies used by the least-squares fit.
+const FIT_ROWS: usize = 1600;
+/// Lowest quality factor of a peak taken as a bore mode.
+const Q_MIN: f64 = 5.0;
+
+fn grid(f_hi: f64) -> Vec<f64> {
+    let n = ((f_hi - F_START) / GRID_HZ).ceil().max(2.0) as usize + 1;
+    (0..n).map(|i| F_START + i as f64 * GRID_HZ).collect()
+}
+
+/// Input impedance Z_in and flow transfer U_out / U_in of a bore on the grid: what a modal fit
+/// needs. One transfer matrix per frequency serves both.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct BoreResponse {
+    pub freqs: Vec<f64>,
+    pub z: Vec<C64>,
+    pub t: Vec<C64>,
+}
+
+impl BoreResponse {
+    /// The response from `F_START` to at least `f_hi`.
+    pub fn of(bore: &Bore, air: &Air, losses: Losses, radiation: Radiation, f_hi: f64) -> Self {
+        let freqs = grid(f_hi);
+        let (z, t) = freqs.iter().map(|&f| bore.response(air, losses, radiation, 2.0 * PI * f)).unzip();
+        Self { freqs, z, t }
+    }
+}
+
+/// A bore with one cylinder of variable length between two fixed parts: the valve loops of a
+/// trumpet, the slide of a trombone. The fixed parts are computed once on the grid; a new length
+/// then costs one cylinder matrix per frequency, so the bore can be refitted while it is played.
+#[derive(Clone, Debug)]
+pub struct TunableBore {
+    freqs: Vec<f64>,
+    /// Transfer matrix of the part before the cylinder.
+    pre: Vec<Tm>,
+    /// Pressure and flow at the input of the part after the cylinder, per unit flow out of the
+    /// open end (per unit pressure at a closed end, where no flow leaves).
+    post: Vec<(C64, C64)>,
+    closed: bool,
+    /// Propagation constant and characteristic impedance of the cylinder.
+    gamma: Vec<C64>,
+    zc: Vec<C64>,
+}
+
+impl TunableBore {
+    pub fn new(pre: &Bore, radius: f64, post: &Bore, air: &Air, losses: Losses, radiation: Radiation, f_hi: f64) -> Self {
+        let freqs = grid(f_hi);
+        let r_end = if post.segments.is_empty() { radius } else { post.output_radius() };
+        let mut closed = false;
+        let mut out = Self { freqs: Vec::new(), pre: Vec::new(), post: Vec::new(), closed, gamma: Vec::new(), zc: Vec::new() };
+        for &f in &freqs {
+            let w = 2.0 * PI * f;
+            out.pre.push(pre.transfer_matrix(air, losses, w));
+            let end = match radiation.load(air, w, r_end) {
+                Load::Infinite => {
+                    closed = true;
+                    (C64::new(1.0, 0.0), C64::default())
+                }
+                Load::Impedance(zl) => (zl, C64::new(1.0, 0.0)),
+            };
+            out.post.push(post.transfer_matrix(air, losses, w).apply(end.0, end.1));
+            let (g, z) = propagation(air, losses, w, radius);
+            out.gamma.push(g);
+            out.zc.push(z * air.rho_c() / (PI * radius * radius));
+        }
+        out.freqs = freqs;
+        out.closed = closed;
+        out
+    }
+
+    /// The whole bore's response with the cylinder `length` metres long.
+    pub fn response(&self, length: f64) -> BoreResponse {
+        let mut z = Vec::with_capacity(self.freqs.len());
+        let mut t = Vec::with_capacity(self.freqs.len());
+        for k in 0..self.freqs.len() {
+            let gl = self.gamma[k] * length;
+            let (ch, sh, zc) = (gl.cosh(), gl.sinh(), self.zc[k]);
+            let cyl = Tm([[ch, zc * sh], [sh / zc, ch]]);
+            let (p_mid, u_mid) = cyl.apply(self.post[k].0, self.post[k].1);
+            let (p, u) = self.pre[k].apply(p_mid, u_mid);
+            z.push(p / u);
+            t.push(if self.closed { C64::default() } else { u.recip() });
+        }
+        BoreResponse { freqs: self.freqs.clone(), z, t }
+    }
+}
 
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct BoreMode {
@@ -52,13 +145,21 @@ fn resonance(omega_n: f64, q: f64, omega: f64) -> C64 {
 impl ModalBore {
     /// Fit the impedance peaks of `bore` between `f_lo` and `f_max` (at most `max_modes`).
     pub fn fit(bore: &Bore, air: &Air, losses: Losses, radiation: Radiation, f_lo: f64, f_max: f64, max_modes: usize) -> Self {
+        Self::fit_response(&BoreResponse::of(bore, air, losses, radiation, f_max * 1.4), f_lo, f_max, max_modes)
+    }
+
+    /// Fit a response computed on the grid (`BoreResponse::of` or `TunableBore::response`).
+    /// The grid should reach 1.4 f_max, so we know where the next (unused) peak is.
+    pub fn fit_response(resp: &BoreResponse, f_lo: f64, f_max: f64, max_modes: usize) -> Self {
         let w = 2.0 * PI;
-        // Search beyond f_max, so we know where the next (unused) peak is.
-        let all: Vec<_> = resonance::peaks(|f| bore.input_impedance(air, losses, radiation, w * f).abs(), f_lo, f_max * 1.4, 3000)
-            .into_iter()
-            .filter(|p| p.q.is_finite() && p.q > 0.5)
-            .collect();
-        let peaks: Vec<_> = all.iter().filter(|p| p.frequency <= f_max).take(max_modes).copied().collect();
+        let mag: Vec<f64> = resp.z.iter().map(|z| z.abs()).collect();
+        let all: Vec<_> = resonance::peaks_on_grid(&resp.freqs, &mag).into_iter().filter(|p| p.frequency >= f_lo).collect();
+        // Above the bell's cutoff |Z| only ripples (Q of 1-3). Those are not resonances, and
+        // fitting them gives huge cancelling coefficients whose impedance has zeros in the right
+        // half-plane: the model then oscillates by itself when the lips short-circuit the input
+        // (breath stopped, valve open). So the modes end at the first peak below Q_MIN.
+        let usable = all.iter().take_while(|p| p.q.is_finite() && p.q >= Q_MIN && p.frequency <= f_max).count();
+        let peaks: Vec<_> = all[..usable.min(max_modes)].to_vec();
         if peaks.is_empty() {
             return Self::default();
         }
@@ -66,13 +167,12 @@ impl ModalBore {
         // resonance is inside the band.
         let last = peaks.last().unwrap().frequency;
         let f_top = all.get(peaks.len()).map_or(last * 1.08, |next| 0.5 * (last + next.frequency));
-        // From 1 Hz, so the static (DC) flow resistance of the model stays right: a wrong DC
-        // value shifts the player's operating point (the static mouthpiece pressure).
-        let n_freq = 1600;
-        let f_start = 1.0;
-        let freqs: Vec<f64> = (0..n_freq).map(|i| f_start + (f_top - f_start) * i as f64 / (n_freq - 1) as f64).collect();
-        let z: Vec<C64> = freqs.iter().map(|&f| bore.input_impedance(air, losses, radiation, w * f)).collect();
-        let t: Vec<C64> = freqs.iter().map(|&f| bore.flow_transfer(air, losses, radiation, w * f)).collect();
+        // From 1 Hz (the grid start), so the static (DC) flow resistance of the model stays
+        // right: a wrong DC value shifts the player's operating point (the static mouthpiece
+        // pressure).
+        let in_band: Vec<usize> = (0..resp.freqs.len()).filter(|&k| resp.freqs[k] <= f_top).collect();
+        let stride = in_band.len().div_ceil(FIT_ROWS).max(1);
+        let rows: Vec<usize> = in_band.into_iter().step_by(stride).collect();
         let poles: Vec<(f64, f64)> = peaks.iter().map(|p| (w * p.frequency, p.q)).collect();
 
         // Impedance: unknowns [z_inf, a_1, b_1, ...]; output flow: [a_1, b_1, ...] (no constant).
@@ -80,9 +180,10 @@ impl ModalBore {
         // radiated sound comes from dU_out/dt, so the flow transfer at DC does not matter.
         let fit = |target: &[C64], with_constant: bool, weight_dc: bool| -> Vec<f64> {
             let n = 2 * poles.len() + usize::from(with_constant);
-            let mut a = Vec::with_capacity(2 * n_freq * n);
-            let mut y = Vec::with_capacity(2 * n_freq);
-            for (k, &f) in freqs.iter().enumerate() {
+            let mut a = Vec::with_capacity(2 * rows.len() * n);
+            let mut y = Vec::with_capacity(2 * rows.len());
+            for &k in &rows {
+                let f = resp.freqs[k];
                 let om = w * f;
                 // The error is absolute, so the large (playing) peaks dominate; weak peaks above
                 // the bell's cutoff are fitted loosely. The lowest frequencies get extra weight:
@@ -104,22 +205,43 @@ impl ModalBore {
                 a.extend(im_row);
                 y.extend([target[k].re * wt, target[k].im * wt]);
             }
-            least_squares(&a, 2 * n_freq, n, &y)
+            least_squares(&a, 2 * rows.len(), n, &y)
         };
-        let mut zc = fit(&z, true, true);
+        let mut zc = fit(&resp.z, true, true);
         if zc[0] < 0.0 {
             // A negative instantaneous impedance is not physical: refit without it.
-            let mut no_const = fit(&z, false, true);
+            let mut no_const = fit(&resp.z, false, true);
             no_const.insert(0, 0.0);
             zc = no_const;
         }
-        let tc = fit(&t, false, false);
+        let tc = fit(&resp.t, false, false);
         let modes = poles
             .iter()
             .enumerate()
             .map(|(i, &(omega, q))| BoreMode { omega, q, a: zc[1 + 2 * i], b: zc[2 + 2 * i], c: tc[2 * i], d: tc[2 * i + 1] })
             .collect();
         Self { modes, z_inf: zc[0] }
+    }
+
+    /// Flat form for passing across an ABI: [z_inf, then omega, q, a, b, c, d per mode].
+    pub fn to_flat(&self) -> Vec<f64> {
+        let mut v = vec![self.z_inf];
+        for m in &self.modes {
+            v.extend([m.omega, m.q, m.a, m.b, m.c, m.d]);
+        }
+        v
+    }
+
+    /// Inverse of `to_flat`.
+    pub fn from_flat(v: &[f64]) -> Self {
+        let z_inf = v.first().copied().unwrap_or(0.0);
+        let modes = v
+            .get(1..)
+            .unwrap_or(&[])
+            .chunks_exact(6)
+            .map(|c| BoreMode { omega: c[0], q: c[1], a: c[2], b: c[3], c: c[4], d: c[5] })
+            .collect();
+        Self { modes, z_inf }
     }
 
     /// The model's input impedance at angular frequency omega.

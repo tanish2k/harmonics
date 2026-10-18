@@ -75,3 +75,38 @@ fn find_level(f: &impl Fn(f64) -> f64, from: f64, to: f64, level: f64) -> Option
     }
     None
 }
+
+/// Peaks of a curve already sampled at `freqs` (increasing): local maxima refined by a
+/// parabola through ln|H| at the three nearest samples, with Q from the half-power points
+/// (linear interpolation between samples, searched within f/2 .. 2f as in `peaks`).
+/// Accurate when the spacing is below about half of each peak's half-power half-width.
+pub fn peaks_on_grid(freqs: &[f64], mag: &[f64]) -> Vec<Peak> {
+    let n = freqs.len().min(mag.len());
+    let mut out = Vec::new();
+    for i in 1..n.saturating_sub(1) {
+        if !(mag[i] > mag[i - 1] && mag[i] >= mag[i + 1]) || mag[i - 1] <= 0.0 {
+            continue;
+        }
+        // Newton form of the parabola: y = y0 + d1 (x - x0) + a (x - x0)(x - x1).
+        let (x0, x1, x2) = (freqs[i - 1], freqs[i], freqs[i + 1]);
+        let (y0, y1, y2) = (mag[i - 1].ln(), mag[i].ln(), mag[i + 1].ln());
+        let d1 = (y1 - y0) / (x1 - x0);
+        let a = ((y2 - y1) / (x2 - x1) - d1) / (x2 - x0);
+        let (f, m) = if a < 0.0 {
+            let x = (0.5 * (x0 + x1) - d1 / (2.0 * a)).clamp(x0, x2);
+            (x, (y0 + d1 * (x - x0) + a * (x - x0) * (x - x1)).exp())
+        } else {
+            (x1, mag[i])
+        };
+        let half = m / std::f64::consts::SQRT_2;
+        let crossing = |j: usize, k: usize| freqs[j] + (half - mag[j]) / (mag[k] - mag[j]) * (freqs[k] - freqs[j]);
+        let lo = (0..i).rev().take_while(|&j| freqs[j] >= 0.5 * f).find(|&j| mag[j] <= half).map(|j| crossing(j, j + 1));
+        let hi = (i + 1..n).take_while(|&j| freqs[j] <= 2.0 * f).find(|&j| mag[j] <= half).map(|j| crossing(j - 1, j));
+        let q = match (lo, hi) {
+            (Some(a), Some(b)) => f / (b - a),
+            _ => f64::NAN,
+        };
+        out.push(Peak { frequency: f, magnitude: m, q });
+    }
+    out
+}

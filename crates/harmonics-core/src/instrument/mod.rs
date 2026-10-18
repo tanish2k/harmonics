@@ -2,4 +2,4 @@
 
 pub mod wind;
 
-pub use wind::{operating_point, threshold, Valve, ValveKind, WindInstrument, WindSample};
+pub use wind::{modal_threshold, operating_point, threshold, Valve, ValveKind, WindInstrument, WindSample};

@@ -3,7 +3,7 @@
 
 import { readFileSync } from "node:fs";
 import { beforeAll, describe as group, expect, test } from "vitest";
-import { describe, Engine, fromF0Q, loadEngine } from "../src/index";
+import { describe, Engine, fromF0Q, lips, loadEngine, reed } from "../src/index";
 
 let engine: Engine;
 
@@ -125,5 +125,88 @@ group("bores (F&R ch. 8)", () => {
     expect(field.length).toBeGreaterThan(40);
     const ir = engine.boreImpulseResponse(prof, opts, 48000, 4096);
     expect(ir.some((v) => v !== 0) && ir.every(Number.isFinite)).toBe(true);
+  });
+});
+
+group("wind instruments (F&R ch. 13-15)", () => {
+  const o = { temperature: 20, radiation: "unflanged" as const, wallLosses: true };
+  // Clarinet-like: 58 cm cylinder of 7.5 mm radius with a small flare (as in crates/harmonics-core/tests/wind.rs).
+  const clarinet = new Float64Array([0, 0.0075, 0.58, 0.0075, 0.64, 0.02]);
+
+  test("the modal fit has the bore's impedance peaks", () => {
+    const fit = engine.boreModal(clarinet, o, 30, 2000, 16);
+    const peaks = engine.borePeaks(clarinet, o, 30, 2000);
+    expect(fit.count).toBeGreaterThanOrEqual(6);
+    fit.frequencies.slice(0, 6).forEach((f, i) => expect(Math.abs(f / peaks[i].frequency - 1)).toBeLessThan(2e-3));
+    expect(fit.zInf).toBeGreaterThanOrEqual(0);
+  });
+
+  test("a tunable bore fits like the whole bore", () => {
+    // Trumpet-like: mouthpiece and leadpipe, a variable cylinder, a Bessel bell.
+    const pre = new Float64Array([0, 0.008, 0.0035, 0.008, 0.0035, 0.0018, 0.0105, 0.0018, 0.0705, 0.0042, 0.3205, 0.0056]);
+    const bell = engine.boreShape("bessel", 0.5, 0.0058, 0.061, 0.75, 120);
+    const tb = engine.tunableBore(pre, 0.0058, bell, o, 1500);
+    for (const length of [0.55, 0.72]) {
+      const start = 0.3205 + length;
+      // The leadpipe ends at 5.6 mm and the cylinder is 5.8 mm: a step, written as two points at one x.
+      const whole = new Float64Array([...pre, 0.3205, 0.0058, ...Array.from(bell, (v, i) => (i % 2 === 0 ? v + start : v))]);
+      const a = tb.fit(length, 30, 1500);
+      const b = engine.boreModal(whole, o, 30, 1500);
+      expect(a.count).toBe(b.count);
+      a.flat.forEach((v, i) => expect(Math.abs(v - b.flat[i])).toBeLessThan(1e-6 * Math.abs(b.flat[i]) + 1e-9));
+    }
+    tb.free();
+  });
+
+  test("the clarinet starts at its threshold and plays its first resonance", () => {
+    const fit = engine.boreModal(clarinet, o, 30, 3000, 20);
+    const th = engine.windThreshold(fit, reed(), 20, 40, 1240)!;
+    expect(th.pressure / 1325 - 1).toBeCloseTo(0, 1); // Rust tests: 1325 Pa at 138.8 Hz
+    expect(th.frequency).toBeCloseTo(138.8, 0);
+    const fs = 48000;
+    const play = (pressure: number) => {
+      const v = engine.createWindVoice(fs);
+      v.setModes(fit);
+      v.setValve(reed());
+      v.setBreath(pressure);
+      v.process(fs);
+      const block = v.process(4096);
+      v.free();
+      return block.p;
+    };
+    const quiet = play(0.85 * th.pressure);
+    expect(Math.max(...quiet) - Math.min(...quiet)).toBeLessThan(1);
+    const pitch = engine.pitch(play(2500), fs, 40, 1500)!;
+    expect(Math.abs(pitch.frequency / fit.frequencies[0] - 1)).toBeLessThan(0.03);
+  });
+
+  test("lips on a trumpet bore buzz above the threshold, silent without breath", () => {
+    const pre = new Float64Array([0, 0.008, 0.0035, 0.008, 0.0035, 0.0018, 0.0105, 0.0018, 0.0705, 0.0042, 0.3205, 0.0056]);
+    const bell = engine.boreShape("bessel", 0.5, 0.0058, 0.061, 0.75, 120);
+    const tb = engine.tunableBore(pre, 0.0058, bell, o, 3000);
+    const fit = tb.fit(0.55, 30);
+    tb.free();
+    const valve = lips(0.9 * fit.frequencies[2]);
+    const th = engine.windThreshold(fit, valve, 20, 40, 1500)!;
+    const v = engine.createWindVoice(48000);
+    v.setModes(fit);
+    v.setValve(valve);
+    expect(v.process(4800).radiated.every((x) => x === 0)).toBe(true);
+    v.setBreath(2 * th.pressure);
+    v.process(48000);
+    const { p, radiated } = v.process(4096);
+    expect(v.mouthPressure).toBeCloseTo(2 * th.pressure, 3);
+    v.free();
+    const pitch = engine.pitch(p, 48000, 40, 1500)!;
+    const cents = 1200 * Math.log2(pitch.frequency / fit.frequencies[2]);
+    expect(cents).toBeGreaterThan(-20);
+    expect(cents).toBeLessThan(80);
+    expect(radiated.every(Number.isFinite)).toBe(true);
+  });
+
+  test("pitch reads a sine within a cent and rejects silence", () => {
+    const x = Array.from({ length: 4096 }, (_, i) => Math.sin((2 * Math.PI * 466.16 * i) / 48000));
+    expect(1200 * Math.log2(engine.pitch(x, 48000, 40, 1500)!.frequency / 466.16)).toBeCloseTo(0, 1);
+    expect(engine.pitch(new Float64Array(4096), 48000, 40, 1500)).toBeNull();
   });
 });
