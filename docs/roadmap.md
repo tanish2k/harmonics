@@ -10,9 +10,9 @@ each session.
 | 0. Foundation | Repo, book ingestion, research, plan | Stage 1 and MinerU import for all chapters; checks for ch. 1-3; research; tool evaluation; this plan | Done |
 | 1. Platform slice | Stack decision; one model end to end | Damped oscillator (ch. 1): numpy reference -> Rust core -> WASM worklet -> web page with sliders, scope and sound; PyO3 notebook; tests | Done |
 | 2. Part I: vibrating systems | Chapters 1-5 | Oscillators, strings, bars, membranes, plates, coupled and nonlinear systems | In progress (ch. 1 slice done) |
-| 3. Part II: sound waves | Chapters 6-8 | Acoustic components, radiation, pipe and horn impedance, bores | |
+| 3. Part II: sound waves | Chapters 6-8 | Acoustic components, radiation, pipe and horn impedance, bores | In progress (ch. 8 bore engine, lab and notebook done) |
 | 4. Part III: strings | Chapters 9-12 | Guitar, bowed string, harp and harpsichord, piano | |
-| 5. Part IV: winds | Chapters 13-17 | Reed and lip valves, brass, woodwinds, flutes, organ | |
+| 5. Part IV: winds | Chapters 13-17 | Reed and lip valves, brass, woodwinds, flutes, organ | Started (HW 1 instrument, see below) |
 | 6. Part V: percussion | Chapters 18-21 | Drums, mallet bars, cymbals and steelpans, bells | |
 | Cross-cutting | All | Search over the book (SQLite FTS5), site, performance and accuracy tests | |
 
@@ -78,6 +78,33 @@ Each chapter is done when all five steps are done (see `AGENTS.md`):
 | 19 | Glockenspiel; marimba bar tuning (undercut); resonators; xylophone; vibes; mallets; chimes; triangles; gamelan | Bar FEM and tuning optimizer; mallet contact; tube resonator | Marimba bar designer | Bar tuning ratios 1:4:10 |
 | 20 | Cymbals; tam-tams; gongs; nonlinear mode coupling; steelpans | Plate and shell modal with nonlinear coupling; steelpan note areas | Gong pitch glide; steelpan tuning | Pitch glide; mode spectra |
 | 21 | Church bells: modes, strike note, tuning, major-third bell, warble, scaling; handbells; Chinese two-tone bells | Bell FEM modal data; warble (split degenerate modes); strike-note tools | Bell designer and ringer | Bell partial ratios (hum, prime, tierce, quint, nominal) |
+
+## Wind instruments: status (chapters 13-15)
+
+Done:
+
+- Engine (`crates/harmonics-core`): `acoustics::ModalBore` (modal fit of the exact input
+  impedance on a 1 Hz grid), `acoustics::TunableBore` (a bore with one cylinder of variable
+  length: valves and slides refit in about 2 ms), `instrument::WindInstrument` (one-mass lip or
+  reed valve, Bernoulli flow, implicit coupling to the modes), `threshold` and `modal_threshold`
+  (linear stability, F&R section 13.3), `analysis::pitch::nsdf` (pitch reader).
+- WASM exports and the TypeScript wrapper (`boreModal`, `tunableBore`, `windThreshold`, `pitch`,
+  `createWindVoice`), with Vitest tests.
+- Playground `/ch13/wind-instrument`: the HW 1 device. Trumpet (3 valves), trombone (slide),
+  alphorn, didgeridoo, clarinet-like reed. 3D mouth in section with a stroboscopic replay of
+  one real cycle, the unrolled air column, a tuning dial, note reader and scope.
+- Validation (tests/wind.rs, tests/pitch.rs): see the table on the playground page.
+
+Open:
+
+1. Python reference and pytest for the wind model (AGENTS.md rule): a slow numpy fit of
+   `ModalBore` and an independent integrator (for example RK4 at 8x oversampling) for
+   `WindInstrument`, compared with the engine through new `harmonics-py` bindings.
+2. Chapter 13 notebook: threshold curves against lip tension, reproduction of the book's
+   regeneration conditions.
+3. Two-mass lips, so the notes sound within a few cents of the resonances (now 20-40 cents sharp).
+4. Tone holes (chapter 15) for the clarinet, and the vocal tract.
+5. A high-frequency radiation path above the bell's cutoff (the modal model leaves it out).
 
 ## Next session (phase 1)
 
