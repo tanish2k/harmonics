@@ -73,3 +73,25 @@ group("audio voice", () => {
     e.sdof_free(voice);
   });
 });
+
+group("SdofStepper", () => {
+  test("steps the same voice: free response, velocity and drive force", () => {
+    const p = fromF0Q(2, 10, 1); // slow motion: 2 Hz
+    const fs = 600;
+    const s = engine.createStepper(p, fs);
+    s.setState(1, 0);
+    s.advance(150);
+    const ref = engine.sdofFreeResponse(p, 1, 0, fs, 151);
+    expect(Math.abs(s.x - ref[150])).toBeLessThan(1e-12);
+    // v = dx/dt: compare with a central difference of the free response.
+    const dense = engine.sdofFreeResponse(p, 1, 0, 600_000, 150_002);
+    const dxdt = (dense[150_001] - dense[149_999]) / (2 / 600_000);
+    expect(Math.abs(s.v - dxdt)).toBeLessThan(1e-6 * Math.abs(dxdt) + 1e-9);
+    expect(s.force).toBe(0);
+    s.setDrive(true, 3, 2);
+    s.advance(1);
+    expect(s.force).not.toBe(0);
+    expect(Math.abs(s.force)).toBeLessThanOrEqual(3 * 1.001);
+    s.free();
+  });
+});

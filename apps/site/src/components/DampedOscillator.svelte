@@ -5,6 +5,7 @@
   import uPlot from "uplot";
   import { describe, type Engine, fromF0Q } from "@harmonics/engine";
   import { getEngine, SdofVoice } from "../lib/audio";
+  import MassSpring3D from "./MassSpring3D.svelte";
 
   const MASS = 0.01; // kg; the system is linear, so the mass only scales forces
   const FS_PLOT = 48000;
@@ -22,6 +23,7 @@
   const info = $derived(describe(params));
 
   let engine: Engine | null = null;
+  let viz: { pluck(): void; strike(): void; silence(): void } | undefined = $state();
   let voice = $state.raw<SdofVoice | null>(null);
   let decayEl: HTMLDivElement, responseEl: HTMLDivElement, scopeEl: HTMLDivElement;
   let decayPlot: uPlot | null = null, responsePlot: uPlot | null = null, scopePlot: uPlot | null = null;
@@ -194,11 +196,23 @@
     draw();
   }
 
-  const pluck = () => voice?.send({ type: "pluck", x0: 1 });
+  // Every action goes to the sound (if on) and to the slow-motion 3D view.
+  const pluck = () => { voice?.send({ type: "pluck", x0: 1 }); viz?.pluck(); };
   // Impulse J = m omega0 gives an initial velocity omega0, so |x| is about 1 (Eq. 1.38).
-  const strike = () => voice?.send({ type: "strike", impulse: MASS * info.omega0 });
+  const strike = () => { voice?.send({ type: "strike", impulse: MASS * info.omega0 }); viz?.strike(); };
   const toggleDrive = () => (driving = !driving);
-  const silence = () => { driving = false; voice?.send({ type: "silence" }); };
+  const silence = () => { driving = false; voice?.send({ type: "silence" }); viz?.silence(); };
+
+  async function toggleSound() {
+    if (voice) {
+      cancelAnimationFrame(raf);
+      await voice.close();
+      voice = null;
+      running = false;
+    } else {
+      await startAudio();
+    }
+  }
 
   onDestroy(() => {
     cancelAnimationFrame(raf);
@@ -236,14 +250,11 @@
   </div>
 
   <div class="buttons">
-    {#if !running}
-      <button class="primary" onclick={startAudio}>Start audio</button>
-    {:else}
-      <button onclick={pluck}>Pluck (x₀ = 1)</button>
-      <button onclick={strike}>Strike (impulse)</button>
-      <button class:active={driving} onclick={toggleDrive}>{driving ? "Stop drive" : "Start drive"}</button>
-      <button onclick={silence}>Silence</button>
-    {/if}
+    <button class:primary={!running} class:active={running} onclick={toggleSound}>{running ? "Sound on" : "Start audio"}</button>
+    <button onclick={pluck}>Pluck (x₀ = 1)</button>
+    <button onclick={strike}>Strike (impulse)</button>
+    <button class:active={driving} onclick={toggleDrive}>{driving ? "Stop drive" : "Start drive"}</button>
+    <button onclick={silence}>Silence</button>
   </div>
 
   <dl class="readout">
@@ -253,6 +264,8 @@
     <div><dt>f_d</dt><dd>{info.omegaD ? fmt(info.omegaD / (2 * Math.PI), 1) + " Hz" : "none"}</dd></div>
     <div><dt>regime</dt><dd>{info.damping}damped</dd></div>
   </dl>
+
+  <MassSpring3D {f0} {q} {driveHz} {driving} bind:this={viz} />
 
   <h4>Free decay after a pluck (Eq. 1.38; Figs. 1.6, 1.14)</h4>
   <div bind:this={decayEl} class="plot"></div>

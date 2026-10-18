@@ -61,6 +61,8 @@ pub struct SdofVoice {
     osc: Sdof,
     drive: SineDrive,
     drive_on: bool,
+    /// The force applied in the last step (N), for displays such as a force arrow.
+    last_force: f64,
 }
 
 #[no_mangle]
@@ -69,6 +71,7 @@ pub extern "C" fn sdof_new(m: f64, k: f64, r: f64, sample_rate: f64) -> *mut Sdo
         osc: Sdof::new(params(m, k, r), sample_rate),
         drive: SineDrive::new(0.0, 0.0, sample_rate),
         drive_on: false,
+        last_force: 0.0,
     };
     Box::into_raw(Box::new(voice))
 }
@@ -133,6 +136,7 @@ pub unsafe extern "C" fn sdof_process(v: *mut SdofVoice, out: *mut f32, n: usize
     for o in out.iter_mut() {
         let f = if voice.drive_on { voice.drive.next_force() } else { 0.0 };
         voice.osc.step(f);
+        voice.last_force = f;
         let s = match what {
             OUT_VELOCITY => voice.osc.v(),
             OUT_ACCELERATION => voice.osc.acceleration(f),
@@ -147,6 +151,21 @@ pub unsafe extern "C" fn sdof_process(v: *mut SdofVoice, out: *mut f32, n: usize
 #[no_mangle]
 pub unsafe extern "C" fn sdof_x(v: *const SdofVoice) -> f64 {
     (*v).osc.x()
+}
+
+/// # Safety
+/// `v` must come from `sdof_new`.
+#[no_mangle]
+pub unsafe extern "C" fn sdof_v(v: *const SdofVoice) -> f64 {
+    (*v).osc.v()
+}
+
+/// The force (N) applied in the last step: zero without a drive.
+/// # Safety
+/// `v` must come from `sdof_new`.
+#[no_mangle]
+pub unsafe extern "C" fn sdof_force(v: *const SdofVoice) -> f64 {
+    (*v).last_force
 }
 
 // ---- analysis for plots (main thread) --------------------------------------
