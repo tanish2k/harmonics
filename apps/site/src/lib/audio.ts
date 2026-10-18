@@ -8,7 +8,8 @@ const WASM_URL = "/wasm/harmonics.wasm";
 let bytesPromise: Promise<ArrayBuffer> | null = null;
 let enginePromise: Promise<Engine> | null = null;
 
-function wasmBytes(): Promise<ArrayBuffer> {
+/** The WASM module bytes, fetched once (the AudioWorklets compile their own copy). */
+export function wasmBytes(): Promise<ArrayBuffer> {
   bytesPromise ??= fetch(WASM_URL).then((r) => {
     if (!r.ok) throw new Error(`cannot load ${WASM_URL}: ${r.status}`);
     return r.arrayBuffer();

@@ -4,8 +4,10 @@ import "katex/dist/katex.min.css";
 interface Props {
   title: string;
   description?: string;
+  /** Wide pages hold a device or a large widget; text keeps its reading width. */
+  wide?: boolean;
 }
-const { title, description = "Interactive physics of musical instruments" } = Astro.props;
+const { title, description = "Interactive physics of musical instruments", wide = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -21,7 +23,7 @@ const { title, description = "Interactive physics of musical instruments" } = As
       <a href="/" class="brand">harmonics</a>
       <span class="sub">physics of musical instruments, after Fletcher &amp; Rossing</span>
     </header>
-    <main>
+    <main class:list={[{ wide }]}>
       <slot />
     </main>
   </body>
@@ -74,6 +76,8 @@ const { title, description = "Interactive physics of musical instruments" } = As
   .brand { font-weight: 700; color: var(--fg); text-decoration: none; }
   .sub { color: var(--muted); font-size: 0.9rem; }
   main { max-width: 820px; margin: 0 auto; padding: 1.25rem 16px 4rem; }
+  main.wide { max-width: 1140px; }
+  main.wide > :not(astro-island) { max-width: 46rem; }
   a { color: var(--accent); }
   h1 { font-size: 1.7rem; line-height: 1.25; margin: 0.5rem 0 1rem; }
   h2 { font-size: 1.25rem; margin-top: 2rem; }

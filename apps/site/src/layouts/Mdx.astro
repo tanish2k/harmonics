@@ -2,10 +2,11 @@
 import Base from "./Base.astro";
 import "uplot/dist/uPlot.min.css";
 import "../styles/playground.css";
+import "../styles/wind-device.css";
 
 const { frontmatter } = Astro.props;
 ---
 
-<Base title={frontmatter.title} description={frontmatter.description}>
+<Base title={frontmatter.title} description={frontmatter.description} wide={frontmatter.wide}>
   <slot />
 </Base>
