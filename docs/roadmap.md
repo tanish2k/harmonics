@@ -84,27 +84,33 @@ Each chapter is done when all five steps are done (see `AGENTS.md`):
 Done:
 
 - Engine (`crates/harmonics-core`): `acoustics::ModalBore` (modal fit of the exact input
-  impedance on a 1 Hz grid), `acoustics::TunableBore` (a bore with one cylinder of variable
-  length: valves and slides refit in about 2 ms), `instrument::WindInstrument` (one-mass lip or
-  reed valve, Bernoulli flow, implicit coupling to the modes), `threshold` and `modal_threshold`
-  (linear stability, F&R section 13.3), `analysis::pitch::nsdf` (pitch reader).
-- WASM exports and the TypeScript wrapper (`boreModal`, `tunableBore`, `windThreshold`, `pitch`,
-  `createWindVoice`), with Vitest tests.
-- Playground `/ch13/wind-instrument`: the HW 1 device. Trumpet (3 valves), trombone (slide),
-  alphorn, didgeridoo, clarinet-like reed. 3D mouth in section with a stroboscopic replay of
-  one real cycle, the unrolled air column, a tuning dial, note reader and scope.
-- Validation (tests/wind.rs, tests/pitch.rs): see the table on the playground page.
+  impedance on a 1 Hz grid; `fit_broad` for broad airway resonances), `acoustics::TunableBore`
+  (valves and slides refit in about 2 ms), `Bore::field_at` (pressure and flow at any point),
+  `acoustics::airway` (the player's airway from MRI area functions, soft walls `Losses::Tissue`,
+  the duct below the glottis), `instrument::WindInstrument` (lip or reed valve, Bernoulli flow,
+  optional swept flow, implicit coupling to the bore and to the airway in series),
+  `threshold` and `modal_threshold` (F&R section 13.3), `analysis::pitch::nsdf`.
+- WASM exports and the TypeScript wrapper, with Vitest tests.
+- Playground `/ch13/wind-instrument`: the HW 1 device. The player and the instrument in one 3D
+  space, cut through the middle: head and airway from the area function, lips replaying one real
+  cycle, folded trumpet, trombone, alphorn, didgeridoo, clarinet; pressure and air motion inside
+  both ducts and the sound in the room, rebuilt harmonic by harmonic. Tongue pad, glottis, views,
+  slow motion.
+- Validation (tests/wind.rs, tests/airway.rs, tests/pitch.rs): see the table on the playground
+  page and `docs/research/player-airway-and-lips.md`.
 
 Open:
 
-1. Python reference and pytest for the wind model (AGENTS.md rule): a slow numpy fit of
-   `ModalBore` and an independent integrator (for example RK4 at 8x oversampling) for
-   `WindInstrument`, compared with the engine through new `harmonics-py` bindings.
-2. Chapter 13 notebook: threshold curves against lip tension, reproduction of the book's
-   regeneration conditions.
-3. Two-mass lips, so the notes sound within a few cents of the resonances (now 20-40 cents sharp).
-4. Tone holes (chapter 15) for the clarinet, and the vocal tract.
-5. A high-frequency radiation path above the bell's cutoff (the modal model leaves it out).
+1. Python reference and pytest for the wind model and the airway (AGENTS.md rule): a slow numpy
+   fit of `ModalBore`, an independent integrator (for example RK4 at 8x oversampling) for
+   `WindInstrument`, and a numpy transfer-matrix airway, compared with the engine through new
+   `harmonics-py` bindings.
+2. Two-mass lips (start from Richards 2003), lip Q nearer the human 1.2-2.4, then the swept flow.
+3. Airway peaks while playing are 2-3 times too high (Boutin et al. 2015): find the cause (wall
+   damping, lungs) with the playing data, not the closed-glottis data.
+4. Chapter 13 notebook: thresholds against lip tension and airway, the regeneration conditions.
+5. Tone holes (chapter 15) for the clarinet; a radiation path above the bell's cutoff.
+6. Didgeridoo formants (Tarnopolsky et al. 2005): turn the dips near airway maxima into a test.
 
 ## Next session (phase 1)
 
