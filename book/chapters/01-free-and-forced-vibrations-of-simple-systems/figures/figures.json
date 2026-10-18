@@ -313,12 +313,12 @@
     "pdf_page": 45,
     "caption_ocr": "Fig. ALl. (a) A simple mechanical oscillator. (b) Its equivalent electrical circuit. (c) Circuit of electrical analogs.",
     "box_pt": [
-      28.0,
-      340.2,
-      414.0,
-      590.3
+      36,
+      452,
+      406,
+      586
     ],
-    "method": "below",
+    "method": "override",
     "file": "fig-1-a1-01.png"
   },
   {

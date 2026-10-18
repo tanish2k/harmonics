@@ -45,12 +45,14 @@ Input: `book/.cache/mineru/chNN/equations.check.json`. Each entry has `key` (the
 
    ```json
    {
-     "1.58": {"latex": "m\\ddot{\\tilde{x}} + R\\dot{\\tilde{x}} + K\\tilde{x} = \\tilde{F}e^{j\\omega t}.", "note": "double dots lost; i -> j"},
+     "1.58": {"latex": "m\\ddot{\\tilde{x}} + R\\dot{\\tilde{x}} + K\\tilde{x} = Fe^{j\\omega t}.", "note": "double dots lost; i -> j"},
      "p0040.e3": {"latex": "...", "note": "..."}
    }
    ```
 
    `latex` is the full corrected equation without `\tag`. `note` says what changed.
+   When the book prints an earlier equation again (often in an appendix), the second copy has
+   the key `<tag>@p<page>`, for example `"1.2@p0044"`.
 4. Do not "improve" correct LaTeX (spacing, `\mathrm`, `aligned` vs `array` are fine as they are).
    Do not fix errors that are in the printed book; add `"note": "as printed"` only if you think
    a reader needs to know.
@@ -73,6 +75,10 @@ Input: `book/.cache/mineru/chNN/equations.check.json`. Each entry has `key` (the
 5. Run `uv run harmonics-ingest figures -c N`, then import and assemble again.
 
 ## Step 7: summary (`summary.md`)
+
+A subagent may not be allowed to write `.md` files in the repository. In that case it writes the
+summary to the scratchpad and returns the path; the main agent reviews it and copies it to
+`summary.md`.
 
 Write it in ASD-STE100 Simplified Technical English and in your own words: short sentences
 (max 25 words), active voice, simple tenses, one word for one meaning, lists and tables.

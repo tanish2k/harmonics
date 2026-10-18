@@ -1,0 +1,22 @@
+{
+  "1.12": {
+    "latex": "\\tilde{a} = - \\omega_0^2 \\tilde{A} e^{j \\omega_0 t} = - \\omega_0^2 \\tilde{x}.",
+    "note": "i -> j in the exponent"
+  },
+  "1.33": {
+    "latex": "(\\gamma^2 + 2 \\alpha \\gamma + \\omega_0^2) \\widetilde{A} e^{\\gamma t} = 0.",
+    "note": "square belongs on omega_0, not on the bracket"
+  },
+  "1.58": {
+    "latex": "m \\ddot{\\tilde{x}} + R \\dot{\\tilde{x}} + K \\tilde{x} = F e^{j \\omega t}.",
+    "note": "double dot and dot over x-tilde lost; i -> j (F has no tilde in print)"
+  },
+  "1.74": {
+    "latex": "\\left| \\begin{array}{cc} \\omega^2 - 2 \\omega_0^2 & \\omega_0^2 \\\\ \\omega_0^2 & \\omega^2 - 2 \\omega_0^2 \\end{array} \\right| = 0 = \\omega^4 - 4 \\omega_0^2 \\omega^2 + 4 \\omega_0^4 - \\omega_0^4,",
+    "note": "spurious \\boxed frame removed (no box in print)"
+  },
+  "p0044.e6": {
+    "latex": "\\begin{array}{l} B = A \\cos \\phi , \\\\ C = - A \\sin \\phi , \\end{array}",
+    "note": "spurious \\left| \\right| bars removed (no bars in print)"
+  }
+}

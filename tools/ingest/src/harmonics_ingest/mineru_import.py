@@ -136,6 +136,7 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
     used: set[str] = set()
     applied: set[str] = set()
     checks: list[dict] = []  # every display equation with its MinerU crop, for the math check
+    seen_tags: set[str] = set()
     middle = json.loads(src.read_text())
     for page in middle["pages"]:
         pdf_page = page["page_idx"] + 1
@@ -160,7 +161,10 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
             elif kind == "text" and re.fullmatch(r"CHAPTER\s+\w+|APPENDIX", _spans_text(b["content"]).strip()):
                 continue  # printed chapter label and appendix label; the headings carry them
             elif kind in ("paragraph_title", "title"):
-                out.append(_heading(_spans_text(b["content"]), b.get("level")))
+                title = _spans_text(b["content"])
+                if title.strip().upper() == "APPENDIX":
+                    continue  # the "## Appendix A.k." headings carry it
+                out.append(_heading(title, b.get("level")))
             elif kind == "equation":
                 eq_on_page += 1
                 latex = b["content"] if isinstance(b["content"], str) else _spans_text(b["content"])
@@ -170,6 +174,10 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
                 numbered = [t for t in tags if re.fullmatch(r"[A-Z]?\d+\.\d+[a-z]?", t)]
                 tag = (numbered or tags or [None])[-1]
                 key = tag or f"p{pdf_page:04d}.e{eq_on_page}"
+                if tag and tag in seen_tags:  # an appendix can print an earlier equation again
+                    key = f"{tag}@p{pdf_page:04d}"
+                if tag:
+                    seen_tags.add(tag)
                 checks.append({"key": key, "tag": tag, "pdf_page": pdf_page, "latex": body,
                                "image": str(src.parent / b["image_path"]) if b.get("image_path") else None,
                                "corrected": key in review})
@@ -190,8 +198,9 @@ def import_chapter(ch: Chapter, meta: dict) -> list[str]:
             elif kind == "ref_text":
                 out.append(f"- {_spans_text(b['content'])}")
             else:  # text, list, footnotes, and anything new: keep the words
-                text = _spans_text(b["content"])
-                if text:
+                # MinerU leaves "____" where a sentence runs into a display equation.
+                text = re.sub(r"\s*_{3,}\s*$", "", _spans_text(b["content"]))
+                if text and not re.fullmatch(r"[_\-\s]+", text):
                     out.append(text)
             out.append("")
         # Our crops on this page that MinerU did not report: place them at the

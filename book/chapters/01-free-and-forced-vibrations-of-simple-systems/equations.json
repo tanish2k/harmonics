@@ -1,0 +1,646 @@
+[
+  {
+    "tag": "1.1",
+    "latex": "T = \\frac{1}{f}.",
+    "book_page": 4,
+    "pdf_page": 19,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.2",
+    "latex": "\\ddot{x} + \\omega_0^2 x = 0.",
+    "book_page": 4,
+    "pdf_page": 19,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.3",
+    "latex": "x = A \\cos(\\omega_0 t + \\phi)",
+    "book_page": 4,
+    "pdf_page": 19,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.4",
+    "latex": "x = B \\cos \\omega_0 t + C \\sin \\omega_0 t,",
+    "book_page": 5,
+    "pdf_page": 20,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.5",
+    "latex": "v = \\dot{x} = - \\omega_0 A \\sin(\\omega_0 t + \\phi),",
+    "book_page": 5,
+    "pdf_page": 20,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.6",
+    "latex": "a = \\ddot{x} = - \\omega_0^2 A \\cos(\\omega_0 t + \\phi).",
+    "book_page": 5,
+    "pdf_page": 20,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.7",
+    "latex": "\\phi = \\tan^{- 1} \\left(\\frac{- v_0}{\\omega_0 x_0}\\right).",
+    "book_page": 5,
+    "pdf_page": 20,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.8",
+    "latex": "x = x_0 \\cos \\omega_0 t + \\frac{v_0}{\\omega_0} \\sin \\omega_0 t.",
+    "book_page": 5,
+    "pdf_page": 20,
+    "section": "1.1. Simple Harmonic Motion in One Dimension"
+  },
+  {
+    "tag": "1.9",
+    "latex": "\\begin{array}{r l} x & = A \\cos(\\omega_0 t + \\phi) = \\mathrm{Re} [ A e^{j (\\omega_0 t + \\phi)} ] = \\mathrm{Re} (A e^{j \\phi} e^{j \\omega_0 t}) \\\\ & = \\mathrm{Re} (\\tilde{A} e^{j \\omega_0 t}). \\end{array}",
+    "book_page": 6,
+    "pdf_page": 21,
+    "section": "1.2. Complex Amplitudes"
+  },
+  {
+    "tag": "1.10",
+    "latex": "\\tilde{x} = \\widetilde{A} e^{j \\omega_0 t}.",
+    "book_page": 6,
+    "pdf_page": 21,
+    "section": "1.2. Complex Amplitudes"
+  },
+  {
+    "tag": "1.11",
+    "latex": "\\tilde{v} = j \\omega_0 \\tilde{A} e^{j \\omega_0 t} = j \\omega_0 \\tilde{x},",
+    "book_page": 6,
+    "pdf_page": 21,
+    "section": "1.2. Complex Amplitudes"
+  },
+  {
+    "tag": "1.12",
+    "latex": "\\tilde{a} = - \\omega_0^2 \\tilde{A} e^{j \\omega_0 t} = - \\omega_0^2 \\tilde{x}.",
+    "book_page": 6,
+    "pdf_page": 21,
+    "section": "1.2. Complex Amplitudes"
+  },
+  {
+    "tag": "1.13",
+    "latex": "\\tilde{x}_1 + \\tilde{x}_2 = (A_1 e^{j \\phi_1} + A_2 e^{j \\phi_2}) e^{j \\omega t} = A e^{j (\\omega t + \\phi)}.",
+    "book_page": 7,
+    "pdf_page": 22,
+    "section": "1.3.1. Two Harmonic Motions Having the Same Frequency"
+  },
+  {
+    "tag": "1.14",
+    "latex": "A = \\sqrt{(A_1 \\cos \\phi_1 + A_2 \\cos \\phi_2)^2 + (A_1 \\sin \\phi_1 + A_2 \\sin \\phi_2)^2},",
+    "book_page": 7,
+    "pdf_page": 22,
+    "section": "1.3.1. Two Harmonic Motions Having the Same Frequency"
+  },
+  {
+    "tag": "1.15",
+    "latex": "\\tan \\phi = \\frac{A_1 \\sin \\phi_1 + A_2 \\sin \\phi_2}{A_1 \\cos \\phi_1 + A_2 \\cos \\phi_2}.",
+    "book_page": 7,
+    "pdf_page": 22,
+    "section": "1.3.1. Two Harmonic Motions Having the Same Frequency"
+  },
+  {
+    "tag": "1.16",
+    "latex": "x = \\operatorname{Re} (\\tilde{x}) = A \\cos(\\omega t + \\phi).",
+    "book_page": 8,
+    "pdf_page": 23,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.17",
+    "latex": "A = \\sqrt{(\\sum A_n \\cos \\phi_n)^2 + (\\sum A_n \\sin \\phi_n)^2},",
+    "book_page": 8,
+    "pdf_page": 23,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.18",
+    "latex": "\\tan \\phi = \\frac{\\sum A_n \\sin \\phi_n}{\\sum A_n \\cos \\phi_n}",
+    "book_page": 8,
+    "pdf_page": 23,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.19",
+    "latex": "x = A \\cos(\\omega t + \\phi) = \\sum A_n \\cos(\\omega t + \\phi_n.)",
+    "book_page": 8,
+    "pdf_page": 23,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.20",
+    "latex": "\\tilde{x} = \\tilde{x}_1 + \\tilde{x}_2 = A_1 e^{j (\\omega_1 t + \\phi_1)} + A_2 e^{j (\\omega_2 t + \\phi_2)},",
+    "book_page": 8,
+    "pdf_page": 23,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.21",
+    "latex": "\\omega_2 = \\omega_1 + \\Delta \\omega,",
+    "book_page": 8,
+    "pdf_page": 23,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.22",
+    "latex": "\\begin{array}{r l} \\tilde{x} & = A_1 e^{j (\\omega_1 t + \\phi_1)} + A_2 e^{j (\\omega_1 t + \\Delta \\omega t + \\phi_2)} \\\\ & = [ A_1 e^{j \\phi_1} + A_2 e^{j (\\phi_2 + \\Delta \\omega t)} ] e^{j \\omega_1 t}. \\end{array}",
+    "book_page": 8,
+    "pdf_page": 23,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.23",
+    "latex": "\\tilde{x} = A (t) e^{j (\\omega_1 t + \\phi(t))},",
+    "book_page": 9,
+    "pdf_page": 24,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.24",
+    "latex": "A (t) = \\sqrt{A_1^2 + A_2^2 + 2 A_1 A_2 \\cos(\\phi_1 - \\phi_2 - \\Delta \\omega t)},",
+    "book_page": 9,
+    "pdf_page": 24,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.25",
+    "latex": "\\tan \\phi(t) = \\frac{A_1 \\sin \\phi_1 + A_2 \\sin(\\phi_2 + \\Delta \\omega t)}{A_1 \\cos \\phi_1 + A_2 \\cos(\\phi_2 + \\Delta \\omega t)}.",
+    "book_page": 9,
+    "pdf_page": 24,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.26",
+    "latex": "A (t) = A_1 \\sqrt{2 + 2 \\cos \\Delta \\omega_1 t}",
+    "book_page": 9,
+    "pdf_page": 24,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.27",
+    "latex": "\\tan \\phi(t) = \\frac{\\sin \\Delta \\omega_1 t}{1 + \\cos \\Delta \\omega_1 t}.",
+    "book_page": 9,
+    "pdf_page": 24,
+    "section": "1.3.3. Two Harmonic Motions with Different Frequencies: Beats"
+  },
+  {
+    "tag": "1.28",
+    "latex": "E_{\\mathrm{p}} = - \\int_0^x F d x = \\int_0^x K x d x = \\frac{1}{2} K x^2.",
+    "book_page": 10,
+    "pdf_page": 25,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.29",
+    "latex": "E_{\\mathrm{p}} = \\frac{1}{2} K A^2 \\cos^2 (\\omega_0 t + \\phi).",
+    "book_page": 10,
+    "pdf_page": 25,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.30",
+    "latex": "E_{\\mathrm{k}} = \\frac{1}{2} m \\omega_0^2 A^2 \\sin^2 (\\omega_0 t + \\phi) = \\frac{1}{2} K A^2 \\sin^2 (\\omega_0 t + \\phi).",
+    "book_page": 10,
+    "pdf_page": 25,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.31",
+    "latex": "E = E_{\\mathrm{p}} + E_{\\mathrm{k}} = \\frac{1}{2} K A^2 = \\frac{1}{2} m \\omega_0^2 A^2 = \\frac{1}{2} m U^2,",
+    "book_page": 10,
+    "pdf_page": 25,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.32",
+    "latex": "\\ddot{x} + 2 \\alpha \\dot{x} + \\omega_0^2 x = 0,",
+    "book_page": 10,
+    "pdf_page": 25,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.33",
+    "latex": "(\\gamma^2 + 2 \\alpha \\gamma + \\omega_0^2) \\widetilde{A} e^{\\gamma t} = 0.",
+    "book_page": 10,
+    "pdf_page": 25,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.34",
+    "latex": "\\gamma = - \\alpha \\pm \\sqrt{\\alpha^2 - \\omega_0^2} = - \\alpha \\pm j \\sqrt{\\omega_0^2 - \\alpha^2} = - \\alpha \\pm j \\omega_{\\mathrm{d}},",
+    "book_page": 10,
+    "pdf_page": 25,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.35",
+    "latex": "\\tilde{x} = e^{- \\alpha t} (\\tilde{A}_1 e^{j \\omega_d t} + \\tilde{A}_2 e^{- j \\omega_d t}).",
+    "book_page": 11,
+    "pdf_page": 26,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.36",
+    "latex": "x = A e^{- \\alpha t} \\cos(\\omega_{\\mathrm{d}} t + \\phi),",
+    "book_page": 11,
+    "pdf_page": 26,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.37",
+    "latex": "x = e^{- \\alpha t} (B \\cos \\omega_{\\mathrm{d}} t + C \\sin \\omega_{\\mathrm{d}} t).",
+    "book_page": 11,
+    "pdf_page": 26,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.38",
+    "latex": "x = e^{- \\alpha t} (x_0 \\cos \\omega_{\\mathrm{d}} t + \\frac{v_0 + \\alpha x_0}{\\omega_{\\mathrm{d}}} \\sin \\omega_{\\mathrm{d}} t).",
+    "book_page": 11,
+    "pdf_page": 26,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.39",
+    "latex": "\\tau = \\frac{1}{\\alpha} = \\frac{2 m}{R}.",
+    "book_page": 11,
+    "pdf_page": 26,
+    "section": "1.5. Damped Oscillations"
+  },
+  {
+    "tag": "1.40",
+    "latex": "x_c = x_0 (1 + \\alpha t) e^{- \\alpha t}.",
+    "book_page": 12,
+    "pdf_page": 27,
+    "section": "1.6.1. A Spring of Air"
+  },
+  {
+    "tag": "1.41",
+    "latex": "\\begin{array}{r} d / d t (E_{\\mathrm{p}} + E_{\\mathrm{K}}) = d / d t [ \\frac{1}{2} K x^2 + \\frac{1}{2} m \\dot{x}^2 ] = K x \\dot{x} + m \\dot{x} \\ddot{x} \\\\ = \\dot{x} (K x + m \\ddot{x}) = \\dot{x} (- R \\dot{x}) = - 2 \\alpha m \\dot{x}^2, \\end{array}",
+    "book_page": 12,
+    "pdf_page": 27,
+    "section": "1.6.1. A Spring of Air"
+  },
+  {
+    "tag": "1.42",
+    "latex": "Q = \\frac{K x_0}{R \\omega_0 x_0} = \\frac{K}{R \\omega_0} = \\frac{\\omega_0}{2 \\alpha}.",
+    "book_page": 12,
+    "pdf_page": 27,
+    "section": "1.6.1. A Spring of Air"
+  },
+  {
+    "tag": "1.43",
+    "latex": "f_0 = \\frac{1}{2 \\pi} \\sqrt{\\frac{\\gamma p_{\\mathrm{a}} S}{m L}},",
+    "book_page": 13,
+    "pdf_page": 28,
+    "section": "1.6.3. Simple Pendulum"
+  },
+  {
+    "tag": "1.44",
+    "latex": "K = \\rho S^2 c^2 / V,",
+    "book_page": 13,
+    "pdf_page": 28,
+    "section": "1.6.3. Simple Pendulum"
+  },
+  {
+    "tag": "1.45",
+    "latex": "f_0 = \\frac{1}{2 \\pi} \\sqrt{\\frac{K}{m}} = \\frac{c}{2 \\pi} \\sqrt{\\frac{S}{V L}}.",
+    "book_page": 13,
+    "pdf_page": 28,
+    "section": "1.6.3. Simple Pendulum"
+  },
+  {
+    "tag": "1.46",
+    "latex": "m = \\rho S L = \\rho(\\pi a^2) \\left(\\frac{1 6 a}{3 \\pi}\\right) = 5. 3 3 \\rho a^3.",
+    "book_page": 13,
+    "pdf_page": 28,
+    "section": "1.6.3. Simple Pendulum"
+  },
+  {
+    "tag": "1.47",
+    "latex": "f_0 = \\frac{c}{2 \\pi} \\sqrt{\\frac{1 . 8 5 a}{V}}.",
+    "book_page": 13,
+    "pdf_page": 28,
+    "section": "1.6.3. Simple Pendulum"
+  },
+  {
+    "tag": "1.48",
+    "latex": "f_0 = \\frac{1}{2 \\pi} \\sqrt{\\frac{g}{l}},",
+    "book_page": 14,
+    "pdf_page": 29,
+    "section": "1.6.4. Electrical RLC Circuit"
+  },
+  {
+    "tag": "1.49",
+    "latex": "\\ddot{i} + 2 \\alpha \\dot{i} + \\omega_0^2 i = 0,",
+    "book_page": 14,
+    "pdf_page": 29,
+    "section": "1.6.4. Electrical RLC Circuit"
+  },
+  {
+    "tag": "1.50",
+    "latex": "i = I_0 e^{- \\alpha t} \\cos(\\omega_{\\mathrm{d}} t + \\phi),",
+    "book_page": 14,
+    "pdf_page": 29,
+    "section": "1.6.4. Electrical RLC Circuit"
+  },
+  {
+    "tag": "1.51",
+    "latex": "f_0 = \\frac{\\omega_0}{2 \\pi} = \\frac{1}{2 \\pi \\sqrt{L C}},",
+    "book_page": 14,
+    "pdf_page": 29,
+    "section": "1.6.4. Electrical RLC Circuit"
+  },
+  {
+    "tag": "1.52",
+    "latex": "F_x = K (a - x - a_0) - K (a + x - a_0) = - 2 K x.",
+    "book_page": 16,
+    "pdf_page": 31,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.53",
+    "latex": "f_l = \\frac{1}{2 \\pi} \\sqrt{\\frac{2 K}{m}}.",
+    "book_page": 16,
+    "pdf_page": 31,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.54",
+    "latex": "\\begin{array}{l} F_y = - 2 K (\\sqrt{a^2 + y^2} - a_0) \\sin \\theta = - 2 K (\\sqrt{a^2 + y^2} - a_0) \\frac{y}{\\sqrt{a^2 + y^2}} \\\\ = - 2 K y \\left(1 - \\frac{a_0}{\\sqrt{a^2 + y^2}}\\right). \\end{array}",
+    "book_page": 16,
+    "pdf_page": 31,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.55",
+    "latex": "\\begin{array}{c} F_y = - 2 K y \\left[ 1 - \\frac{a_0}{a} \\left(1 + \\frac{y^2}{a^2}\\right)^{- 1 / 2} \\right] \\\\ \\cong - 2 K y \\left(1 - \\frac{a_0}{a}\\right) - \\frac{K a_0}{a^3} y^3. \\end{array}",
+    "book_page": 16,
+    "pdf_page": 31,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.56",
+    "latex": "f_{\\mathrm{t}} \\cong \\frac{1}{2 \\pi} \\sqrt{\\frac{2 K}{m}}.",
+    "book_page": 16,
+    "pdf_page": 31,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.57",
+    "latex": "m \\ddot{x} + R \\dot{x} + K x = f (t).",
+    "book_page": 16,
+    "pdf_page": 31,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.58",
+    "latex": "m \\ddot{\\tilde{x}} + R \\dot{\\tilde{x}} + K \\tilde{x} = F e^{j \\omega t}.",
+    "book_page": 17,
+    "pdf_page": 32,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.59",
+    "latex": "\\tilde{A} e^{j \\omega t} (- \\omega^2 m + j \\omega R + K) = F e^{j \\omega t}.",
+    "book_page": 17,
+    "pdf_page": 32,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.60",
+    "latex": "\\tilde{x} = \\frac{F e^{j \\omega t}}{K - \\omega^2 m + j \\omega R} = \\frac{\\tilde{F} / m}{\\omega_0^2 - \\omega^2 + j \\omega 2 \\alpha},",
+    "book_page": 17,
+    "pdf_page": 32,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.61",
+    "latex": "\\tilde{v} = \\frac{F e^{j \\omega t}}{R + j (\\omega m - K / \\omega)} = \\frac{\\tilde{F} \\omega / m}{2 \\omega \\alpha + j \\left(\\omega^2 - \\omega_0^2\\right)}.",
+    "book_page": 17,
+    "pdf_page": 32,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.62",
+    "latex": "\\tilde{Z} = \\tilde{F} / \\tilde{v} = R + j (\\omega m - K / \\omega) = R + j X_m,",
+    "book_page": 17,
+    "pdf_page": 32,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.63",
+    "latex": "x = \\mathrm{Re} \\frac{\\widetilde{F}}{j \\omega \\widetilde{Z}} = \\frac{F}{\\omega Z} \\sin(\\omega t + \\phi).",
+    "book_page": 17,
+    "pdf_page": 32,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.64",
+    "latex": "x_0 = F / 2 \\alpha m \\omega_0 = Q x_{\\mathrm{s}}.",
+    "book_page": 17,
+    "pdf_page": 32,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.65",
+    "latex": "\\phi_x - \\phi_F = \\tan^{- 1} \\frac{2 \\alpha \\omega}{\\omega^2 - \\omega_0^2}.",
+    "book_page": 19,
+    "pdf_page": 34,
+    "section": "1.7. Forced Oscillations"
+  },
+  {
+    "tag": "1.66",
+    "latex": "x = A e^{- \\alpha t} \\cos(\\omega_{\\mathrm{d}} t + \\phi) + \\frac{F}{\\omega Z} \\sin(\\omega t + \\theta),",
+    "book_page": 21,
+    "pdf_page": 36,
+    "section": "1.8. Transient Response of an Oscillator"
+  },
+  {
+    "tag": "1.67",
+    "latex": "\\begin{array}{c} E_{\\mathrm{p}} = \\frac{1}{2} K_{\\mathrm{A}} [ \\sqrt{(a + x)^2 + y^2} - a_0 ]^2 + \\frac{1}{2} K_{\\mathrm{A}} [ \\sqrt{(a - x)^2 + y^2} - a_0 ]^2 \\\\ \\qquad + \\frac{1}{2} K_{\\mathrm{B}} [ \\sqrt{(b + y)^2 + x^2} - b_0 ]^2 + \\frac{1}{2} K_{\\mathrm{B}} [ \\sqrt{(b - y)^2 + x^2} - b_0 ]^2. \\end{array}",
+    "book_page": 22,
+    "pdf_page": 37,
+    "section": "1.9. Two-Dimensional Harmonic Oscillator"
+  },
+  {
+    "tag": "1.68",
+    "latex": "F_{\\mathrm{x}} \\cong - 2 (K_{\\mathrm{A}} + K_{\\mathrm{B}}) x + \\frac{2 K_{\\mathrm{B}} b_0}{b} x + \\left(\\frac{2 K_{\\mathrm{A}} a_0}{a^3} + \\frac{2 K_{\\mathrm{B}} b_0}{b^3}\\right) x y^2 - \\frac{K_{\\mathrm{B}} b_0}{b^3} x^3.",
+    "book_page": 22,
+    "pdf_page": 37,
+    "section": "1.9. Two-Dimensional Harmonic Oscillator"
+  },
+  {
+    "tag": "1.69",
+    "latex": "\\ddot{y} + \\frac{2 K_{\\mathrm{A}} (1 - a_0 / a) + 2 K_{\\mathrm{B}}}{m} y = 0,",
+    "book_page": 22,
+    "pdf_page": 37,
+    "section": "1.9. Two-Dimensional Harmonic Oscillator"
+  },
+  {
+    "tag": "1.70",
+    "latex": "f_2 = \\frac{1}{2 \\pi} \\sqrt{\\frac{2 K_{\\mathrm{A}} (1 - a_0 / a) + 2 K_{\\mathrm{B}}}{m}}.",
+    "book_page": 23,
+    "pdf_page": 38,
+    "section": "1.10. Graphical Representations of Vibrations: Lissajous Figures"
+  },
+  {
+    "tag": "1.71",
+    "latex": "\\phi = \\sin^{- 1} \\frac{B}{A}.",
+    "book_page": 24,
+    "pdf_page": 39,
+    "section": "1.10. Graphical Representations of Vibrations: Lissajous Figures"
+  },
+  {
+    "tag": "1.72",
+    "latex": "m \\ddot{x}_2 + K x_2 + K (x_2 - x_1) = 0.",
+    "book_page": 25,
+    "pdf_page": 40,
+    "section": "1.11. Normal Modes of Two-Mass Systems"
+  },
+  {
+    "tag": "1.73",
+    "latex": "\\omega_0^2 A_1 + \\left(\\omega^2 - 2 \\omega_0^2\\right) A_2 = 0.",
+    "book_page": 25,
+    "pdf_page": 40,
+    "section": "1.11. Normal Modes of Two-Mass Systems"
+  },
+  {
+    "tag": "1.74",
+    "latex": "\\left| \\begin{array}{cc} \\omega^2 - 2 \\omega_0^2 & \\omega_0^2 \\\\ \\omega_0^2 & \\omega^2 - 2 \\omega_0^2 \\end{array} \\right| = 0 = \\omega^4 - 4 \\omega_0^2 \\omega^2 + 4 \\omega_0^4 - \\omega_0^4,",
+    "book_page": 25,
+    "pdf_page": 40,
+    "section": "1.11. Normal Modes of Two-Mass Systems"
+  },
+  {
+    "tag": "1.75",
+    "latex": "\\omega = \\sqrt{3} \\omega_0: \\quad(3 \\omega_0^2 - 2 \\omega_0^2) A_1 + \\omega_0^2 A_2 = 0 \\quad \\text{from which} \\quad A_1 = - A_2.",
+    "book_page": 26,
+    "pdf_page": 41,
+    "section": "1.12. Nonlinear Vibrations of a Simple System"
+  },
+  {
+    "tag": "1.76",
+    "latex": "m \\ddot{x} = - K x - b x^3 - F_0 \\cos \\omega t.",
+    "book_page": 27,
+    "pdf_page": 42,
+    "section": "1.12. Nonlinear Vibrations of a Simple System"
+  },
+  {
+    "tag": "1.77",
+    "latex": "m \\ddot{x}_2 = - K A \\cos \\omega t - b A^3 \\cos^3 \\omega t - F_0 \\cos \\omega t,",
+    "book_page": 27,
+    "pdf_page": 42,
+    "section": "1.12. Nonlinear Vibrations of a Simple System"
+  },
+  {
+    "tag": "1.78",
+    "latex": "\\ddot{x}_2 = - \\left(\\frac{K A}{m} + \\frac{3 b A^3}{4 m} + \\frac{F_0}{m}\\right) \\cos \\omega t - \\frac{b A^3}{4 m} \\cos 3 \\omega t.",
+    "book_page": 27,
+    "pdf_page": 42,
+    "section": "1.12. Nonlinear Vibrations of a Simple System"
+  },
+  {
+    "tag": "1.79",
+    "latex": "x_2 = \\left(\\frac{K A}{m \\omega^2} + \\frac{3 b A^3}{4 m \\omega^2} + \\frac{F_0}{m \\omega^2}\\right) \\cos \\omega t + \\frac{b A^3}{3 6 m \\omega^2} \\cos 3 \\omega t.",
+    "book_page": 27,
+    "pdf_page": 42,
+    "section": "1.12. Nonlinear Vibrations of a Simple System"
+  },
+  {
+    "tag": "1.80",
+    "latex": "A^2 = \\frac{4 m}{3 b} \\left(\\omega^2 - \\frac{K}{m} - \\frac{F_0}{m A}\\right).",
+    "book_page": 27,
+    "pdf_page": 42,
+    "section": "1.12. Nonlinear Vibrations of a Simple System"
+  },
+  {
+    "tag": "1.81",
+    "latex": "m_i \\ddot{\\psi}_i + R \\dot{\\psi}_i + K^{\\circ} \\psi_i = f (t) + \\sum F_{i j} (\\psi_j).",
+    "book_page": 28,
+    "pdf_page": 43,
+    "section": "1.12. Nonlinear Vibrations of a Simple System"
+  },
+  {
+    "tag": "1.2",
+    "latex": "x = A \\cos(\\omega_0 t + \\phi),",
+    "book_page": 29,
+    "pdf_page": 44,
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
+  },
+  {
+    "tag": "1.3",
+    "latex": "x = B \\cos \\omega_0 t + C \\sin \\omega_0 t,",
+    "book_page": 29,
+    "pdf_page": 44,
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
+  },
+  {
+    "tag": "A1.1",
+    "latex": "x = \\mathrm{Re} (\\tilde{A} e^{j \\omega_0 t}),",
+    "book_page": 29,
+    "pdf_page": 44,
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
+  },
+  {
+    "tag": "A1.2",
+    "latex": "\\widetilde{A} = A e^{j \\phi} = A \\cos \\phi + j A \\sin \\phi .",
+    "book_page": 29,
+    "pdf_page": 44,
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
+  },
+  {
+    "tag": "A1.3",
+    "latex": "x = A \\cos \\phi \\cos \\omega_0 t - A \\sin \\phi \\sin \\omega_0 t.",
+    "book_page": 29,
+    "pdf_page": 44,
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
+  },
+  {
+    "tag": "A1.4",
+    "latex": "\\phi = \\operatorname{arc} \\tan(- C / B).",
+    "book_page": 29,
+    "pdf_page": 44,
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
+  },
+  {
+    "tag": "A1.5",
+    "latex": "x = \\tilde{D} e^{j \\omega_0 t} + \\tilde{D}^{*} e^{- j \\omega_0 t}.",
+    "book_page": 29,
+    "pdf_page": 44,
+    "section": "Appendix A.1. Alternative Ways of Expressing Harmonic Motion"
+  },
+  {
+    "tag": "A1.6",
+    "latex": "j (\\tilde{D} - \\tilde{D}^{*}) = - 2 \\operatorname{Im} (\\tilde{D}) = - A \\sin \\phi .",
+    "book_page": 30,
+    "pdf_page": 45,
+    "section": "Appendix A.2. Equivalent Electrical Circuit for a Simple Oscillator"
+  },
+  {
+    "tag": "A1.7a",
+    "latex": "Z_{\\mathrm{m}} = R + j X_{\\mathrm{m}} = R + j (\\omega m - K / \\omega),",
+    "book_page": 30,
+    "pdf_page": 45,
+    "section": "Appendix A.2. Equivalent Electrical Circuit for a Simple Oscillator"
+  },
+  {
+    "tag": "A1.7b",
+    "latex": "Z_{\\mathrm{e}} = R + j X_{\\mathrm{e}} = R + j (\\omega L - 1 / \\omega C).",
+    "book_page": 30,
+    "pdf_page": 45,
+    "section": "Appendix A.2. Equivalent Electrical Circuit for a Simple Oscillator"
+  },
+  {
+    "tag": "A1.8",
+    "latex": "f_0 = \\frac{1}{2 \\pi \\sqrt{L C}}.",
+    "book_page": 31,
+    "pdf_page": 46,
+    "section": "Appendix A.2. Equivalent Electrical Circuit for a Simple Oscillator"
+  }
+]

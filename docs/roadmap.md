@@ -7,7 +7,7 @@ each session.
 
 | Phase | Scope | Main output | Status |
 |---|---|---|---|
-| 0. Foundation | Repo, book ingestion, research, plan | Stage 1 for all chapters, stage-2 pilot (ch. 1), research report, this plan | In progress |
+| 0. Foundation | Repo, book ingestion, research, plan | Stage 1 for all chapters; stage 2 with MinerU (ch. 1 checked); research; tool evaluation; this plan | Nearly done |
 | 1. Platform slice | Stack decision; one model end to end | Damped oscillator (ch. 1): numpy reference -> Rust core -> WASM worklet -> web page with sliders, scope and sound; tests | Next |
 | 2. Part I: vibrating systems | Chapters 1-5 | Oscillators, strings, bars, membranes, plates, coupled and nonlinear systems | |
 | 3. Part II: sound waves | Chapters 6-8 | Acoustic components, radiation, pipe and horn impedance, bores | |
@@ -81,8 +81,8 @@ Each chapter is done when all five steps are done (see `AGENTS.md`):
 
 ## Next session (phase 1)
 
-1. Review the chapter 1 pilot: `book/chapters/01-*/chapter.md` and `summary.md`.
-2. Confirm or change the stack in `docs/decisions/0002-technology-stack.md`.
-3. Scaffold the monorepo for the confirmed stack.
-4. Build the damped oscillator end to end, with tests, as the template for all later models.
-5. Transcribe chapter 2 (stage 2).
+1. Import and assemble the MinerU output for chapters 2-21 (`import-mineru`, `assemble`).
+2. Run the stage-2 checks and summaries for chapters 2-7 (`book/STAGE2.md`).
+3. Scaffold the monorepo for the accepted stack (ADR 0002: Rust core).
+4. Build `osc::Sdof` (damped oscillator) end to end with tests, as the template for all later
+   models. The chapter 1 summary lists the engine parts and validation targets.

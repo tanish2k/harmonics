@@ -37,5 +37,5 @@ the stage-2 figure check):
 
 | Ch | Title | Stage 1 | Stage 2 |
 |---|---|---|---|
-| 1 | Free and Forced Vibrations of Simple Systems | done | pilot |
-| 2-21 | | done | not started |
+| 1 | Free and Forced Vibrations of Simple Systems | done | done: MinerU, 118 equations checked (5 fixed), 1 figure override, summary |
+| 2-21 | | done | MinerU conversion running; checks and summaries not started |

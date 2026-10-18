@@ -235,9 +235,7 @@ def crop_figure(page: Page, fig: Figure) -> Image.Image | None:
     if y1 - y0 < 10 or x1 - x0 < 10:
         return None
     img = page.render_crop(fig.box, CROP_DPI)
-    if fig.method == "override":
-        return img
-    ink = _ink_box(img)
+    ink = _ink_box(img)  # trim white space, also inside hand-set override boxes
     if ink is None:
         return None
     pad = int(CROP_DPI * 0.04)  # ~3 pt of white margin
