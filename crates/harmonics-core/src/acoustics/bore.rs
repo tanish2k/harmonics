@@ -247,6 +247,46 @@ impl Bore {
         out.into_iter().map(|(x, p, u)| (x, p * scale, u * scale)).collect()
     }
 
+    /// Pressure and flow at the positions `xs` (m from the input, any order) for a unit input
+    /// flow at angular frequency omega. Exact: a position inside a segment splits it into two
+    /// shorter cones. Used to rebuild the sound field inside the bore, harmonic by harmonic.
+    pub fn field_at(&self, air: &Air, losses: Losses, radiation: Radiation, omega: f64, xs: &[f64]) -> Vec<(C64, C64)> {
+        // State at the open end, then the state at the input of each segment, going back.
+        let (mut p, mut u) = match radiation.load(air, omega, self.output_radius()) {
+            Load::Infinite => (C64::new(1.0, 0.0), C64::default()),
+            Load::Impedance(zl) => (zl, C64::new(1.0, 0.0)),
+        };
+        let mut ends = vec![(p, u); self.segments.len() + 1]; // state at the output of segment i is ends[i + 1]
+        for (i, s) in self.segments.iter().enumerate().rev() {
+            (p, u) = s.matrix(air, losses, omega).apply(p, u);
+            ends[i] = (p, u);
+        }
+        let scale = ends[0].1.recip(); // unit input flow
+        let mut starts = Vec::with_capacity(self.segments.len());
+        let mut x = 0.0;
+        for s in &self.segments {
+            starts.push(x);
+            x += s.length;
+        }
+        xs.iter()
+            .map(|&xq| {
+                let xq = xq.clamp(0.0, x);
+                let i = starts.partition_point(|&a| a <= xq).saturating_sub(1).min(self.segments.len().saturating_sub(1));
+                let Some(s) = self.segments.get(i) else { return (ends[0].0 * scale, ends[0].1 * scale) };
+                let rest = starts[i] + s.length - xq;
+                let (pq, uq) = if rest <= 0.0 {
+                    ends[i + 1]
+                } else {
+                    let t = (xq - starts[i]) / s.length;
+                    let piece = Segment { length: rest, r_in: s.r_in + (s.r_out - s.r_in) * t, r_out: s.r_out };
+                    let (pe, ue) = ends[i + 1];
+                    piece.matrix(air, losses, omega).apply(pe, ue)
+                };
+                (pq * scale, uq * scale)
+            })
+            .collect()
+    }
+
     /// Impulse response from input flow to radiated far-field pressure at 1 m on the axis
     /// (monopole for a small open end; twice that with a flange), sampled at `fs` with `n`
     /// samples (n a power of two). The "tap" sound of the bore.

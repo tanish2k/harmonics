@@ -230,7 +230,8 @@ pub unsafe extern "C" fn sdof_impedance(
 // ---- bores: pipes and horns (F&R ch. 8) ---------------------------------------------------
 //
 // A bore is passed as `n_points` (x, r) pairs (f64, metres), x increasing: a piecewise-linear
-// profile. `radiation`: 0 closed, 1 ideal open, 2 unflanged, 3 flanged. `losses`: 0 none,
+// profile. `radiation`: 0 closed, 1 ideal open, 2 unflanged, 3 flanged, 4 matched (no echo).
+// `losses`: 0 none,
 // 1 Keefe wall losses. Cones longer than 5 mm are split so the losses follow the radius.
 
 use harmonics_core::acoustics::{Air, Bore, Losses, Radiation};
@@ -248,11 +249,15 @@ fn rad(code: u32) -> Radiation {
         0 => Radiation::Closed,
         1 => Radiation::Open,
         3 => Radiation::Flanged,
+        4 => Radiation::Matched,
         _ => Radiation::Unflanged,
     }
 }
 
 fn los(code: u32) -> Losses {
+    if code == 2 {
+        return Losses::Tissue;
+    }
     if code == 0 { Losses::None } else { Losses::Keefe }
 }
 
@@ -350,6 +355,29 @@ pub unsafe extern "C" fn bore_field(
     n
 }
 
+/// Pressure and flow at `n_x` positions `xs` (m from the input) for a unit input flow, at each
+/// of `n_freqs` frequencies (Hz): out[(f * n_x + i) * 4 ..] = p.re, p.im, U.re, U.im. The bore
+/// is refined like `bore_modal` (cones cut at 5 % radius change), so it matches the fitted model.
+/// # Safety
+/// `points` 2 n_points f64, `freqs` n_freqs f64, `xs` n_x f64, `out` 4 n_freqs n_x writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn bore_field_at(
+    points: *const f64, n_points: usize, temperature: f64, radiation: u32, losses: u32,
+    freqs: *const f64, n_freqs: usize, xs: *const f64, n_x: usize, out: *mut f64,
+) {
+    let p = std::slice::from_raw_parts(points, 2 * n_points);
+    let pts: Vec<(f64, f64)> = p.chunks(2).map(|c| (c[0], c[1].max(1e-5))).collect();
+    let bore = Bore::from_points(&pts).refined(1.05);
+    let air = Air::at(temperature);
+    let (fr, xs) = (std::slice::from_raw_parts(freqs, n_freqs), std::slice::from_raw_parts(xs, n_x));
+    let out = std::slice::from_raw_parts_mut(out, 4 * n_freqs * n_x);
+    for (k, &f) in fr.iter().enumerate() {
+        for (i, (pp, uu)) in bore.field_at(&air, los(losses), rad(radiation), 2.0 * PI * f, xs).into_iter().enumerate() {
+            out[(k * n_x + i) * 4..(k * n_x + i) * 4 + 4].copy_from_slice(&[pp.re, pp.im, uu.re, uu.im]);
+        }
+    }
+}
+
 /// Radiated far-field pressure for a unit flow impulse at the input: `n` samples at `fs`.
 /// # Safety
 /// `out` points to n writable f64; n must be a power of two.
@@ -413,8 +441,9 @@ unsafe fn write_modal(m: &ModalBore, max_modes: usize, out: *mut f64) -> usize {
     n
 }
 
-fn valve(kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64) -> Valve {
+fn valve(kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64, swept_area: f64) -> Valve {
     Valve {
+        swept_area: swept_area.max(0.0),
         kind: if kind == 1 { ValveKind::Reed } else { ValveKind::Lips },
         frequency: frequency.max(1.0),
         q: q.max(0.1),
@@ -468,19 +497,21 @@ pub unsafe extern "C" fn tunable_fit(tb: *const TunableBore, length: f64, f_lo: 
     write_modal(&m, max_modes, out)
 }
 
-/// Lowest mouth pressure (Pa) that starts the valve on the modal bore, and the frequency (Hz)
-/// it starts at, into `out` (2 f64). Returns 1, or 0 if it does not start below p_max.
+/// Lowest breath pressure (Pa) that starts the valve on the modal bore, and the frequency (Hz)
+/// it starts at, into `out` (2 f64). The vocal tract (`tract`, n_tract modes; 0 for none) adds
+/// in series. Returns 1, or 0 if it does not start below p_max.
 /// # Safety
-/// `modes` holds 1 + 6 n_modes f64; `out` 2 writable f64.
+/// `modes` holds 1 + 6 n_modes f64, `tract` 1 + 6 n_tract f64; `out` 2 writable f64.
 #[no_mangle]
 pub unsafe extern "C" fn wind_threshold(
-    modes: *const f64, n_modes: usize, temperature: f64,
-    kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64,
+    modes: *const f64, n_modes: usize, tract: *const f64, n_tract: usize, temperature: f64,
+    kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64, swept_area: f64,
     f_lo: f64, f_hi: f64, p_max: f64, out: *mut f64,
 ) -> u32 {
     let m = ModalBore::from_flat(std::slice::from_raw_parts(modes, 1 + 6 * n_modes));
-    let v = valve(kind, frequency, q, mu, width, rest_opening);
-    match modal_threshold(&m, &v, Air::at(temperature).rho, f_lo, f_hi.max(f_lo + 1.0), p_max) {
+    let t = if n_tract == 0 { ModalBore::default() } else { ModalBore::from_flat(std::slice::from_raw_parts(tract, 1 + 6 * n_tract)) };
+    let v = valve(kind, frequency, q, mu, width, rest_opening, swept_area);
+    match modal_threshold(&m, &t, &v, Air::at(temperature).rho, f_lo, f_hi.max(f_lo + 1.0), p_max) {
         Some((p, f)) => {
             std::slice::from_raw_parts_mut(out, 2).copy_from_slice(&[p, f]);
             1
@@ -531,11 +562,21 @@ pub unsafe extern "C" fn wind_set_modes(w: *mut WindVoice, modes: *const f64, n_
     (*w).inst.set_bore(ModalBore::from_flat(std::slice::from_raw_parts(modes, 1 + 6 * n_modes)));
 }
 
+/// Set the player's vocal tract, as modes of its impedance seen from the lips (n_modes = 0:
+/// an ideal reservoir, mouth pressure = breath pressure).
+/// # Safety
+/// `w` from `wind_new`; `modes` holds 1 + 6 n_modes f64 (may be dangling when n_modes = 0).
+#[no_mangle]
+pub unsafe extern "C" fn wind_set_tract(w: *mut WindVoice, modes: *const f64, n_modes: usize) {
+    let t = if n_modes == 0 { ModalBore::default() } else { ModalBore::from_flat(std::slice::from_raw_parts(modes, 1 + 6 * n_modes)) };
+    (*w).inst.set_tract(t);
+}
+
 /// # Safety
 /// `w` from `wind_new`.
 #[no_mangle]
-pub unsafe extern "C" fn wind_set_valve(w: *mut WindVoice, kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64) {
-    (*w).inst.set_valve(valve(kind, frequency, q, mu, width, rest_opening));
+pub unsafe extern "C" fn wind_set_valve(w: *mut WindVoice, kind: u32, frequency: f64, q: f64, mu: f64, width: f64, rest_opening: f64, swept_area: f64) {
+    (*w).inst.set_valve(valve(kind, frequency, q, mu, width, rest_opening, swept_area));
 }
 
 /// Mouth pressure target (Pa) with rise and fall times (s).
@@ -554,14 +595,17 @@ pub unsafe extern "C" fn wind_set_noise(w: *mut WindVoice, level: f64) {
 }
 
 /// Run n samples. Writes gain x radiated pressure (Pa at 1 m) to `radiated`, and, when the
-/// pointers are not null, the valve opening (m), mouthpiece pressure (Pa) and flow (m^3/s).
+/// pointers are not null, the valve opening (m), mouthpiece pressure (Pa), flow (m^3/s) and
+/// mouth pressure behind the valve (Pa).
 /// # Safety
 /// `w` from `wind_new`; each non-null pointer holds n writable f32.
 #[no_mangle]
-pub unsafe extern "C" fn wind_process(w: *mut WindVoice, n: usize, gain: f64, radiated: *mut f32, opening: *mut f32, p: *mut f32, u: *mut f32) {
+pub unsafe extern "C" fn wind_process(
+    w: *mut WindVoice, n: usize, gain: f64, radiated: *mut f32, opening: *mut f32, p: *mut f32, u: *mut f32, mouth: *mut f32,
+) {
     let inst = &mut (*w).inst;
     let slice = |ptr: *mut f32| if ptr.is_null() { None } else { Some(std::slice::from_raw_parts_mut(ptr, n)) };
-    let (mut r, mut o, mut pp, mut uu) = (slice(radiated), slice(opening), slice(p), slice(u));
+    let (mut r, mut o, mut pp, mut uu, mut mm) = (slice(radiated), slice(opening), slice(p), slice(u), slice(mouth));
     for i in 0..n {
         let out = inst.step();
         let s = inst.last;
@@ -577,6 +621,9 @@ pub unsafe extern "C" fn wind_process(w: *mut WindVoice, n: usize, gain: f64, ra
         if let Some(uu) = uu.as_deref_mut() {
             uu[i] = s.u as f32;
         }
+        if let Some(mm) = mm.as_deref_mut() {
+            mm[i] = s.p_mouth as f32;
+        }
     }
 }
 
@@ -586,4 +633,74 @@ pub unsafe extern "C" fn wind_process(w: *mut WindVoice, n: usize, gain: f64, ra
 #[no_mangle]
 pub unsafe extern "C" fn wind_mouth_pressure(w: *const WindVoice) -> f64 {
     (*w).inst.last.p_mouth
+}
+
+// ---- the player's airway (F&R section 13.3) ------------------------------------------------
+//
+// Tongue position (x, y) in the plane of Story's (2005) mode coefficients, blending the measured
+// vowels with the neutral tract (airway::blend); `glottis` is the glottal area in cm^2 (0:
+// closed). See harmonics_core::acoustics::airway.
+
+use harmonics_core::acoustics::airway::{self as aw, Glottis};
+use harmonics_core::acoustics::BoreResponse;
+
+fn glottis(area: f64) -> Glottis {
+    if area > 0.0 { Glottis::Open(area) } else { Glottis::Closed }
+}
+
+/// Modal model of the airway impedance seen from the lips, up to f_max (Hz): the flat form into
+/// `out` (1 + 6 max_modes f64). Returns the number of modes.
+/// # Safety
+/// `out` holds 1 + 6 max_modes writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn airway_modal(q1: f64, q2: f64, glottis_area: f64, f_max: f64, max_modes: usize, out: *mut f64) -> usize {
+    let (areas, dx) = aw::blend(q1, q2);
+    let (b, rad) = aw::airway(&areas, dx, glottis(glottis_area));
+    let resp = BoreResponse::of(&b, &aw::body_air(), aw::AIRWAY_LOSSES, rad, 1.4 * f_max);
+    let m = ModalBore::fit_broad(&resp, 60.0, f_max, 6.0, 1e-3);
+    write_modal(&m, max_modes, out)
+}
+
+/// The airway's profile from the lips inward: up to `max_points` (x, r) pairs in m (a step is two
+/// points at one x). Returns the number of points; the end condition is open (glottis open) or
+/// closed.
+/// # Safety
+/// `out` holds 2 max_points writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn airway_profile(q1: f64, q2: f64, glottis_area: f64, max_points: usize, out: *mut f64) -> usize {
+    let (areas, dx) = aw::blend(q1, q2);
+    let (b, _) = aw::airway(&areas, dx, glottis(glottis_area));
+    let out = std::slice::from_raw_parts_mut(out, 2 * max_points);
+    let mut n = 0;
+    let mut x = 0.0;
+    for s in &b.segments {
+        for (xx, r) in [(x, s.r_in), (x + s.length, s.r_out)] {
+            if n < max_points {
+                out[2 * n] = xx;
+                out[2 * n + 1] = r;
+                n += 1;
+            }
+        }
+        x += s.length;
+    }
+    n
+}
+
+/// The 44 tract areas (cm^2), glottis to lips, and the section length (cm) as the return value.
+/// # Safety
+/// `out` holds 44 writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn airway_areas(q1: f64, q2: f64, out: *mut f64) -> f64 {
+    let (areas, dx) = aw::blend(q1, q2);
+    std::slice::from_raw_parts_mut(out, 44).copy_from_slice(&areas);
+    dx
+}
+
+/// Articulation (q1, q2) closest to measured vowel i (0 /i/, 1 /ɑ/, 2 /u/) into `out`.
+/// # Safety
+/// `out` holds 2 writable f64.
+#[no_mangle]
+pub unsafe extern "C" fn airway_vowel(i: usize, out: *mut f64) {
+    let (q1, q2) = aw::coefficients(&aw::VOWELS[i.min(2)]);
+    std::slice::from_raw_parts_mut(out, 2).copy_from_slice(&[q1, q2]);
 }

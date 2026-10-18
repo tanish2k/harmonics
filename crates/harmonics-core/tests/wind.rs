@@ -1,5 +1,6 @@
 //! The modal bore and the blown instrument (F&R chapters 8, 13, 14).
 
+use harmonics_core::acoustics::airway::{self, Glottis};
 use harmonics_core::acoustics::{Air, Bore, BoreResponse, Losses, ModalBore, Radiation, TunableBore};
 use harmonics_core::analysis::resonance::{peaks, peaks_on_grid};
 use harmonics_core::instrument::{modal_threshold, threshold, Valve, WindInstrument};
@@ -279,7 +280,7 @@ fn modal_threshold_predicts_the_simulation() {
         ("trumpet mode 4", trumpet(), Valve::lips(0.9 * 472.7)),
     ] {
         let m = ModalBore::fit(&bore, &a, Losses::Keefe, Radiation::Unflanged, 30.0, 3000.0, 20);
-        let (p_m, f_m) = modal_threshold(&m, &valve, a.rho, 40.0, 1240.0, 15_000.0).expect("no modal threshold");
+        let (p_m, f_m) = modal_threshold(&m, &ModalBore::default(), &valve, a.rho, 40.0, 1240.0, 15_000.0).expect("no modal threshold");
         let (p_e, f_e) = linear_threshold(&bore, &valve);
         let (below, _) = analyse(&play(&bore, valve, 0.92 * p_m, 1.5));
         let above = play(&bore, valve, 1.15 * p_m, 2.5);
@@ -299,4 +300,144 @@ fn modal_bore_survives_the_flat_form() {
     let m = ModalBore::fit(&clarinet(), &air(), Losses::Keefe, Radiation::Unflanged, 30.0, 2000.0, 8);
     assert_eq!(ModalBore::from_flat(&m.to_flat()), m);
     assert_eq!(ModalBore::from_flat(&[]), ModalBore::default());
+}
+
+// ---- the player's airway in series (F&R section 13.3) -----------------------------------------
+
+/// The trumpet of the web instrument (bell and leadpipe tuned with this engine).
+fn tuned_trumpet() -> Bore {
+    Bore::cylinder(0.0035, 0.008)
+        .then(Bore::cylinder(0.007, 0.0018))
+        .then(Bore::cone(0.06, 0.0018, 0.0042))
+        .then(Bore::cone(0.25, 0.0042, 0.0056))
+        .then(Bore::cylinder(0.5606, 0.0058))
+        .then(Bore::cone(0.2, 0.0058, 0.0075))
+        .then(Bore::bessel(0.35, 0.0075, 0.061, 0.85, 60))
+        .refined(1.05)
+}
+
+/// The airway's modal model for a tongue position, glottis open (1 cm^2).
+fn tract(x: f64, y: f64) -> ModalBore {
+    let (areas, dx) = airway::blend(x, y);
+    let (b, rad) = airway::airway(&areas, dx, Glottis::Open(1.0));
+    let resp = BoreResponse::of(&b, &airway::body_air(), airway::AIRWAY_LOSSES, rad, 5600.0);
+    ModalBore::fit_broad(&resp, 60.0, 4000.0, 6.0, 1e-3)
+}
+
+fn sd(x: &[f64]) -> f64 {
+    let m = x.iter().sum::<f64>() / x.len() as f64;
+    (x.iter().map(|v| (v - m).powi(2)).sum::<f64>() / x.len() as f64).sqrt()
+}
+
+#[test]
+fn trumpet_with_the_airway_plays_like_players() {
+    // Players sound about +15 cents above the bore's resonance on regimes 3-6 (Eveno et al.
+    // 2014, 2160 notes; all players 8-20 cents) and start a note at 4-8 Pa per Hz (Fletcher and
+    // Tarnopolsky 1999). The model, lips at 0.8 x the resonance, with the airway: modes 2-4.
+    let a = air();
+    let m = ModalBore::fit(&tuned_trumpet(), &a, Losses::Keefe, Radiation::Unflanged, 20.0, 3000.0, 30);
+    let t = tract(0.0, 0.0);
+    for n in 2..=4 {
+        let peak = m.modes[n - 1].omega / (2.0 * PI);
+        let valve = Valve::lips(0.8 * peak);
+        let (p_th, _) = modal_threshold(&m, &t, &valve, a.rho, 40.0, 1500.0, 15_000.0).expect("no threshold");
+        let mut inst = WindInstrument::new(m.clone(), valve, a.rho, FS);
+        inst.set_tract(t.clone());
+        inst.set_noise(0.005);
+        inst.set_breath(2.0 * p_th, 0.03, 0.07);
+        let (mut p, mut mouth) = (Vec::new(), Vec::new());
+        for i in 0..(FS as usize + 8192) {
+            inst.step();
+            if i >= FS as usize {
+                p.push(inst.last.p);
+                mouth.push(inst.last.p_mouth);
+            }
+        }
+        let f = autocorr_f(&p);
+        let cents = 1200.0 * (f / peak).log2();
+        let k = p_th / peak;
+        let ratio = sd(&mouth) / sd(&p);
+        eprintln!("mode {n}: {f:.1} Hz on a {peak:.1} Hz resonance ({cents:+.0} cents), start {p_th:.0} Pa = {k:.1} Pa/Hz, mouth/mouthpiece {ratio:.3}");
+        assert!((0.0..35.0).contains(&cents), "mode {n}: {cents:+.0} cents");
+        // Measured: 6.0, 8.3 and 11.7 Pa/Hz; mode 4 is above the players' range.
+        assert!((4.0..14.0).contains(&k), "mode {n}: {k:.1} Pa/Hz");
+        // F&R ch. 14 (Elliott and Bowsher 1982): the mouth oscillates up to about a quarter as much.
+        assert!((0.02..0.3).contains(&ratio), "mode {n}: mouth/mouthpiece {ratio}");
+    }
+}
+
+#[test]
+fn the_airway_does_not_oscillate_by_itself() {
+    let a = air();
+    let m = ModalBore::fit(&tuned_trumpet(), &a, Losses::Keefe, Radiation::Unflanged, 20.0, 3000.0, 30);
+    for breath in [0.0, 1e-3, 1.0, 50.0] {
+        let mut inst = WindInstrument::new(m.clone(), Valve::lips(300.0), a.rho, FS);
+        inst.set_tract(tract(0.0, 0.0));
+        inst.set_breath(breath, 0.02, 0.05);
+        let mut p = Vec::new();
+        for _ in 0..(FS as usize) {
+            inst.step();
+            p.push(inst.last.p);
+        }
+        assert!(sd(&p[24_000..]) < 1e-6, "oscillates at {breath} Pa of breath");
+    }
+}
+
+#[test]
+fn swept_flow_is_in_the_threshold_too() {
+    // The lips' swept flow (Adachi and Sato 1996) enters the linear analysis and the simulation
+    // the same way: the threshold still predicts where the simulation starts.
+    let a = air();
+    let m = ModalBore::fit(&tuned_trumpet(), &a, Losses::Keefe, Radiation::Unflanged, 20.0, 3000.0, 30);
+    let peak = m.modes[2].omega / (2.0 * PI);
+    let valve = Valve { swept_area: 4e-5, ..Valve::lips(0.8 * peak) };
+    let plain = modal_threshold(&m, &ModalBore::default(), &Valve::lips(0.8 * peak), a.rho, 40.0, 1500.0, 15_000.0).unwrap();
+    let (p_th, f_th) = modal_threshold(&m, &ModalBore::default(), &valve, a.rho, 40.0, 1500.0, 15_000.0).unwrap();
+    assert!(p_th != plain.0, "the swept flow changes the threshold");
+    let run = |p: f64| {
+        let mut inst = WindInstrument::new(m.clone(), valve, a.rho, FS);
+        inst.set_breath(p, 0.03, 0.07);
+        let mut v = Vec::new();
+        for i in 0..(2 * FS as usize) {
+            inst.step();
+            if i >= FS as usize {
+                v.push(inst.last.p);
+            }
+        }
+        v
+    };
+    assert!(sd(&run(0.9 * p_th)) < 1.0, "sounds below the threshold");
+    let above = run(1.2 * p_th);
+    assert!(sd(&above) > 20.0, "silent above the threshold");
+    assert!((autocorr_f(&above) / f_th - 1.0).abs() < 0.04);
+}
+
+#[test]
+fn didgeridoo_drones_with_a_neutral_or_high_tongue() {
+    // Players drone at 0.8-2 kPa with a neutral or a high tongue (Tarnopolsky et al. 2006). The
+    // model's didgeridoo lips (heavier, more damped, wider) drone at 1.2 kPa for the neutral
+    // tract and the measured /i/ and /u/ shapes (Story 2008), on the bore's first resonance.
+    // (With the measured /ɑ/, whose pharynx narrows to 0.15 cm^2, the drone stays weak.)
+    let a = air();
+    let m = ModalBore::fit(&Bore::cone(1.45, 0.015, 0.042).refined(1.05), &a, Losses::Keefe, Radiation::Unflanged, 20.0, 3500.0, 48);
+    let first = m.modes[0].omega / (2.0 * PI);
+    let valve = Valve { mu: 12.0, q: 5.0, width: 0.025, ..Valve::lips(0.8 * first) };
+    let points = [(0.0, 0.0), airway::coefficients(&airway::VOWELS[0]), airway::coefficients(&airway::VOWELS[2])];
+    for (x, y) in points {
+        let mut inst = WindInstrument::new(m.clone(), valve, a.rho, FS);
+        inst.set_tract(tract(x, y));
+        inst.set_noise(0.005);
+        inst.set_breath(1200.0, 0.03, 0.07);
+        // The drone builds up slowly with an open (low) back tongue: measure 2.5-3 s.
+        let mut p = Vec::new();
+        for i in 0..(3 * FS as usize) {
+            inst.step();
+            if i >= 5 * FS as usize / 2 {
+                p.push(inst.last.p);
+            }
+        }
+        let f = autocorr_f(&p);
+        eprintln!("tongue ({x:.1}, {y:.1}): drone {f:.1} Hz on a {first:.1} Hz resonance, sd {:.0} Pa", sd(&p));
+        assert!(sd(&p) > 100.0 && (f / first - 1.0).abs() < 0.06, "no drone at tongue ({x}, {y})");
+    }
 }

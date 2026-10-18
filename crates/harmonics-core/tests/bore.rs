@@ -312,3 +312,33 @@ fn fig_8_11_two_centimetre_pipe_first_peak() {
     assert!((p.frequency / 84.8 - 1.0).abs() < 0.003, "f1 = {}", p.frequency);
     assert!((p.magnitude / z0 / 36.1 - 1.0).abs() < 0.03, "|Z/Z0| = {}", p.magnitude / z0);
 }
+
+#[test]
+fn field_at_any_position_matches_the_segment_field_and_the_end_conditions() {
+    let a = air();
+    // 5 mm pieces: losses follow the radius, so a further split changes the result only to
+    // second order and the comparisons below test the positions, not the bore description.
+    let bore = Bore::cylinder(0.3, 0.006).then(Bore::cone(0.4, 0.006, 0.02)).then(Bore::bessel(0.3, 0.02, 0.06, 0.7, 40)).subdivided(0.005);
+    for f in [120.0, 455.0, 1730.0] {
+        let w = 2.0 * std::f64::consts::PI * f;
+        let rows = bore.field(&a, Losses::Keefe, Radiation::Unflanged, w, 2);
+        let xs: Vec<f64> = rows.iter().map(|r| r.0).collect();
+        let at = bore.field_at(&a, Losses::Keefe, Radiation::Unflanged, w, &xs);
+        for ((x, p, u), (pa, ua)) in rows.iter().zip(&at) {
+            assert!(rel(*pa, *p) < 1e-5 && rel(*ua, *u) < 1e-5, "{f} Hz, x = {x}: field_at {pa:?} {ua:?}, field {p:?} {u:?}");
+        }
+        // Points inside segments (split there) against a ten times finer bore.
+        let mid: Vec<f64> = (0..37).map(|i| 0.013 + i as f64 * 0.0271).collect();
+        let fine = bore.subdivided(0.0005);
+        let coarse_f = bore.field_at(&a, Losses::Keefe, Radiation::Unflanged, w, &mid);
+        let fine_f = fine.field_at(&a, Losses::Keefe, Radiation::Unflanged, w, &mid);
+        for ((pc, uc), (pf, uf)) in coarse_f.iter().zip(&fine_f) {
+            assert!(rel(*pc, *pf) < 1e-5 && rel(*uc, *uf) < 1e-5, "{f} Hz: split segment differs");
+        }
+        // Ends: unit flow and Z_in at the input; the flow transfer at the output.
+        let ends = bore.field_at(&a, Losses::Keefe, Radiation::Unflanged, w, &[0.0, bore.length()]);
+        assert!(rel(ends[0].1, C64::new(1.0, 0.0)) < 1e-12);
+        assert!(rel(ends[0].0, bore.input_impedance(&a, Losses::Keefe, Radiation::Unflanged, w)) < 1e-9);
+        assert!(rel(ends[1].1, bore.flow_transfer(&a, Losses::Keefe, Radiation::Unflanged, w)) < 1e-9);
+    }
+}

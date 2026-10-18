@@ -151,6 +151,12 @@ impl ModalBore {
     /// Fit a response computed on the grid (`BoreResponse::of` or `TunableBore::response`).
     /// The grid should reach 1.4 f_max, so we know where the next (unused) peak is.
     pub fn fit_response(resp: &BoreResponse, f_lo: f64, f_max: f64, max_modes: usize) -> Self {
+        Self::fit_response_q(resp, f_lo, f_max, max_modes, Q_MIN)
+    }
+
+    /// `fit_response` taking peaks down to quality factor `q_min`. The player's airway has broad,
+    /// genuine resonances (Q of 1-5), unlike the ripples above a bell's cutoff.
+    pub fn fit_response_q(resp: &BoreResponse, f_lo: f64, f_max: f64, max_modes: usize, q_min: f64) -> Self {
         let w = 2.0 * PI;
         let mag: Vec<f64> = resp.z.iter().map(|z| z.abs()).collect();
         let all: Vec<_> = resonance::peaks_on_grid(&resp.freqs, &mag).into_iter().filter(|p| p.frequency >= f_lo).collect();
@@ -158,7 +164,7 @@ impl ModalBore {
         // fitting them gives huge cancelling coefficients whose impedance has zeros in the right
         // half-plane: the model then oscillates by itself when the lips short-circuit the input
         // (breath stopped, valve open). So the modes end at the first peak below Q_MIN.
-        let usable = all.iter().take_while(|p| p.q.is_finite() && p.q >= Q_MIN && p.frequency <= f_max).count();
+        let usable = all.iter().take_while(|p| p.q.is_finite() && p.q >= q_min && p.frequency <= f_max).count();
         let peaks: Vec<_> = all[..usable.min(max_modes)].to_vec();
         if peaks.is_empty() {
             return Self::default();
@@ -167,21 +173,50 @@ impl ModalBore {
         // resonance is inside the band.
         let last = peaks.last().unwrap().frequency;
         let f_top = all.get(peaks.len()).map_or(last * 1.08, |next| 0.5 * (last + next.frequency));
+        let poles: Vec<(f64, f64)> = peaks.iter().map(|p| (w * p.frequency, p.q)).collect();
+        Self::fit_poles(resp, f_top, &poles, 0.0)
+    }
+
+    /// A model for broad, overlapping resonances (the player's airway, Q of 1-15): the poles are
+    /// the peaks found up to `f_max` plus a fixed set spaced `per_octave` per octave with Q 2.5,
+    /// which together can follow any smooth curve. A small ridge term keeps the coefficients
+    /// from cancelling each other (which would make the model non-passive).
+    pub fn fit_broad(resp: &BoreResponse, f_lo: f64, f_max: f64, per_octave: f64, ridge: f64) -> Self {
+        let w = 2.0 * PI;
+        let mag: Vec<f64> = resp.z.iter().map(|z| z.abs()).collect();
+        let found: Vec<_> = resonance::peaks_on_grid(&resp.freqs, &mag)
+            .into_iter()
+            .filter(|p| p.frequency >= f_lo && p.frequency <= f_max && p.q.is_finite() && p.q > 0.7)
+            .collect();
+        let mut poles: Vec<(f64, f64)> = found.iter().map(|p| (w * p.frequency, p.q)).collect();
+        let mut f = f_lo;
+        while f <= f_max * 1.1 {
+            if found.iter().all(|p| (p.frequency / f).ln().abs() > 0.12) {
+                poles.push((w * f, 2.5));
+            }
+            f *= 2f64.powf(1.0 / per_octave);
+        }
+        poles.sort_by(|a, b| a.0.total_cmp(&b.0));
+        Self::fit_poles(resp, f_max * 1.2, &poles, ridge)
+    }
+
+    /// Least-squares coefficients for given poles (rad/s, Q), over the grid up to `f_top`.
+    fn fit_poles(resp: &BoreResponse, f_top: f64, poles: &[(f64, f64)], ridge: f64) -> Self {
+        let w = 2.0 * PI;
         // From 1 Hz (the grid start), so the static (DC) flow resistance of the model stays
         // right: a wrong DC value shifts the player's operating point (the static mouthpiece
         // pressure).
         let in_band: Vec<usize> = (0..resp.freqs.len()).filter(|&k| resp.freqs[k] <= f_top).collect();
         let stride = in_band.len().div_ceil(FIT_ROWS).max(1);
         let rows: Vec<usize> = in_band.into_iter().step_by(stride).collect();
-        let poles: Vec<(f64, f64)> = peaks.iter().map(|p| (w * p.frequency, p.q)).collect();
 
         // Impedance: unknowns [z_inf, a_1, b_1, ...]; output flow: [a_1, b_1, ...] (no constant).
         // `weight_dc`: only for the impedance, whose static value sets the operating point. The
         // radiated sound comes from dU_out/dt, so the flow transfer at DC does not matter.
         let fit = |target: &[C64], with_constant: bool, weight_dc: bool| -> Vec<f64> {
             let n = 2 * poles.len() + usize::from(with_constant);
-            let mut a = Vec::with_capacity(2 * rows.len() * n);
-            let mut y = Vec::with_capacity(2 * rows.len());
+            let mut a = Vec::with_capacity((2 * rows.len() + n) * n);
+            let mut y = Vec::with_capacity(2 * rows.len() + n);
             for &k in &rows {
                 let f = resp.freqs[k];
                 let om = w * f;
@@ -195,7 +230,7 @@ impl ModalBore {
                     re_row.push(wt);
                     im_row.push(0.0);
                 }
-                for &(wn, q) in &poles {
+                for &(wn, q) in poles {
                     let h = resonance(wn, q, om) * wt;
                     let jwh = C64::new(0.0, om) * h;
                     re_row.extend([jwh.re, h.re]);
@@ -205,7 +240,20 @@ impl ModalBore {
                 a.extend(im_row);
                 y.extend([target[k].re * wt, target[k].im * wt]);
             }
-            least_squares(&a, 2 * rows.len(), n, &y)
+            let mut m = 2 * rows.len();
+            if ridge > 0.0 {
+                // Ridge rows sqrt(ridge) |column| e_j: a penalty on each coefficient in the
+                // solver's unit-norm column scale (the constant term is not penalised).
+                for j in usize::from(with_constant)..n {
+                    let norm = (0..m).map(|i| a[i * n + j] * a[i * n + j]).sum::<f64>().sqrt();
+                    let mut row = vec![0.0; n];
+                    row[j] = ridge.sqrt() * norm;
+                    a.extend(row);
+                    y.push(0.0);
+                }
+                m += n - usize::from(with_constant);
+            }
+            least_squares(&a, m, n, &y)
         };
         let mut zc = fit(&resp.z, true, true);
         if zc[0] < 0.0 {

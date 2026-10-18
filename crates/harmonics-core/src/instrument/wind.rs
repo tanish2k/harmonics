@@ -26,7 +26,13 @@
 //! |U| = 2 |dp0| / (z + sqrt(z^2 + 4 |dp0| / K^2)), dp0 = p_mouth - p_free.
 //! (Reading the modes only before the step puts a one-sample delay in the loop. With the lips
 //! wide open and no breath, the flow conductance is unbounded and that delayed loop has a gain
-//! above one: the model then oscillates by itself. The implicit form is stable there.) The radiated pressure at 1 m is the monopole
+//! above one: the model then oscillates by itself. The implicit form is stable there.)
+//!
+//! Player's airway (F&R section 13.3): the breath pressure p_b is set in the lungs, and the
+//! vocal tract between the lungs and the lips has an impedance Z_t (seen from the lips). The flow
+//! U leaves the tract, so the mouth pressure is p_mouth = p_b - Z_t U (F&R Eq. 13.9), and Z_t
+//! acts in series with the bore (Eq. 13.11). Z_t is a second `ModalBore`, solved in the same
+//! implicit step: z = z_bore + z_tract. The radiated pressure at 1 m is the monopole
 //! p_rad = rho / (4 pi) dU_out/dt (F&R ch. 7), with U_out from the same modes.
 
 use crate::acoustics::modal::ModalBore;
@@ -54,6 +60,11 @@ pub struct Valve {
     pub width: f64,
     /// Opening at rest (m).
     pub rest_opening: f64,
+    /// Area that the valve sweeps per metre of opening (m^2): moving lips push air ahead of them
+    /// (Adachi and Sato 1996, Eq. 6). The swept flow is this area times the opening speed and
+    /// leaves the mouth into the mouthpiece, like the flow through the slit. Boutin et al. (2015)
+    /// measured it as about 45 % of the total flow on a trombone's B-flat 2.
+    pub swept_area: f64,
 }
 
 impl Valve {
@@ -63,13 +74,13 @@ impl Valve {
     pub fn lips(frequency: f64) -> Self {
         // mu and Q chosen so a trumpet's threshold is ~0.7-1.3 kPa and normal playing (2-6 kPa)
         // stays within a few times the threshold (see tests/wind.rs).
-        Self { kind: ValveKind::Lips, frequency, q: 10.0, mu: 6.0, width: 0.010, rest_opening: 0.0002 }
+        Self { kind: ValveKind::Lips, frequency, q: 10.0, mu: 6.0, width: 0.010, rest_opening: 0.0002, swept_area: 0.0 }
     }
 
     /// A clarinet reed: stiffness per area mu w_r^2 ~ 8.6e6 Pa/m (Dalmont et al. 2003),
     /// rest opening 0.4 mm, so it closes at about 3.5 kPa.
     pub fn reed() -> Self {
-        Self { kind: ValveKind::Reed, frequency: 2500.0, q: 1.0, mu: 0.035, width: 0.012, rest_opening: 0.0004 }
+        Self { kind: ValveKind::Reed, frequency: 2500.0, q: 1.0, mu: 0.035, width: 0.012, rest_opening: 0.0004, swept_area: 0.0 }
     }
 
     fn sign(&self) -> f64 {
@@ -88,7 +99,10 @@ impl Valve {
 /// Everything about one sample, for displays and tests.
 #[derive(Clone, Copy, Debug, Default, PartialEq)]
 pub struct WindSample {
-    /// Pressure in the player's mouth (Pa).
+    /// Breath pressure set in the lungs (Pa).
+    pub p_breath: f64,
+    /// Pressure in the player's mouth, behind the lips (Pa): p_breath minus the vocal tract's
+    /// response to the flow.
     pub p_mouth: f64,
     /// Pressure in the mouthpiece (Pa).
     pub p: f64,
@@ -107,6 +121,12 @@ pub struct WindInstrument {
     modes: Vec<Sdof>,
     /// Instantaneous impedance seen by the flow within one step (see the module notes).
     z_step: f64,
+    /// The player's vocal tract seen from the lips (empty: an ideal reservoir).
+    tract: ModalBore,
+    tract_modes: Vec<Sdof>,
+    tract_z_step: f64,
+    /// Breath pressure now (Pa); it follows `target`.
+    breath: f64,
     valve: Valve,
     valve_osc: Sdof,
     target: f64,
@@ -126,6 +146,10 @@ impl WindInstrument {
             fs: sample_rate,
             rho,
             z_step: Self::step_impedance(&bore, &modes),
+            tract: ModalBore::default(),
+            tract_modes: Vec::new(),
+            tract_z_step: 0.0,
+            breath: 0.0,
             bore,
             modes,
             valve,
@@ -162,6 +186,18 @@ impl WindInstrument {
         self.bore = bore;
     }
 
+    /// Set the player's vocal tract (its impedance seen from the lips, as modes). The default,
+    /// an empty `ModalBore`, is an ideal reservoir: the mouth pressure is the breath pressure.
+    pub fn set_tract(&mut self, tract: ModalBore) {
+        let mut modes = Self::mode_oscillators(&tract, self.fs);
+        for (new, old) in modes.iter_mut().zip(&self.tract_modes) {
+            new.set_state(old.x(), old.v());
+        }
+        self.tract_z_step = Self::step_impedance(&tract, &modes);
+        self.tract_modes = modes;
+        self.tract = tract;
+    }
+
     /// Change the valve (lip tension, aperture, ...) without a jump in its motion.
     pub fn set_valve(&mut self, valve: Valve) {
         self.valve = valve;
@@ -193,34 +229,44 @@ impl WindInstrument {
         (r >> 11) as f64 / (1u64 << 52) as f64 - 1.0
     }
 
-    /// Advance one sample; returns the radiated pressure at 1 m (Pa).
-    pub fn step(&mut self) -> f64 {
-        let p_mouth = self.last.p_mouth;
-        // Mode pressure at the middle of the step if no flow entered (see the module notes).
-        let p_free: f64 = self
-            .bore
-            .modes
+    /// Pressure of the modes at the middle of the step if no flow entered (see the module notes).
+    fn free_pressure(bore: &ModalBore, modes: &[Sdof]) -> f64 {
+        bore.modes
             .iter()
-            .zip(&self.modes)
+            .zip(modes)
             .map(|(m, o)| {
                 let [[p00, p01], [p10, p11]] = o.transition().phi;
                 let (x, v) = (o.x(), o.v());
                 0.5 * (m.a * (v + p10 * x + p11 * v) + m.b * (x + p00 * x + p01 * v))
             })
-            .sum();
+            .sum()
+    }
 
-        // Flow through the valve, solved together with the bore's response within the step.
+    /// Advance one sample; returns the radiated pressure at 1 m (Pa).
+    pub fn step(&mut self) -> f64 {
+        let p_breath = self.breath;
+        let p_free = Self::free_pressure(&self.bore, &self.modes);
+        let tract_free = Self::free_pressure(&self.tract, &self.tract_modes);
+
+        // Flow through the valve, solved together with the bore's and the tract's responses
+        // within the step: p_breath - (tract_free + z_t U) - (p_free + z_b U) = valve drop.
         let opening = self.valve_osc.x().max(0.0);
         let k = self.valve.width * opening * (2.0 / self.rho).sqrt();
-        let dp0 = p_mouth - p_free;
-        let z = self.z_step.max(0.0);
+        let (z_b, z_t) = (self.z_step.max(0.0), self.tract_z_step.max(0.0));
+        let z = z_b + z_t;
+        // Swept flow from the valve's motion (known at the start of the step); both ducts see
+        // the total u = u_slit + u_swept.
+        let u_swept = self.valve.swept_area * self.valve_osc.v();
+        let dp0 = p_breath - tract_free - p_free - z * u_swept;
         // Written without cancellation, so no flow appears from rounding when dp0 = 0.
         let mag = if k == 0.0 { 0.0 } else { 2.0 * dp0.abs() / (z + (z * z + 4.0 * dp0.abs() / (k * k)).sqrt()) };
-        let mut u = mag * dp0.signum();
+        let mut u_slit = mag * dp0.signum();
         if self.noise > 0.0 {
-            u *= 1.0 + self.noise * self.white();
+            u_slit *= 1.0 + self.noise * self.white();
         }
-        let p = p_free + z * u;
+        let u = u_slit + u_swept;
+        let p = p_free + z_b * u;
+        let p_mouth = p_breath - (tract_free + z_t * u);
         let dp = p_mouth - p;
 
         // Radiated pressure from dU_out/dt, with each mode's acceleration under this flow.
@@ -236,8 +282,8 @@ impl WindInstrument {
             .sum();
         let radiated = self.rho / (4.0 * PI) * du_out;
 
-        // Advance the bore modes and the valve over the sample.
-        for o in &mut self.modes {
+        // Advance the bore and tract modes and the valve over the sample.
+        for o in self.modes.iter_mut().chain(self.tract_modes.iter_mut()) {
             o.step(u);
         }
         let w_r = 2.0 * PI * self.valve.frequency;
@@ -249,11 +295,11 @@ impl WindInstrument {
             self.valve_osc.set_state(0.0, self.valve_osc.v().max(0.0));
         }
 
-        // Breath: the mouth pressure follows its target.
-        let rate = if self.target > p_mouth { self.rise } else { self.fall };
-        let next_mouth = p_mouth + (self.target - p_mouth) * rate;
+        // Breath: the lung pressure follows its target.
+        let rate = if self.target > p_breath { self.rise } else { self.fall };
+        self.breath = p_breath + (self.target - p_breath) * rate;
 
-        self.last = WindSample { p_mouth: next_mouth, p, u, opening, radiated };
+        self.last = WindSample { p_breath, p_mouth, p, u, opening, radiated };
         radiated
     }
 }
@@ -279,8 +325,8 @@ pub fn operating_point(valve: &Valve, p_mouth: f64, z_dc: f64, rho: f64) -> (f64
 /// of the oscillation that starts there.
 ///
 /// Small changes about the operating point give the valve admittance
-/// Y_v(w) = s A H(w) + B, with A = w_s v / mu, B = w_s x / (rho v), v = sqrt(2 dp / rho) and
-/// H = 1 / (w_r^2 - w^2 + j w w_r / Q). With the bore impedance Z(w), oscillation needs
+/// Y_v(w) = s A H(w) + B, with A = (w_s v + j w A_s) / mu, B = w_s x / (rho v), v = sqrt(2 dp / rho),
+/// A_s the swept area and H = 1 / (w_r^2 - w^2 + j w w_r / Q). With the bore impedance Z(w), oscillation needs
 /// D(w) = 1 + Z(w) Y_v(w) = 0 for a real w: we take the first pressure at which
 /// Re D <= 0 where Im D changes sign (the harmonic-balance threshold).
 ///
@@ -301,9 +347,17 @@ pub fn threshold(valve: &Valve, freqs: &[f64], z: &[crate::complex::C64], z_dc: 
         let (dp, x) = operating_point(valve, p, z_dc, rho);
         if x > 0.0 && dp > 0.0 {
             let v = (2.0 * dp / rho).sqrt();
-            let a = valve.width * v / valve.mu * valve.sign();
             let b = valve.width * x / (rho * v);
-            let d: Vec<C64> = z.iter().zip(&h).map(|(zk, hk)| C64::new(1.0, 0.0) + *zk * (*hk * a + b)).collect();
+            let d: Vec<C64> = z
+                .iter()
+                .zip(&h)
+                .zip(freqs)
+                .map(|((zk, hk), &f)| {
+                    // Slit flow from the opening, plus the swept flow j w A_s x.
+                    let a = C64::new(valve.width * v, 2.0 * PI * f * valve.swept_area) * (valve.sign() / valve.mu);
+                    C64::new(1.0, 0.0) + *zk * (*hk * a + b)
+                })
+                .collect();
             for i in 0..d.len() - 1 {
                 if d[i].im.signum() != d[i + 1].im.signum() && d[i].re <= 0.0 {
                     // Interpolate the frequency of the Im D = 0 crossing.
@@ -319,9 +373,12 @@ pub fn threshold(valve: &Valve, freqs: &[f64], z: &[crate::complex::C64], z_dc: 
 
 /// `threshold` with the bore's modal model in place of its exact impedance: cheap enough to
 /// run on every change of the lips while playing. Frequencies from `f_lo` to `f_hi` (Hz).
-pub fn modal_threshold(bore: &ModalBore, valve: &Valve, rho: f64, f_lo: f64, f_hi: f64, p_max: f64) -> Option<(f64, f64)> {
+/// `tract` is the player's vocal tract (empty for an ideal reservoir); it adds in series
+/// with the bore (F&R Eq. 13.11).
+pub fn modal_threshold(bore: &ModalBore, tract: &ModalBore, valve: &Valve, rho: f64, f_lo: f64, f_hi: f64, p_max: f64) -> Option<(f64, f64)> {
     let n = ((f_hi - f_lo) / 0.25).ceil().max(2.0) as usize + 1;
     let freqs: Vec<f64> = (0..n).map(|i| f_lo + (f_hi - f_lo) * i as f64 / (n - 1) as f64).collect();
-    let z: Vec<_> = freqs.iter().map(|&f| bore.impedance(2.0 * PI * f)).collect();
-    threshold(valve, &freqs, &z, bore.impedance(2.0 * PI).re, rho, p_max)
+    let total = |w: f64| bore.impedance(w) + tract.impedance(w);
+    let z: Vec<_> = freqs.iter().map(|&f| total(2.0 * PI * f)).collect();
+    threshold(valve, &freqs, &z, total(2.0 * PI).re, rho, p_max)
 }

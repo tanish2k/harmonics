@@ -39,22 +39,28 @@ interface Exports {
   tunable_free(tb: number): void;
   tunable_fit(tb: number, length: number, fLo: number, fMax: number, maxModes: number, out: number): number;
   wind_threshold(
-    modes: number, nModes: number, temp: number,
-    kind: number, f: number, q: number, mu: number, width: number, rest: number,
+    modes: number, nModes: number, tract: number, nTract: number, temp: number,
+    kind: number, f: number, q: number, mu: number, width: number, rest: number, swept: number,
     fLo: number, fHi: number, pMax: number, out: number,
   ): number;
   pitch_nsdf(x: number, n: number, fs: number, fLo: number, fHi: number, out: number): number;
   wind_new(fs: number, temp: number): number;
   wind_free(w: number): void;
   wind_set_modes(w: number, modes: number, nModes: number): void;
-  wind_set_valve(w: number, kind: number, f: number, q: number, mu: number, width: number, rest: number): void;
+  wind_set_valve(w: number, kind: number, f: number, q: number, mu: number, width: number, rest: number, swept: number): void;
   wind_set_breath(w: number, pressure: number, rise: number, fall: number): void;
   wind_set_noise(w: number, level: number): void;
-  wind_process(w: number, n: number, gain: number, radiated: number, opening: number, p: number, u: number): void;
+  wind_process(w: number, n: number, gain: number, radiated: number, opening: number, p: number, u: number, mouth: number): void;
+  wind_set_tract(w: number, modes: number, nModes: number): void;
+  bore_field_at(pts: number, nPts: number, temp: number, rad: number, los: number, freqs: number, nFreqs: number, xs: number, nX: number, out: number): void;
+  airway_modal(q1: number, q2: number, glottis: number, fMax: number, maxModes: number, out: number): number;
+  airway_profile(q1: number, q2: number, glottis: number, maxPoints: number, out: number): number;
+  airway_areas(q1: number, q2: number, out: number): number;
+  airway_vowel(i: number, out: number): void;
   wind_mouth_pressure(w: number): number;
 }
 
-export type Radiation = "closed" | "open" | "unflanged" | "flanged";
+export type Radiation = "closed" | "open" | "unflanged" | "flanged" | "matched";
 export type ShapeKind = "cylinder" | "cone" | "exponential" | "bessel";
 
 /** Acoustic conditions of a bore computation (F&R ch. 8). */
@@ -62,15 +68,42 @@ export interface BoreOptions {
   temperature: number;
   radiation: Radiation;
   wallLosses: boolean;
+  /** Soft, yielding walls of the human airway (losses::Tissue) in place of rigid ones. */
+  tissue?: boolean;
 }
 
-const RADIATION_CODE: Record<Radiation, number> = { closed: 0, open: 1, unflanged: 2, flanged: 3 };
+const lossCode = (o: BoreOptions) => (o.tissue ? 2 : +o.wallLosses);
+
+/** The player's airway (vocal tract, glottis, the duct below) for one articulation. */
+export interface Airway {
+  /** Modal model of its impedance seen from the lips. */
+  modes: ModalFit;
+  /** Profile from the lips inward (x, r in m), for fields; use with `AIRWAY_OPTIONS`. */
+  profile: Float64Array;
+  /** The 44 tract areas (cm^2), glottis to lips. */
+  areas: number[];
+  /** Length of each tract section (cm). */
+  sectionCm: number;
+}
+
+/** Air and walls of the airway: body temperature, soft walls, open below (or closed glottis). */
+export const AIRWAY_OPTIONS: BoreOptions = { temperature: 37, radiation: "open", wallLosses: true, tissue: true };
+
+const RADIATION_CODE: Record<Radiation, number> = { closed: 0, open: 1, unflanged: 2, flanged: 3, matched: 4 };
 const SHAPE_CODE: Record<ShapeKind, number> = { cylinder: 0, cone: 1, exponential: 2, bessel: 3 };
 
 export interface Peak {
   frequency: number;
   height: number;
   q: number;
+}
+
+/** Complex pressure (Pa) and flow (m^3/s) at one position, for a unit input flow. */
+export interface FieldPoint {
+  pRe: number;
+  pIm: number;
+  uRe: number;
+  uIm: number;
 }
 
 export interface FieldRow {
@@ -132,7 +165,7 @@ export class Engine {
   boreImpedance(profile: Float64Array, o: BoreOptions, freqs: Float64Array): { re: Float64Array; im: Float64Array } {
     const n = freqs.length;
     const { outs } = this.withInputs([profile, freqs], [n, n], ([pts, f], [re, im]) =>
-      this.exports.bore_impedance(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, f, n, re, im),
+      this.exports.bore_impedance(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), f, n, re, im),
     );
     return { re: outs[0], im: outs[1] };
   }
@@ -140,7 +173,7 @@ export class Engine {
   /** Peaks of |Z_in| (or of the admittance |1/Z_in|) with their Q. */
   borePeaks(profile: Float64Array, o: BoreOptions, fLo: number, fHi: number, admittance = false, max = 24): Peak[] {
     const { result, outs } = this.withInputs([profile], [3 * max], ([pts], [out]) =>
-      this.exports.bore_peaks(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, +admittance, fLo, fHi, max, out),
+      this.exports.bore_peaks(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), +admittance, fLo, fHi, max, out),
     );
     return Array.from({ length: result }, (_, i) => ({ frequency: outs[0][3 * i], height: outs[0][3 * i + 1], q: outs[0][3 * i + 2] }));
   }
@@ -148,7 +181,7 @@ export class Engine {
   /** Pressure and flow along the bore for unit input flow at `freq` (standing waves). */
   boreField(profile: Float64Array, o: BoreOptions, freq: number, maxRows = 200): FieldRow[] {
     const { result, outs } = this.withInputs([profile], [5 * maxRows], ([pts], [out]) =>
-      this.exports.bore_field(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, freq, maxRows, out),
+      this.exports.bore_field(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), freq, maxRows, out),
     );
     const v = outs[0];
     return Array.from({ length: result }, (_, i) => ({ x: v[5 * i], pAbs: v[5 * i + 1], pArg: v[5 * i + 2], uAbs: v[5 * i + 3], uArg: v[5 * i + 4] }));
@@ -157,7 +190,7 @@ export class Engine {
   /** Far-field pressure for a unit flow impulse at the input: the "tap" sound. n is a power of two. */
   boreImpulseResponse(profile: Float64Array, o: BoreOptions, fs: number, n: number): Float64Array {
     const { outs } = this.withInputs([profile], [n], ([pts], [out]) =>
-      this.exports.bore_impulse_response(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fs, n, out),
+      this.exports.bore_impulse_response(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), fs, n, out),
     );
     return outs[0];
   }
@@ -165,7 +198,7 @@ export class Engine {
   /** Reflection function r(t) at the input (F&R Eqs. 8.77-8.82). n is a power of two. */
   boreReflection(profile: Float64Array, o: BoreOptions, fs: number, n: number): Float64Array {
     const { outs } = this.withInputs([profile], [n], ([pts], [out]) =>
-      this.exports.bore_reflection(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fs, n, out),
+      this.exports.bore_reflection(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), fs, n, out),
     );
     return outs[0];
   }
@@ -184,7 +217,7 @@ export class Engine {
   boreModal(profile: Float64Array, o: BoreOptions, fLo: number, fMax: number, maxModes = 32): ModalFit {
     const size = 1 + 6 * maxModes;
     const { result, outs } = this.withInputs([profile], [size], ([pts], [out]) =>
-      this.exports.bore_modal(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fLo, fMax, maxModes, out),
+      this.exports.bore_modal(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), fLo, fMax, maxModes, out),
     );
     return new ModalFit(outs[0].slice(0, 1 + 6 * result));
   }
@@ -195,17 +228,39 @@ export class Engine {
    */
   tunableBore(pre: Float64Array, radius: number, post: Float64Array, o: BoreOptions, fMax: number): TunableBore {
     const { result } = this.withInputs([pre, post], [], ([a, b]) =>
-      this.exports.tunable_new(a, pre.length / 2, radius, b, post.length / 2, o.temperature, RADIATION_CODE[o.radiation], +o.wallLosses, fMax),
+      this.exports.tunable_new(a, pre.length / 2, radius, b, post.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), fMax),
     );
     return new TunableBore(this.exports, result, fMax);
   }
 
-  /** Lowest mouth pressure that starts the valve on the modal bore, and the starting frequency (F&R section 13.3). */
-  windThreshold(fit: ModalFit, v: ValveParams, temperature: number, fLo: number, fHi: number, pMax = 15000): Threshold | null {
-    const { result, outs } = this.withInputs([fit.flat], [2], ([m], [out]) =>
-      this.exports.wind_threshold(m, fit.count, temperature, VALVE_CODE[v.kind], v.frequency, v.q, v.mu, v.width, v.restOpening, fLo, fHi, pMax, out),
+  /**
+   * Lowest breath pressure that starts the valve on the modal bore, and the starting frequency
+   * (F&R section 13.3). A vocal tract `tract` adds in series with the bore (Eq. 13.11).
+   */
+  windThreshold(fit: ModalFit, v: ValveParams, temperature: number, fLo: number, fHi: number, pMax = 15000, tract: ModalFit | null = null): Threshold | null {
+    const t = tract ?? new ModalFit(new Float64Array([0]));
+    const { result, outs } = this.withInputs([fit.flat, t.flat], [2], ([m, tm], [out]) =>
+      this.exports.wind_threshold(m, fit.count, tm, t.count, temperature, VALVE_CODE[v.kind], v.frequency, v.q, v.mu, v.width, v.restOpening, v.sweptArea, fLo, fHi, pMax, out),
     );
     return result ? { pressure: outs[0][0], frequency: outs[0][1] } : null;
+  }
+
+  /**
+   * The sound field inside a bore: pressure and flow at positions `xs` (m) for a unit input
+   * flow, at each frequency (Hz). Index the result as [freq][position].
+   */
+  boreFieldAt(profile: Float64Array, o: BoreOptions, freqs: ArrayLike<number>, xs: ArrayLike<number>): FieldPoint[][] {
+    const nf = freqs.length, nx = xs.length;
+    const { outs } = this.withInputs([profile, Float64Array.from(freqs), Float64Array.from(xs)], [4 * nf * nx], ([pts, f, x], [out]) =>
+      this.exports.bore_field_at(pts, profile.length / 2, o.temperature, RADIATION_CODE[o.radiation], lossCode(o), f, nf, x, nx, out),
+    );
+    const v = outs[0];
+    return Array.from({ length: nf }, (_, k) =>
+      Array.from({ length: nx }, (_, i) => {
+        const j = (k * nx + i) * 4;
+        return { pRe: v[j], pIm: v[j + 1], uRe: v[j + 2], uIm: v[j + 3] };
+      }),
+    );
   }
 
   /** Pitch of a periodic signal (NSDF), or null for silence and noise. */
@@ -214,6 +269,35 @@ export class Engine {
       this.exports.pitch_nsdf(buf, x.length, fs, fLo, fHi, out),
     );
     return result ? { frequency: outs[0][0], clarity: outs[0][1] } : null;
+  }
+
+  /**
+   * The player's airway for the articulation (q1, q2) of Story's (2005) vocal tract and a glottal
+   * area in cm^2 (0: closed). F&R section 13.3: its impedance acts in series with the bore.
+   */
+  airway(q1: number, q2: number, glottisCm2: number, fMax = 4000, maxModes = 64): Airway {
+    const e = this.exports;
+    const size = 1 + 6 * maxModes;
+    const { result, outs } = this.withInputs([], [size, 2 * 200, 44], (_, [m, pr, ar]) => {
+      const n = e.airway_modal(q1, q2, glottisCm2, fMax, maxModes, m);
+      const np = e.airway_profile(q1, q2, glottisCm2, 200, pr);
+      const sectionCm = e.airway_areas(q1, q2, ar);
+      return { n, np, sectionCm };
+    });
+    return {
+      modes: new ModalFit(outs[0].slice(0, 1 + 6 * result.n)),
+      profile: outs[1].slice(0, 2 * result.np),
+      areas: Array.from(outs[2]),
+      sectionCm: result.sectionCm,
+    };
+  }
+
+  /** Articulations (q1, q2) closest to Story's (2008) measured vowels /i/, /ɑ/, /u/. */
+  airwayVowels(): { name: string; q1: number; q2: number }[] {
+    return ["i", "ɑ", "u"].map((name, i) => {
+      const { outs } = this.withInputs([], [2], (_, [o]) => this.exports.airway_vowel(i, o));
+      return { name, q1: outs[0][0], q2: outs[0][1] };
+    });
   }
 
   /** The blown-instrument voice the AudioWorklet runs, stepped here (tests, offline rendering). */
@@ -353,6 +437,8 @@ export interface WindBlock {
   opening: Float32Array;
   p: Float32Array;
   u: Float32Array;
+  /** Mouth pressure behind the valve (Pa). */
+  mouth: Float32Array;
 }
 
 /** One instrument::WindInstrument voice stepped on the main thread. Call free() when done. */
@@ -378,8 +464,18 @@ export class WindVoice {
     e.hm_free_f64(buf, n);
   }
 
+  /** The player's vocal tract as modes of its impedance at the lips; null for an ideal reservoir. */
+  setTract(fit: ModalFit | null) {
+    const e = this.e;
+    const flat = fit?.flat ?? new Float64Array([0]);
+    const buf = e.hm_alloc_f64(flat.length);
+    new Float64Array(e.memory.buffer, buf, flat.length).set(flat);
+    e.wind_set_tract(this.ptr, buf, fit ? fit.count : 0);
+    e.hm_free_f64(buf, flat.length);
+  }
+
   setValve(v: ValveParams) {
-    this.e.wind_set_valve(this.ptr, VALVE_CODE[v.kind], v.frequency, v.q, v.mu, v.width, v.restOpening);
+    this.e.wind_set_valve(this.ptr, VALVE_CODE[v.kind], v.frequency, v.q, v.mu, v.width, v.restOpening, v.sweptArea);
   }
 
   /** Mouth pressure target (Pa), with rise and fall times (s). */
@@ -398,12 +494,12 @@ export class WindVoice {
     if (n > this.capacity) {
       this.bufs.forEach((b) => e.hm_free_f32(b, this.capacity));
       this.capacity = n;
-      this.bufs = [0, 1, 2, 3].map(() => e.hm_alloc_f32(n));
+      this.bufs = [0, 1, 2, 3, 4].map(() => e.hm_alloc_f32(n));
     }
-    const [r, o, p, u] = this.bufs;
-    e.wind_process(this.ptr, n, gain, r, o, p, u);
+    const [r, o, p, u, m] = this.bufs;
+    e.wind_process(this.ptr, n, gain, r, o, p, u, m);
     const read = (b: number) => new Float32Array(e.memory.buffer, b, n).slice();
-    return { radiated: read(r), opening: read(o), p: read(p), u: read(u) };
+    return { radiated: read(r), opening: read(o), p: read(p), u: read(u), mouth: read(m) };
   }
 
   /** Pressure in the player's mouth now (Pa). */

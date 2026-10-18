@@ -14,18 +14,20 @@ export interface ValveParams {
   width: number;
   /** Opening at rest in m. */
   restOpening: number;
+  /** Area the valve sweeps per metre of opening (m^2): the swept flow (Adachi and Sato 1996). */
+  sweptArea: number;
 }
 
 export const VALVE_CODE: Record<ValveKind, number> = { lips: 0, reed: 1 };
 
 /** Brass-player lips: a one-mass outward-striking valve. */
 export function lips(frequency: number): ValveParams {
-  return { kind: "lips", frequency, q: 10, mu: 6, width: 0.01, restOpening: 0.0002 };
+  return { kind: "lips", frequency, q: 10, mu: 6, width: 0.01, restOpening: 0.0002, sweptArea: 0 };
 }
 
 /** A clarinet reed: inward striking, closes at about 3.5 kPa. */
 export function reed(): ValveParams {
-  return { kind: "reed", frequency: 2500, q: 1, mu: 0.035, width: 0.012, restOpening: 0.0004 };
+  return { kind: "reed", frequency: 2500, q: 1, mu: 0.035, width: 0.012, restOpening: 0.0004, sweptArea: 0 };
 }
 
 export interface BoreMode {

@@ -3,7 +3,7 @@
 
 import { readFileSync } from "node:fs";
 import { beforeAll, describe as group, expect, test } from "vitest";
-import { describe, Engine, fromF0Q, lips, loadEngine, reed } from "../src/index";
+import { AIRWAY_OPTIONS, describe, Engine, fromF0Q, lips, loadEngine, reed } from "../src/index";
 
 let engine: Engine;
 
@@ -208,5 +208,61 @@ group("wind instruments (F&R ch. 13-15)", () => {
     const x = Array.from({ length: 4096 }, (_, i) => Math.sin((2 * Math.PI * 466.16 * i) / 48000));
     expect(1200 * Math.log2(engine.pitch(x, 48000, 40, 1500)!.frequency / 466.16)).toBeCloseTo(0, 1);
     expect(engine.pitch(new Float64Array(4096), 48000, 40, 1500)).toBeNull();
+  });
+});
+
+group("the player's airway (F&R section 13.3)", () => {
+  test("the neutral tract with the glottis open has its playing resonances where players have them", () => {
+    // Boutin et al. (2015), trombone players: tract peaks in 200-325 Hz and 513-985 Hz.
+    const a = engine.airway(0, 0, 1.0);
+    const f = a.modes.frequencies;
+    expect(a.areas).toHaveLength(44);
+    expect(a.profile[a.profile.length - 2]).toBeGreaterThan(0.36); // 17.5 cm tract + glottis + 19.5 cm below
+    const z = (hz: number) => {
+      const { re, im } = engine.boreImpedance(a.profile, AIRWAY_OPTIONS, new Float64Array([hz]));
+      return Math.hypot(re[0], im[0]);
+    };
+    expect(z(292)).toBeGreaterThan(z(150));
+    expect(z(292)).toBeGreaterThan(z(450));
+    expect(f.length).toBeGreaterThan(10);
+  });
+
+  test("vowel articulations: /i/ fronts the tongue, /ɑ/ backs it", () => {
+    const v = engine.airwayVowels();
+    expect(v.map((x) => x.name)).toEqual(["i", "ɑ", "u"]);
+    expect(v[0].q1).toBeLessThan(0);
+    expect(v[1].q1).toBeGreaterThan(0);
+    // /ɑ/ opens the mouth (large areas near the lips), /i/ narrows the front (palatal constriction).
+    const front = (q: { q1: number; q2: number }) => engine.airway(q.q1, q.q2, 1).areas.slice(32, 40).reduce((x, y) => x + y, 0);
+    expect(front(v[1])).toBeGreaterThan(front(v[0]));
+  });
+
+  test("a voice with the airway plays, and the mouth pressure oscillates less than the mouthpiece", () => {
+    const o = { temperature: 20, radiation: "unflanged" as const, wallLosses: true };
+    const pre = new Float64Array([0, 0.008, 0.0035, 0.008, 0.0035, 0.0018, 0.0105, 0.0018, 0.0705, 0.0042, 0.3205, 0.0056]);
+    const bell = engine.boreShape("bessel", 0.5, 0.0058, 0.061, 0.75, 120);
+    const tb = engine.tunableBore(pre, 0.0058, bell, o, 3000);
+    const fit = tb.fit(0.55, 30);
+    tb.free();
+    const tract = engine.airway(0, 0, 1.0).modes;
+    const valve = lips(0.9 * fit.frequencies[2]);
+    const th = engine.windThreshold(fit, valve, 20, 40, 1500, 15000, tract)!;
+    const v = engine.createWindVoice(48000);
+    v.setModes(fit);
+    v.setTract(tract);
+    v.setValve(valve);
+    v.setBreath(2 * th.pressure);
+    v.process(48000);
+    const { p, mouth } = v.process(4096);
+    v.free();
+    const sd = (x: Float32Array) => {
+      const m = x.reduce((a, b) => a + b, 0) / x.length;
+      return Math.sqrt(x.reduce((a, b) => a + (b - m) ** 2, 0) / x.length);
+    };
+    const ratio = sd(mouth) / sd(p);
+    // F&R ch. 14 (Elliott and Bowsher 1982): up to about one quarter.
+    expect(sd(p)).toBeGreaterThan(200);
+    expect(ratio).toBeGreaterThan(0.02);
+    expect(ratio).toBeLessThan(0.3);
   });
 });

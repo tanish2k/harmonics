@@ -1,6 +1,7 @@
 //! Air columns: pipes and horns (F&R chapter 8), later the bores of wind instruments.
 
 pub mod air;
+pub mod airway;
 pub mod bore;
 pub mod losses;
 pub mod modal;

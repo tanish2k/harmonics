@@ -20,6 +20,9 @@ pub enum Radiation {
     /// Pipe end in an infinite flange: the exact baffled piston,
     /// Z = (rho c / S) [1 - J1(2ka)/(ka) + j H1(2ka)/(ka)] (F&R Eqs. 8.28-8.32, Fig. 8.7).
     Flanged,
+    /// The duct goes on without an end, so no wave comes back: Z_L = rho c / S (an anechoic
+    /// termination). Used for long, lossy airways such as the bronchi below the trachea.
+    Matched,
 }
 
 /// The load seen by the bore at its open end.
@@ -40,6 +43,7 @@ impl Radiation {
         match self {
             Radiation::Closed => Load::Infinite,
             Radiation::Open => Load::Impedance(C64::default()),
+            Radiation::Matched => Load::Impedance(C64::new(zc, 0.0)),
             Radiation::Unflanged => {
                 // |R| and the end correction l/a as rational functions of ka; then
                 // Z = Zc j tan(ka l/a + (j/2) ln|R|), from R = -|R| e^{-2jkl}.
